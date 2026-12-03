@@ -1,0 +1,136 @@
+# pwpm-signature ed25519 a2d3a255fb4aaa17 1e5c47e4f6d58d2989111d97c00e6942ace8fc49ef864230455ffccac7f2c45f325078ec79c8a208862a5ef45f98aae36b42a13df31c30e778f4d2c70acf0804
+format = 1
+generated = 1796334259
+files = "https://github.com/d0kt0rEu/ppr/releases/download/x86_64"
+
+[[package]]
+name = "curl"
+version = "8.21.0"
+release = 1
+arch = "x86_64"
+system = true
+license = "curl"
+depends = ["openssl", "zlib", "zstd", "libpsl", "nghttp2", "make-ca"]
+file = "curl-8.21.0-1-x86_64.pkg.tar.zst"
+size = 1421912
+sha256 = "ab461ecbd7715073d7257dad2c2fb862d8f5613d2a1726dc429aee43560c399f"
+
+[[package]]
+name = "git"
+version = "2.55.0"
+release = 1
+arch = "x86_64"
+system = true
+license = "GPL-2.0-only"
+depends = ["curl", "openssl", "zlib", "expat", "pcre2", "perl", "python"]
+file = "git-2.55.0-1-x86_64.pkg.tar.zst"
+size = 6802953
+sha256 = "71db658f4d8b9b487596d170b1face110ac567d0f66d0b4540d226ed9c7b96c6"
+
+[[package]]
+name = "idua-base"
+version = "4"
+release = 3
+arch = "x86_64"
+system = true
+license = "GPL-3.0-or-later"
+depends = []
+file = "idua-base-4-3-x86_64.pkg.tar.zst"
+size = 3703
+sha256 = "1b4803b581cab1bfbc19e72fe9d577fb7f3cbfee7da1e8b423643fae7ec5d386"
+
+[[package]]
+name = "iwd"
+version = "3.12"
+release = 1
+arch = "x86_64"
+system = true
+license = "LGPL-2.1-or-later"
+depends = ["dbus", "readline"]
+file = "iwd-3.12-1-x86_64.pkg.tar.zst"
+size = 789772
+sha256 = "b6f5a59b972a6262ae93a88b0143b973905428facca2ba613c2fd3db50e96947"
+
+[[package]]
+name = "libpsl"
+version = "0.23.3"
+release = 1
+arch = "x86_64"
+system = true
+license = "MIT"
+depends = []
+file = "libpsl-0.23.3-1-x86_64.pkg.tar.zst"
+size = 73345
+sha256 = "d9fc183e896907a6357a6a5060f217d43326659c8cb7a1ef81d602a4a2560252"
+
+[[package]]
+name = "libtasn1"
+version = "4.21.0"
+release = 1
+arch = "x86_64"
+system = true
+license = "LGPL-2.1-or-later"
+depends = []
+file = "libtasn1-4.21.0-1-x86_64.pkg.tar.zst"
+size = 81089
+sha256 = "29b4f69ba51c816e3bd2e94f75475ec0c58059607eeaf9da433d55ecab5923c1"
+
+[[package]]
+name = "make-ca"
+version = "1.16.1"
+release = 1
+arch = "x86_64"
+system = true
+license = "MIT"
+depends = ["p11-kit", "openssl"]
+file = "make-ca-1.16.1-1-x86_64.pkg.tar.zst"
+size = 14657
+sha256 = "6f5ffd4dc262d1f9bd3ca9b04c8cf961f92a8b649a9024710e5a889c7bc52e94"
+
+[[package]]
+name = "nghttp2"
+version = "1.70.0"
+release = 1
+arch = "x86_64"
+system = true
+license = "MIT"
+depends = []
+file = "nghttp2-1.70.0-1-x86_64.pkg.tar.zst"
+size = 144933
+sha256 = "6a959b1853dec1d8efdab8d3bca2d6c6719d1102afe4e36913ba1a7ddd43bb91"
+
+[[package]]
+name = "openssh"
+version = "10.5p1"
+release = 1
+arch = "x86_64"
+system = true
+license = "SSH-OpenSSH"
+depends = ["openssl", "zlib"]
+file = "openssh-10.5p1-1-x86_64.pkg.tar.zst"
+size = 1308430
+sha256 = "533a431e4d605f5b848637cb9850285595ec6ebaed24a791a5f1ce9907d03d74"
+
+[[package]]
+name = "p11-kit"
+version = "0.26.5"
+release = 1
+arch = "x86_64"
+system = true
+license = "BSD-3-Clause"
+depends = ["libtasn1"]
+file = "p11-kit-0.26.5-1-x86_64.pkg.tar.zst"
+size = 856137
+sha256 = "9df8d517f89cd45b4c5afabfa57ca4f3f90885b67f3361595fda98600f62ace9"
+
+[[package]]
+name = "sudo"
+version = "1.9.17p2"
+release = 1
+arch = "x86_64"
+system = true
+license = "ISC"
+depends = []
+file = "sudo-1.9.17p2-1-x86_64.pkg.tar.zst"
+size = 1874494
+sha256 = "79df66862a9104ad28756153253dbd6eece04f0d5a29f70e3cf4370c34558a76"
