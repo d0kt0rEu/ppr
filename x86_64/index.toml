@@ -1,7 +1,127 @@
-# pwpm-signature ed25519 a2d3a255fb4aaa17 4e04f871c3d26a980ad24af0fdffe1491d72b8d758ad3ccfa9ba2f793d8d9bdf5c815ac0982726235c13c97499814a31ff9cda0eddd56c9b6eb6754add3a8402
+# pwpm-signature ed25519 a2d3a255fb4aaa17 b2154664c00eb2674344f017f785043f71aa1447545d09de126e7d6df0f819aba888f0805bf12f2307e2c93d39842e7944e57fcec2752c612bc5a0fff6cc5802
 format = 1
-generated = 1796397210
+generated = 1796397335
 files = "https://github.com/d0kt0rEu/ppr/releases/download/x86_64"
+
+[[package]]
+name = "acl"
+version = "2.4.0"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "acl-2.4.0-2-x86_64.pkg.tar.zst"
+size = 97070
+sha256 = "c6afa443496ad7807e8c5d2b9f4cb7c550efb1186f71e53425169fefd69abfa4"
+
+[[package]]
+name = "attr"
+version = "2.6.0"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "attr-2.6.0-2-x86_64.pkg.tar.zst"
+size = 62172
+sha256 = "c7224fd4cf1b028b806f5e24abf5c8eeffef50362a5b59becab29c54ae4695d0"
+
+[[package]]
+name = "autoconf"
+version = "2.73"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "autoconf-2.73-2-x86_64.pkg.tar.zst"
+size = 630391
+sha256 = "3fc56078a5c2eebd3e1cc278e104b7973725c242b77e5db75f5d234fd9ab98f2"
+
+[[package]]
+name = "automake"
+version = "1.18.1"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "automake-1.18.1-2-x86_64.pkg.tar.zst"
+size = 589556
+sha256 = "552d361cdcf6cf986c04eaa1946c9b5adb5278da256f612e1eda630b4c6b2fec"
+
+[[package]]
+name = "base-devel"
+version = "1"
+release = 1
+arch = "x86_64"
+system = true
+license = "GPL-3.0-or-later"
+depends = ["man-pages", "iana-etc", "glibc", "zlib", "bzip2", "xz", "lz4", "zstd", "file", "readline", "pcre2", "m4", "bc", "flex", "tcl", "expect", "dejagnu", "pkgconf", "binutils", "gmp", "mpfr", "mpc", "attr", "acl", "libcap", "libxcrypt", "shadow", "gcc", "ncurses", "sed", "psmisc", "gettext", "bison", "grep", "bash", "libtool", "gdbm", "gperf", "expat", "inetutils", "less", "perl", "autoconf", "automake", "openssl", "libelf", "libffi", "sqlite", "python", "flit-core", "packaging", "wheel", "setuptools", "ninja", "meson", "kmod", "coreutils", "diffutils", "gawk", "findutils", "groff", "gzip", "iproute2", "kbd", "libpipeline", "make", "patch", "tar", "texinfo", "vim", "markupsafe", "jinja2", "systemd", "dbus", "man-db", "procps-ng", "util-linux", "e2fsprogs", "mpdecimal", "tzdata", "idua-base", "pwpm", "make-ca", "curl"]
+file = "base-devel-1-1-x86_64.pkg.tar.zst"
+size = 898
+sha256 = "0187666e9b1ff6cb51886beedcbc05c19777775741f4af1c11d0ed27ba07e046"
+
+[[package]]
+name = "bash"
+version = "5.3"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "bash-5.3-2-x86_64.pkg.tar.zst"
+size = 1916692
+sha256 = "5ae8025e01aa5cd5153bc26a1622438fb26671b768c31044d574921c3ec88772"
+
+[[package]]
+name = "bc"
+version = "7.0.3"
+release = 1
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "bc-7.0.3-1-x86_64.pkg.tar.zst"
+size = 112909
+sha256 = "8fdfa6841440c2c3e7c637ebe9aedb9304d589a3c399b2b281e31d4e2f93e41a"
+
+[[package]]
+name = "binutils"
+version = "2.47"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "binutils-2.47-2-x86_64.pkg.tar.zst"
+size = 6121138
+sha256 = "99575d5c1ec17e74596c7f02d173cd086084d3fa8e7a299cfac97b6f5f129ebf"
+
+[[package]]
+name = "bison"
+version = "3.8.2"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "bison-3.8.2-2-x86_64.pkg.tar.zst"
+size = 747759
+sha256 = "faaae3cb0902282c11c63801eddfb0f7c8e0acc5d6d81a568718c0eb0a9cbc24"
+
+[[package]]
+name = "bzip2"
+version = "1.0.8"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "bzip2-1.0.8-2-x86_64.pkg.tar.zst"
+size = 443417
+sha256 = "ecbaf5a065da1b5da7d6708995e59f307f3ac8b19533a7deb210233bc89fa871"
 
 [[package]]
 name = "cmake"
@@ -16,6 +136,18 @@ size = 24313084
 sha256 = "5fa4b74eac9e31c2948dc4f9df18b7d448271215ef334960c8ffba1292d27ffa"
 
 [[package]]
+name = "coreutils"
+version = "9.11"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "coreutils-9.11-2-x86_64.pkg.tar.zst"
+size = 2849648
+sha256 = "e041ec85a49e4fb1d507c00c145691b6d91592f5e49151ef48dc2259716bb78a"
+
+[[package]]
 name = "curl"
 version = "8.21.0"
 release = 2
@@ -26,6 +158,54 @@ depends = ["openssl", "zlib", "zstd", "libpsl", "nghttp2", "make-ca"]
 file = "curl-8.21.0-2-x86_64.pkg.tar.zst"
 size = 1421535
 sha256 = "0b3d9f1001a4a8e708167851a4b4b278b377fd52ac38cde6099d0f21d7ca2f28"
+
+[[package]]
+name = "dbus"
+version = "1.16.2"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "dbus-1.16.2-2-x86_64.pkg.tar.zst"
+size = 405514
+sha256 = "1688e04bb2dc8dd74dcddae4174fed444ddb828f5eb94e16b8accdd0654a89af"
+
+[[package]]
+name = "dejagnu"
+version = "1.6.3"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "dejagnu-1.6.3-2-x86_64.pkg.tar.zst"
+size = 211822
+sha256 = "3b5f780d1dab4ab74272f72b9eaf9a647c05e91de79a9b6c02517fa9cb17d3ff"
+
+[[package]]
+name = "diffutils"
+version = "3.12"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "diffutils-3.12-2-x86_64.pkg.tar.zst"
+size = 342683
+sha256 = "7a22a6c4685429792311a444f64a69c8f28b170452b7eb23a6403939a40eb63e"
+
+[[package]]
+name = "e2fsprogs"
+version = "1.47.4"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "e2fsprogs-1.47.4-2-x86_64.pkg.tar.zst"
+size = 1295541
+sha256 = "8fce8fff2d01641cb255e7a49bffdbe3fa1cccf7db3baa3ef2738a43d445d23f"
 
 [[package]]
 name = "efibootmgr"
@@ -52,6 +232,126 @@ size = 136414
 sha256 = "947a322e84f0fd7101fbc40a57acf189d48532c34e146ca230df5529a31bfd84"
 
 [[package]]
+name = "expat"
+version = "2.8.3"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "expat-2.8.3-2-x86_64.pkg.tar.zst"
+size = 160921
+sha256 = "b51a606f8b1c097e552a61428592bb6c5d018514aed90ec60d95a1f67b2c5610"
+
+[[package]]
+name = "expect"
+version = "5.45.4"
+release = 1
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "expect-5.45.4-1-x86_64.pkg.tar.zst"
+size = 170799
+sha256 = "ff9558d39e089737dc67516a2cae033fb32b560d5543d3ed02382dc969045ce7"
+
+[[package]]
+name = "file"
+version = "5.48"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "file-5.48-2-x86_64.pkg.tar.zst"
+size = 459592
+sha256 = "9542069a777d885ee5cab13552e19410f3b5fb33a69d00ecfc2c5994a8c1d6cd"
+
+[[package]]
+name = "findutils"
+version = "4.11.0"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "findutils-4.11.0-2-x86_64.pkg.tar.zst"
+size = 498183
+sha256 = "9bb17e543325b3f1848c3315966670e387f01dbe42089724ddcc5e478e101adb"
+
+[[package]]
+name = "flex"
+version = "2.6.4"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "flex-2.6.4-2-x86_64.pkg.tar.zst"
+size = 298343
+sha256 = "7aaa3bd55a47b919f155b8776423a111849c83d394fbb51dfc5bb04e431f9ebc"
+
+[[package]]
+name = "flit-core"
+version = "4.0.2"
+release = 1
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "flit-core-4.0.2-1-x86_64.pkg.tar.zst"
+size = 97971
+sha256 = "b02ac87fcdc5ab40dc1bceeeb198b47b9d368febf6bb58fc70ad900736769560"
+
+[[package]]
+name = "gawk"
+version = "5.4.1"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "gawk-5.4.1-2-x86_64.pkg.tar.zst"
+size = 1526363
+sha256 = "8d5f01ff08d90c55e17ad3adf5ad047b8d63ccb171679071c6e63cddf8ce42b6"
+
+[[package]]
+name = "gcc"
+version = "16.2.0"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "gcc-16.2.0-2-x86_64.pkg.tar.zst"
+size = 81992455
+sha256 = "083b0de10352cd3badaad90b8e7432fe211f6c13816dde77d52650f91e0fd5c6"
+
+[[package]]
+name = "gdbm"
+version = "1.26"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "gdbm-1.26-2-x86_64.pkg.tar.zst"
+size = 238515
+sha256 = "eddc6572dbe81bfe3d50c7006b4c1cc18dd562a98d660042d1d5891a48b24a23"
+
+[[package]]
+name = "gettext"
+version = "1.0"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "gettext-1.0-2-x86_64.pkg.tar.zst"
+size = 4579420
+sha256 = "a2c61d1519ce07889aa799f7d98e3b11204f9d9e7bcd1b59bad4168e2a06acf1"
+
+[[package]]
 name = "git"
 version = "2.55.0"
 release = 2
@@ -62,6 +362,90 @@ depends = ["curl", "openssl", "zlib", "expat", "pcre2", "perl", "python"]
 file = "git-2.55.0-2-x86_64.pkg.tar.zst"
 size = 6803005
 sha256 = "b8cac3856c5c7e6eafb1873c01e535731988785f202f942ea96c851216cbfa8e"
+
+[[package]]
+name = "glibc"
+version = "2.44"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "glibc-2.44-2-x86_64.pkg.tar.zst"
+size = 14592520
+sha256 = "516cc5ea52ac2e9f48dc839dc7a99f74acd8fdbf34f1275375da731917f3aa50"
+
+[[package]]
+name = "gmp"
+version = "6.3.0"
+release = 3
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "gmp-6.3.0-3-x86_64.pkg.tar.zst"
+size = 539603
+sha256 = "d74407b60dfad3a5f57679dcae03b0bab1dc1f3b16bb28c7c0fd66f4054eca15"
+
+[[package]]
+name = "gperf"
+version = "3.3"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "gperf-3.3-2-x86_64.pkg.tar.zst"
+size = 86034
+sha256 = "fd45054440b81a07ac286d4b710848d85df42b9379b6842fba795f24dbcc5f72"
+
+[[package]]
+name = "grep"
+version = "3.12"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "grep-3.12-2-x86_64.pkg.tar.zst"
+size = 238111
+sha256 = "d0cee1af5a5108816206f7a6cddab1de6c9579484656ccc1ed021bb86bebac70"
+
+[[package]]
+name = "groff"
+version = "1.24.1"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "groff-1.24.1-2-x86_64.pkg.tar.zst"
+size = 5049499
+sha256 = "24227cc88e0258ede6f4fa76ef6e8b9cd85212a62e165da9b3f774ffb355c8c9"
+
+[[package]]
+name = "gzip"
+version = "1.14"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "gzip-1.14-2-x86_64.pkg.tar.zst"
+size = 82545
+sha256 = "dcccbf639b1f5e359509fcfc58beaa1af2f8c09c2e5ea2898c687ecf5081654b"
+
+[[package]]
+name = "iana-etc"
+version = "20260805"
+release = 1
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "iana-etc-20260805-1-x86_64.pkg.tar.zst"
+size = 118915
+sha256 = "0565e07b8fc3657f7571f242620369003f2886bb399b65936a22b182f5f466a4"
 
 [[package]]
 name = "idua-base"
@@ -76,6 +460,42 @@ size = 6340
 sha256 = "e71a239a513d0240359a0f2119fbcbfd5d3d080fe97205650096b452f6668be6"
 
 [[package]]
+name = "idua-system"
+version = "1"
+release = 1
+arch = "x86_64"
+system = true
+license = "GPL-3.0-or-later"
+depends = ["man-pages", "iana-etc", "glibc", "zlib", "bzip2", "xz", "lz4", "zstd", "file", "readline", "pcre2", "m4", "bc", "flex", "tcl", "expect", "dejagnu", "pkgconf", "binutils", "gmp", "mpfr", "mpc", "attr", "acl", "libcap", "libxcrypt", "shadow", "gcc", "ncurses", "sed", "psmisc", "gettext", "bison", "grep", "bash", "libtool", "gdbm", "gperf", "expat", "inetutils", "less", "perl", "autoconf", "automake", "openssl", "libelf", "libffi", "sqlite", "python", "flit-core", "packaging", "wheel", "setuptools", "ninja", "meson", "kmod", "coreutils", "diffutils", "gawk", "findutils", "groff", "gzip", "iproute2", "kbd", "libpipeline", "make", "patch", "tar", "texinfo", "vim", "markupsafe", "jinja2", "systemd", "dbus", "man-db", "procps-ng", "util-linux", "e2fsprogs", "mpdecimal", "tzdata", "idua-base", "pwpm", "linux", "linux-firmware", "limine", "efibootmgr", "make-ca", "curl", "iwd", "sudo"]
+file = "idua-system-1-1-x86_64.pkg.tar.zst"
+size = 975
+sha256 = "c71c7597920467674c8c9834f4b0c337a99f2f989c951c33ab51a44c168dea7f"
+
+[[package]]
+name = "inetutils"
+version = "2.8"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "inetutils-2.8-2-x86_64.pkg.tar.zst"
+size = 256627
+sha256 = "4cebbc433ce21f56d7370e3c7b7b616fcb376d24248471874e15f0cd9fe351f7"
+
+[[package]]
+name = "iproute2"
+version = "7.1.0"
+release = 1
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "iproute2-7.1.0-1-x86_64.pkg.tar.zst"
+size = 905272
+sha256 = "2c764b7afe862fbb19c74bdf535120caca5f8c8b7eaaf38eb57e0f4058a517a8"
+
+[[package]]
 name = "iwd"
 version = "3.12"
 release = 2
@@ -86,6 +506,102 @@ depends = ["dbus", "readline"]
 file = "iwd-3.12-2-x86_64.pkg.tar.zst"
 size = 789772
 sha256 = "9748697e18ab004ac6e2344c0f9120369e98228eddde1d64625fda6bf6534804"
+
+[[package]]
+name = "jinja2"
+version = "3.1.6"
+release = 1
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "jinja2-3.1.6-1-x86_64.pkg.tar.zst"
+size = 319551
+sha256 = "408717ccd0e058eaf616af14db3d7f0505b37faa05c7df36dde1ef5f44730f6b"
+
+[[package]]
+name = "kbd"
+version = "2.10.0"
+release = 1
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "kbd-2.10.0-1-x86_64.pkg.tar.zst"
+size = 1702932
+sha256 = "ab7f3fe4c9bb07d3ac46964879762b57ff75916a9a49b21352085bf767fd01ef"
+
+[[package]]
+name = "kmod"
+version = "34.2"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "kmod-34.2-2-x86_64.pkg.tar.zst"
+size = 109012
+sha256 = "2b34728b7d79e2138166fe48d1cc9d17dbcca89dc93d0874a7805e3fe3fd4115"
+
+[[package]]
+name = "less"
+version = "704"
+release = 1
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "less-704-1-x86_64.pkg.tar.zst"
+size = 156520
+sha256 = "b3a9372508c34bc5783d657972af51363630e86bcbecfa56e873182a51a12c10"
+
+[[package]]
+name = "libcap"
+version = "2.78"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "libcap-2.78-2-x86_64.pkg.tar.zst"
+size = 74456
+sha256 = "a5cd58fb8135ab8484fa8b675dbf69242023822b21992e1ccb23f732e3196b7f"
+
+[[package]]
+name = "libelf"
+version = "0.195"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "libelf-0.195-2-x86_64.pkg.tar.zst"
+size = 58845
+sha256 = "711ac7c32f7d9ecaa0ee21e3bdccb8da344d7e4185e4acd52192c982dea7f7a0"
+
+[[package]]
+name = "libffi"
+version = "3.8.0"
+release = 3
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "libffi-3.8.0-3-x86_64.pkg.tar.zst"
+size = 52084
+sha256 = "7c8b8d4659ff396addcc42e25231e781a8026a303b497740b5d772980136b35f"
+
+[[package]]
+name = "libpipeline"
+version = "1.5.8"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "libpipeline-1.5.8-2-x86_64.pkg.tar.zst"
+size = 40605
+sha256 = "8ccb96bbc784c8cb206019461afe67d8d57bf65c8f5f23bc902d52a1be8fb6b6"
 
 [[package]]
 name = "libpsl"
@@ -110,6 +626,30 @@ depends = []
 file = "libtasn1-4.21.0-2-x86_64.pkg.tar.zst"
 size = 81354
 sha256 = "d72ce59729c45debb957c02fd9dd72bc8e1e41db1d502a58fbce22ebe9268c28"
+
+[[package]]
+name = "libtool"
+version = "2.6.2"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "libtool-2.6.2-2-x86_64.pkg.tar.zst"
+size = 409475
+sha256 = "e16893b157e21d7539aa8c7ed5262a3f31dcb90effc241606f6b4c0f5a518e75"
+
+[[package]]
+name = "libxcrypt"
+version = "4.5.2"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "libxcrypt-4.5.2-2-x86_64.pkg.tar.zst"
+size = 95389
+sha256 = "2f2309bd11bc1454ab74d0aa193b27c5954017f3c59afebcb10575bd98051538"
 
 [[package]]
 name = "limine"
@@ -148,6 +688,42 @@ size = 970017744
 sha256 = "c2b89ef3cd8dd6d040efd85aa6e6b3186a96d78663b69b3bec345282617611ab"
 
 [[package]]
+name = "lz4"
+version = "1.10.0"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "lz4-1.10.0-2-x86_64.pkg.tar.zst"
+size = 205849
+sha256 = "bb9756b884ff68a13d7e018ab497c2a0006899f94f9de39646b0e39d2a96fb5d"
+
+[[package]]
+name = "m4"
+version = "1.4.21"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "m4-1.4.21-2-x86_64.pkg.tar.zst"
+size = 280454
+sha256 = "dff0ada6dc4fc8f2aba85652aeefe98a507dfea92626cc874356a1f664dce958"
+
+[[package]]
+name = "make"
+version = "4.4.1"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "make-4.4.1-2-x86_64.pkg.tar.zst"
+size = 485308
+sha256 = "f46d9e7a677f89eee4a48ff3e6d93f8cfb99e1eee6a4e7ae86a05daaf37a969b"
+
+[[package]]
 name = "make-ca"
 version = "1.16.1"
 release = 2
@@ -160,6 +736,90 @@ size = 14872
 sha256 = "ed6ec4a95b64667397df241d809b4e12f2962b8e9441627ef4b6e3d1820cb5f8"
 
 [[package]]
+name = "man-db"
+version = "2.13.1"
+release = 1
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "man-db-2.13.1-1-x86_64.pkg.tar.zst"
+size = 452570
+sha256 = "dbea3e1e19bf2b50e51d031dc0d081aa512a91ca41be591912d7585e34a9ac5b"
+
+[[package]]
+name = "man-pages"
+version = "6.18"
+release = 1
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "man-pages-6.18-1-x86_64.pkg.tar.zst"
+size = 1661132
+sha256 = "debc05e297c81df586c19b614b62fdf88d97541f96a8cfaa01ea67982181d8e7"
+
+[[package]]
+name = "markupsafe"
+version = "3.0.3"
+release = 1
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "markupsafe-3.0.3-1-x86_64.pkg.tar.zst"
+size = 19505
+sha256 = "64c51c3437b34bcd31ed00166aa67326dc51fdadbbcce3c1996a5dd54329b2fa"
+
+[[package]]
+name = "meson"
+version = "1.12.0"
+release = 1
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "meson-1.12.0-1-x86_64.pkg.tar.zst"
+size = 2402043
+sha256 = "e66f3e10e4472004d0249ccb0c38d24eef3d740e51b3f663e55d5d3775c954b1"
+
+[[package]]
+name = "mpc"
+version = "1.4.1"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "mpc-1.4.1-2-x86_64.pkg.tar.zst"
+size = 116956
+sha256 = "dced600a5b689196042a4c631dac882df1ce047d0456ef53c7867ea0e0ac1ac1"
+
+[[package]]
+name = "mpdecimal"
+version = "4.0.1"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "mpdecimal-4.0.1-2-x86_64.pkg.tar.zst"
+size = 106095
+sha256 = "0190dc2eca5b4ffcfaf104dd462b5c283c8c824210b5b4f5ba1a595efee8a2ca"
+
+[[package]]
+name = "mpfr"
+version = "4.2.2"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "mpfr-4.2.2-2-x86_64.pkg.tar.zst"
+size = 485234
+sha256 = "fd171ddbd2828996213dbb651f3bb6254db23a905874010368ab607f57bd81e9"
+
+[[package]]
 name = "nasm"
 version = "3.02"
 release = 1
@@ -170,6 +830,18 @@ depends = []
 file = "nasm-3.02-1-x86_64.pkg.tar.zst"
 size = 534722
 sha256 = "edf37421d836f35e89ce3158084a94f56947c9e23441870982a27fe024f5af65"
+
+[[package]]
+name = "ncurses"
+version = "6.6"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "ncurses-6.6-2-x86_64.pkg.tar.zst"
+size = 1363097
+sha256 = "d9a24d3a997c44dd7567495b1e6b402436f7fd687b6db83b3df1b4dad134a6af"
 
 [[package]]
 name = "neovim"
@@ -196,6 +868,18 @@ size = 145050
 sha256 = "d1157380be201e8c1e7cdbb63c84a4478c2a75dd0f271824df8fb5a193dab53e"
 
 [[package]]
+name = "ninja"
+version = "1.13.2"
+release = 1
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "ninja-1.13.2-1-x86_64.pkg.tar.zst"
+size = 153832
+sha256 = "2bbe1bd256892b1f02062cbfe9173635b2cbca5daac987a3042e9f66b293889b"
+
+[[package]]
 name = "openssh"
 version = "10.5p1"
 release = 2
@@ -206,6 +890,18 @@ depends = ["openssl", "zlib"]
 file = "openssh-10.5p1-2-x86_64.pkg.tar.zst"
 size = 1308458
 sha256 = "2ca80dbea8925455dc1dbe7de7b4036e4e532647cda268dbf0b08d7a412d8b46"
+
+[[package]]
+name = "openssl"
+version = "4.0.1"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "openssl-4.0.1-2-x86_64.pkg.tar.zst"
+size = 7780883
+sha256 = "88a9707e5d175220c3a60edb53cc6cea3320e7d2502e7a8737f7c19b5d8f07ec"
 
 [[package]]
 name = "p11-kit"
@@ -220,6 +916,66 @@ size = 856251
 sha256 = "c49295c42c15d13d1a23508006db4ff865dea821d38030aad7e6a4b1bb5271c0"
 
 [[package]]
+name = "packaging"
+version = "26.3"
+release = 1
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "packaging-26.3-1-x86_64.pkg.tar.zst"
+size = 257174
+sha256 = "0bc9da7167e414012f75512d5864b2d7e5959aad16b14321320bd13dbb674b07"
+
+[[package]]
+name = "patch"
+version = "2.8"
+release = 1
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "patch-2.8-1-x86_64.pkg.tar.zst"
+size = 89296
+sha256 = "d6e63014542572f68aefa4fe18992e62d19746ce0f0cf30f0f03b5a8d5e43d14"
+
+[[package]]
+name = "pcre2"
+version = "10.47"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "pcre2-10.47-2-x86_64.pkg.tar.zst"
+size = 1100815
+sha256 = "a280fff90c35d09f834c3ae586b9535845763a4cdd7625b7b01af74bfe21f3b7"
+
+[[package]]
+name = "perl"
+version = "5.44.0"
+release = 1
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "perl-5.44.0-1-x86_64.pkg.tar.zst"
+size = 14212850
+sha256 = "3a4245d42bdbbbe6459cea83d58ba29f647882736414031bddeeccf91a061840"
+
+[[package]]
+name = "pkgconf"
+version = "3.0.5"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "pkgconf-3.0.5-2-x86_64.pkg.tar.zst"
+size = 125335
+sha256 = "ee9f4491cf6816e9d88d572a483554ca8b49c880d75f4dbacc81d9b5caa29e22"
+
+[[package]]
 name = "popt"
 version = "1.19"
 release = 1
@@ -230,6 +986,30 @@ depends = []
 file = "popt-1.19-1-x86_64.pkg.tar.zst"
 size = 60600
 sha256 = "c605c6d3dff81c741e87d12b23b361f1e8b715eed38b46720de3321550161570"
+
+[[package]]
+name = "procps-ng"
+version = "4.0.7"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "procps-ng-4.0.7-2-x86_64.pkg.tar.zst"
+size = 806165
+sha256 = "14c698be7ed921edadda7a6b86017e7f28f0c9fbeb0b45ea02c5192fe41e945a"
+
+[[package]]
+name = "psmisc"
+version = "23.7"
+release = 1
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "psmisc-23.7-1-x86_64.pkg.tar.zst"
+size = 203278
+sha256 = "1ee44219954a809e55aeb39c1841f442b6441caf0b06bfdf8e7f59c28ba770a6"
 
 [[package]]
 name = "pwpm"
@@ -244,6 +1024,78 @@ size = 1834974
 sha256 = "f6b55ef085535a73a0180391fab28d57f70f66b13223f59eff4102ddfd98dfdf"
 
 [[package]]
+name = "python"
+version = "3.14.7"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "python-3.14.7-2-x86_64.pkg.tar.zst"
+size = 40971890
+sha256 = "1bda7fbc59d6fef529ad1f1f179ee403967a94f501fbcd87830f5d91001e1b22"
+
+[[package]]
+name = "readline"
+version = "8.3"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "readline-8.3-2-x86_64.pkg.tar.zst"
+size = 1630721
+sha256 = "87e35210477a19629a31f84ccc480a498742069e5317b4bffaf7d707fcebc6e3"
+
+[[package]]
+name = "sed"
+version = "4.10"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "sed-4.10-2-x86_64.pkg.tar.zst"
+size = 256025
+sha256 = "9d756e5446c51f3f963537311a5ddda54600dcb90cd1972712c4afcc77a84dfd"
+
+[[package]]
+name = "setuptools"
+version = "84.0.0"
+release = 1
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "setuptools-84.0.0-1-x86_64.pkg.tar.zst"
+size = 1326262
+sha256 = "0a03ae461a215765ab4118d29782023aca959e8b91ac4924fe739c48f3cb8136"
+
+[[package]]
+name = "shadow"
+version = "4.20.2"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "shadow-4.20.2-2-x86_64.pkg.tar.zst"
+size = 667914
+sha256 = "7db242d748af3c58d43637cfc3f3b29bf12fc4aa1611650e37e48f25deb9d6e3"
+
+[[package]]
+name = "sqlite"
+version = "3.53.4"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "sqlite-3.53.4-2-x86_64.pkg.tar.zst"
+size = 7788784
+sha256 = "4fb6491ce6c200b34d849e9da30add1a9ca9494d9d42b79cc98ff9e4f2613468"
+
+[[package]]
 name = "sudo"
 version = "1.9.17p2"
 release = 2
@@ -254,3 +1106,135 @@ depends = []
 file = "sudo-1.9.17p2-2-x86_64.pkg.tar.zst"
 size = 1874333
 sha256 = "a6d11a438589e146d7302a6cd8aef5be735426dab13967b48546e8aa1a76ddd2"
+
+[[package]]
+name = "systemd"
+version = "261.2"
+release = 3
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "systemd-261.2-3-x86_64.pkg.tar.zst"
+size = 10560031
+sha256 = "d5bb27f0c54a6c87c51e1ea88ce751febaeeeef342f996b2b0240f18e3046196"
+
+[[package]]
+name = "tar"
+version = "1.35"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "tar-1.35-2-x86_64.pkg.tar.zst"
+size = 904314
+sha256 = "dd939a4a7dd917cc4836cd748aacde1c5f2d7e2f3c6f4e76664bd8cad832ba82"
+
+[[package]]
+name = "tcl"
+version = "8.6.18"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "tcl-8.6.18-2-x86_64.pkg.tar.zst"
+size = 3500346
+sha256 = "64af6fa5558956b4c188603e2bfcdf720ccc935c6d8e1a3c51a4279206f97425"
+
+[[package]]
+name = "texinfo"
+version = "7.3"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "texinfo-7.3-2-x86_64.pkg.tar.zst"
+size = 2230715
+sha256 = "000d80c0aea4b150575f930a9a54e1299d8b17e48eff3dec1fed8ada6dbc67e1"
+
+[[package]]
+name = "tzdata"
+version = "2026c"
+release = 1
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "tzdata-2026c-1-x86_64.pkg.tar.zst"
+size = 120960
+sha256 = "45a8860c200ff5a33d03a4090fa64fae4e2dcc0c39cfd4a788c90e7869d9c627"
+
+[[package]]
+name = "util-linux"
+version = "2.42.2"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "util-linux-2.42.2-2-x86_64.pkg.tar.zst"
+size = 3858136
+sha256 = "77151c7bf859c6543fcbeacb8c401b034594d51eaeb7ea641c5a2516234ccefe"
+
+[[package]]
+name = "vim"
+version = "9.2.1025"
+release = 1
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "vim-9.2.1025-1-x86_64.pkg.tar.zst"
+size = 10173708
+sha256 = "79dc2e90acb2a9a7b9ad1c20dc394fe9d7c3a174b1c28c426568114d4f086b2e"
+
+[[package]]
+name = "wheel"
+version = "0.48.0"
+release = 1
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "wheel-0.48.0-1-x86_64.pkg.tar.zst"
+size = 73798
+sha256 = "ac92128d4a94b38f07a09bbc8ecc8a5ed254a0ec83dac05d99f49f4b034b2150"
+
+[[package]]
+name = "xz"
+version = "5.8.3"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "xz-5.8.3-2-x86_64.pkg.tar.zst"
+size = 635342
+sha256 = "d0b3dbc4327b6261be03ddbfa72898807f05ea6f6cf65d21fb2e47db114b1c19"
+
+[[package]]
+name = "zlib"
+version = "1.3.2"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "zlib-1.3.2-2-x86_64.pkg.tar.zst"
+size = 91505
+sha256 = "5906d7a2d2d4abc563332038a5e74e1da0fadbd1295be10a6b6045f20bafd8aa"
+
+[[package]]
+name = "zstd"
+version = "1.5.7"
+release = 2
+arch = "x86_64"
+system = true
+license = "unknown"
+depends = []
+file = "zstd-1.5.7-2-x86_64.pkg.tar.zst"
+size = 587834
+sha256 = "cc609c9dc1f2e9fcba503bb6d2dd97bef596b0174d4a63a8edaae0f99fcc2fc7"
