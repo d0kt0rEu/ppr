@@ -1,6 +1,6 @@
-# pwpm-signature ed25519 a2d3a255fb4aaa17 7f71b2e42bbf7ea81466a4cc231d46818c7fb297219a67132674f18be403ea0b232e3812752dc3ec27cfc3c2d35cdbe224af333a86c4c9b2d74f911bfe5d0a0f
+# pwpm-signature ed25519 a2d3a255fb4aaa17 a6463a03832b8ade29e503f8385eb06e7a46ccd055af8898498f7af720e89a9772daeb5091fd1198e66ae1e4efd12ff70ea939619a1cea9d437e1a9eb87e3b08
 format = 1
-generated = 1796415977
+generated = 1796416785
 files = "https://github.com/d0kt0rEu/ppr/releases/download/x86_64"
 
 [[package]]
@@ -196,6 +196,18 @@ size = 342683
 sha256 = "7a22a6c4685429792311a444f64a69c8f28b170452b7eb23a6403939a40eb63e"
 
 [[package]]
+name = "docutils"
+version = "0.23"
+release = 1
+arch = "x86_64"
+system = false
+license = "LicenseRef-Public-Domain AND BSD-2-Clause"
+depends = []
+file = "docutils-0.23-1-x86_64.pkg.tar.zst"
+size = 1013169
+sha256 = "a991cf8ba09aba301e817459870e1e2ddaf97efbf080c54b39a63460d9cdd0da"
+
+[[package]]
 name = "e2fsprogs"
 version = "1.47.4"
 release = 2
@@ -374,6 +386,18 @@ depends = []
 file = "glibc-2.44-2-x86_64.pkg.tar.zst"
 size = 14592520
 sha256 = "516cc5ea52ac2e9f48dc839dc7a99f74acd8fdbf34f1275375da731917f3aa50"
+
+[[package]]
+name = "glslang"
+version = "16.5.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "BSD-3-Clause AND BSD-2-Clause AND MIT AND Apache-2.0"
+depends = ["cmake", "spirv-tools"]
+file = "glslang-16.5.0-1-x86_64.pkg.tar.zst"
+size = 1431100
+sha256 = "baf534dcd2b6c5775caa40f24c19625fb570e20ae81b682684c88f7757703730"
 
 [[package]]
 name = "gmp"
@@ -568,6 +592,18 @@ size = 74456
 sha256 = "a5cd58fb8135ab8484fa8b675dbf69242023822b21992e1ccb23f732e3196b7f"
 
 [[package]]
+name = "libdrm"
+version = "2.4.134"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "libdrm-2.4.134-1-x86_64.pkg.tar.zst"
+size = 244665
+sha256 = "ca7bd4a7fe6736a97cff2873635e16821a21e742fa07aac32387c2bfa3fb0ed5"
+
+[[package]]
 name = "libelf"
 version = "0.195"
 release = 2
@@ -638,6 +674,18 @@ depends = []
 file = "libtool-2.6.2-2-x86_64.pkg.tar.zst"
 size = 409475
 sha256 = "e16893b157e21d7539aa8c7ed5262a3f31dcb90effc241606f6b4c0f5a518e75"
+
+[[package]]
+name = "libva"
+version = "2.24.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libdrm"]
+file = "libva-2.24.1-1-x86_64.pkg.tar.zst"
+size = 185763
+sha256 = "01ee30317fbe69388dd77502338808205d12fb5124596c9198af1b3c31f84eb1"
 
 [[package]]
 name = "libxcrypt"
@@ -746,6 +794,18 @@ depends = ["p11-kit", "openssl"]
 file = "make-ca-1.16.1-2-x86_64.pkg.tar.zst"
 size = 14872
 sha256 = "ed6ec4a95b64667397df241d809b4e12f2962b8e9441627ef4b6e3d1820cb5f8"
+
+[[package]]
+name = "mako"
+version = "1.4.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "mako-1.4.1-1-x86_64.pkg.tar.zst"
+size = 174000
+sha256 = "05bd9a0d35f5a651d9b3d95076d8b23a46a386a51136d7944b2801918f0e5e0e"
 
 [[package]]
 name = "man-db"
@@ -1048,6 +1108,18 @@ size = 40971890
 sha256 = "1bda7fbc59d6fef529ad1f1f179ee403967a94f501fbcd87830f5d91001e1b22"
 
 [[package]]
+name = "pyyaml"
+version = "6.0.3"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "pyyaml-6.0.3-1-x86_64.pkg.tar.zst"
+size = 107842
+sha256 = "baf79f6257bf21e07b4a0e9293c31f58b80241742d4e624e347e57eb14a5b4b1"
+
+[[package]]
 name = "readline"
 version = "8.3"
 release = 2
@@ -1094,6 +1166,30 @@ depends = []
 file = "shadow-4.20.2-2-x86_64.pkg.tar.zst"
 size = 667914
 sha256 = "7db242d748af3c58d43637cfc3f3b29bf12fc4aa1611650e37e48f25deb9d6e3"
+
+[[package]]
+name = "spirv-headers"
+version = "1.4.357.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["cmake"]
+file = "spirv-headers-1.4.357.0-1-x86_64.pkg.tar.zst"
+size = 181837
+sha256 = "17627a09fdf9aa7e19557390a08a16366633978d7e3be7507a97b531d6704677"
+
+[[package]]
+name = "spirv-tools"
+version = "1.4.357.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "Apache-2.0"
+depends = ["cmake", "spirv-headers"]
+file = "spirv-tools-1.4.357.0-1-x86_64.pkg.tar.zst"
+size = 2356814
+sha256 = "f4bfba58a50b98aeda7d3e648c021511c040e0f7f7625ee1564a33083124ba31"
 
 [[package]]
 name = "sqlite"
@@ -1192,6 +1288,18 @@ size = 3858136
 sha256 = "77151c7bf859c6543fcbeacb8c401b034594d51eaeb7ea641c5a2516234ccefe"
 
 [[package]]
+name = "util-macros"
+version = "1.20.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "util-macros-1.20.2-1-x86_64.pkg.tar.zst"
+size = 21807
+sha256 = "db5f63f997084ad2d0920277278f4d40beacc387057b2991cbd346491d5bdc79"
+
+[[package]]
 name = "vim"
 version = "9.2.1025"
 release = 1
@@ -1214,6 +1322,18 @@ depends = []
 file = "wheel-0.48.0-1-x86_64.pkg.tar.zst"
 size = 73798
 sha256 = "ac92128d4a94b38f07a09bbc8ecc8a5ed254a0ec83dac05d99f49f4b034b2150"
+
+[[package]]
+name = "xcb-proto"
+version = "1.17.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "xcb-proto-1.17.0-1-x86_64.pkg.tar.zst"
+size = 130694
+sha256 = "263e3593e4f00a47abb09931e97d6cf58dfd8c24ccf2c3dbacae7bdfc0536478"
 
 [[package]]
 name = "xz"
