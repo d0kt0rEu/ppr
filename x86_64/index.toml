@@ -1,6 +1,6 @@
-# pwpm-signature ed25519 a2d3a255fb4aaa17 39866ed0799ea74ba83c08d7f67087a4ea653faf02c76b37614b3fb0569c124d08a923191953a1d2ea8896eb8be3aed3b3bbe18da4fb38561c5973388ab97203
+# pwpm-signature ed25519 a2d3a255fb4aaa17 be44fb2d867584371d8d863095013867898ce12c48b1b5c0b7e84509600ad880ca9ab6ccf3f190ef64c5585528f0f3552e04d5ea6988f0ab85ef370bbb833a0b
 format = 1
-generated = 1796335279
+generated = 1796396421
 files = "https://github.com/d0kt0rEu/ppr/releases/download/x86_64"
 
 [[package]]
@@ -125,15 +125,15 @@ sha256 = "c49295c42c15d13d1a23508006db4ff865dea821d38030aad7e6a4b1bb5271c0"
 
 [[package]]
 name = "pwpm"
-version = "0.2.0"
+version = "0.2.3"
 release = 1
 arch = "x86_64"
 system = true
 license = "GPL-3.0-or-later"
 depends = []
-file = "pwpm-0.2.0-1-x86_64.pkg.tar.zst"
-size = 1830474
-sha256 = "3695a91b3870d968bba2cf69de3fa5fd5a7be0c4f4f52e0f88749ba639511214"
+file = "pwpm-0.2.3-1-x86_64.pkg.tar.zst"
+size = 1834974
+sha256 = "f6b55ef085535a73a0180391fab28d57f70f66b13223f59eff4102ddfd98dfdf"
 
 [[package]]
 name = "sudo"
