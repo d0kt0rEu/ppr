@@ -1,7 +1,19 @@
-# pwpm-signature ed25519 a2d3a255fb4aaa17 be44fb2d867584371d8d863095013867898ce12c48b1b5c0b7e84509600ad880ca9ab6ccf3f190ef64c5585528f0f3552e04d5ea6988f0ab85ef370bbb833a0b
+# pwpm-signature ed25519 a2d3a255fb4aaa17 4e04f871c3d26a980ad24af0fdffe1491d72b8d758ad3ccfa9ba2f793d8d9bdf5c815ac0982726235c13c97499814a31ff9cda0eddd56c9b6eb6754add3a8402
 format = 1
-generated = 1796396421
+generated = 1796397210
 files = "https://github.com/d0kt0rEu/ppr/releases/download/x86_64"
+
+[[package]]
+name = "cmake"
+version = "4.4.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "BSD-3-Clause"
+depends = ["curl", "nghttp2", "expat", "zlib", "bzip2", "xz", "zstd", "ncurses"]
+file = "cmake-4.4.2-1-x86_64.pkg.tar.zst"
+size = 24313084
+sha256 = "5fa4b74eac9e31c2948dc4f9df18b7d448271215ef334960c8ffba1292d27ffa"
 
 [[package]]
 name = "curl"
@@ -14,6 +26,30 @@ depends = ["openssl", "zlib", "zstd", "libpsl", "nghttp2", "make-ca"]
 file = "curl-8.21.0-2-x86_64.pkg.tar.zst"
 size = 1421535
 sha256 = "0b3d9f1001a4a8e708167851a4b4b278b377fd52ac38cde6099d0f21d7ca2f28"
+
+[[package]]
+name = "efibootmgr"
+version = "18"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later"
+depends = ["efivar", "popt"]
+file = "efibootmgr-18-1-x86_64.pkg.tar.zst"
+size = 26225
+sha256 = "96706f488f0f3a6050ce003ae33ee7f20b0d18679d1e745aef3fac6cdc5cdc6c"
+
+[[package]]
+name = "efivar"
+version = "39"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = []
+file = "efivar-39-1-x86_64.pkg.tar.zst"
+size = 136414
+sha256 = "947a322e84f0fd7101fbc40a57acf189d48532c34e146ca230df5529a31bfd84"
 
 [[package]]
 name = "git"
@@ -30,14 +66,14 @@ sha256 = "b8cac3856c5c7e6eafb1873c01e535731988785f202f942ea96c851216cbfa8e"
 [[package]]
 name = "idua-base"
 version = "4"
-release = 4
+release = 5
 arch = "x86_64"
 system = true
 license = "GPL-3.0-or-later"
 depends = []
-file = "idua-base-4-4-x86_64.pkg.tar.zst"
-size = 3703
-sha256 = "40da27e171bc75160db634a07291984d545fc537ca648a13dd4a20ef082eab89"
+file = "idua-base-4-5-x86_64.pkg.tar.zst"
+size = 6340
+sha256 = "e71a239a513d0240359a0f2119fbcbfd5d3d080fe97205650096b452f6668be6"
 
 [[package]]
 name = "iwd"
@@ -76,6 +112,42 @@ size = 81354
 sha256 = "d72ce59729c45debb957c02fd9dd72bc8e1e41db1d502a58fbce22ebe9268c28"
 
 [[package]]
+name = "limine"
+version = "12.11.3"
+release = 1
+arch = "x86_64"
+system = true
+license = "BSD-2-Clause"
+depends = []
+file = "limine-12.11.3-1-x86_64.pkg.tar.zst"
+size = 212571
+sha256 = "045c6d40a1005b1363fa87803f68e3425e74bccac7cad98ec4e9b0f5508d8a53"
+
+[[package]]
+name = "linux"
+version = "7.1.8"
+release = 5
+arch = "x86_64"
+system = true
+license = "GPL-2.0-only"
+depends = ["idua-base", "kmod"]
+file = "linux-7.1.8-5-x86_64.pkg.tar.zst"
+size = 28237294
+sha256 = "2435c1eead3d4f390372e3a4030ce3c4fc7ec28d192f03cd171ef78f8333a2b1"
+
+[[package]]
+name = "linux-firmware"
+version = "20261124"
+release = 2
+arch = "x86_64"
+system = true
+license = "LicenseRef-linux-firmware"
+depends = []
+file = "linux-firmware-20261124-2-x86_64.pkg.tar.zst"
+size = 970017744
+sha256 = "c2b89ef3cd8dd6d040efd85aa6e6b3186a96d78663b69b3bec345282617611ab"
+
+[[package]]
 name = "make-ca"
 version = "1.16.1"
 release = 2
@@ -86,6 +158,30 @@ depends = ["p11-kit", "openssl"]
 file = "make-ca-1.16.1-2-x86_64.pkg.tar.zst"
 size = 14872
 sha256 = "ed6ec4a95b64667397df241d809b4e12f2962b8e9441627ef4b6e3d1820cb5f8"
+
+[[package]]
+name = "nasm"
+version = "3.02"
+release = 1
+arch = "x86_64"
+system = false
+license = "BSD-2-Clause"
+depends = []
+file = "nasm-3.02-1-x86_64.pkg.tar.zst"
+size = 534722
+sha256 = "edf37421d836f35e89ce3158084a94f56947c9e23441870982a27fe024f5af65"
+
+[[package]]
+name = "neovim"
+version = "0.12.7"
+release = 1
+arch = "x86_64"
+system = false
+license = "Apache-2.0 AND Vim"
+depends = []
+file = "neovim-0.12.7-1-x86_64.pkg.tar.zst"
+size = 8331531
+sha256 = "8817bc608d539173d9f3ef93c1988b8a848b3fd8355c9a64bd14066689196974"
 
 [[package]]
 name = "nghttp2"
@@ -122,6 +218,18 @@ depends = ["libtasn1"]
 file = "p11-kit-0.26.5-2-x86_64.pkg.tar.zst"
 size = 856251
 sha256 = "c49295c42c15d13d1a23508006db4ff865dea821d38030aad7e6a4b1bb5271c0"
+
+[[package]]
+name = "popt"
+version = "1.19"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "popt-1.19-1-x86_64.pkg.tar.zst"
+size = 60600
+sha256 = "c605c6d3dff81c741e87d12b23b361f1e8b715eed38b46720de3321550161570"
 
 [[package]]
 name = "pwpm"
