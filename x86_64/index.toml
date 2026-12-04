@@ -1,6 +1,6 @@
-# pwpm-signature ed25519 a2d3a255fb4aaa17 b2154664c00eb2674344f017f785043f71aa1447545d09de126e7d6df0f819aba888f0805bf12f2307e2c93d39842e7944e57fcec2752c612bc5a0fff6cc5802
+# pwpm-signature ed25519 a2d3a255fb4aaa17 1638db075fbfda9aa545a2895a72c7ed6f57f922ae74e9d2bf0a8e4207574e64c68af0f4561265c1947bd9a72bfc969ea35e9870e6889100302d979c76eabd0e
 format = 1
-generated = 1796397335
+generated = 1796397749
 files = "https://github.com/d0kt0rEu/ppr/releases/download/x86_64"
 
 [[package]]
@@ -1110,14 +1110,14 @@ sha256 = "a6d11a438589e146d7302a6cd8aef5be735426dab13967b48546e8aa1a76ddd2"
 [[package]]
 name = "systemd"
 version = "261.2"
-release = 3
+release = 4
 arch = "x86_64"
 system = true
 license = "unknown"
 depends = []
-file = "systemd-261.2-3-x86_64.pkg.tar.zst"
-size = 10560031
-sha256 = "d5bb27f0c54a6c87c51e1ea88ce751febaeeeef342f996b2b0240f18e3046196"
+file = "systemd-261.2-4-x86_64.pkg.tar.zst"
+size = 10559961
+sha256 = "1365169d0ec08a1637948520711af01ad62ebeb5835bb8eec0893158821072e8"
 
 [[package]]
 name = "tar"
