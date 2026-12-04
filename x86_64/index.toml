@@ -1,6 +1,6 @@
-# pwpm-signature ed25519 a2d3a255fb4aaa17 8183e5e2625b15f0985445db1c666301f9d4a15513a1c9988783603ad5f70d3a3a6e8dce0df2314a91bb739b137dd04e4048a0ba2f59a7ddf4bb820e06dfeb05
+# pwpm-signature ed25519 a2d3a255fb4aaa17 9b2de3a776106acfeb1c5b9414b3bb7938bf47f12d1c9bd9d3ea8698259c0a7760b097ef3e870e6d3ad0ace9344e1a8d08904c1150582ec260ac292c795a8f02
 format = 1
-generated = 1796417127
+generated = 1796418277
 files = "https://github.com/d0kt0rEu/ppr/releases/download/x86_64"
 
 [[package]]
@@ -726,14 +726,14 @@ sha256 = "045c6d40a1005b1363fa87803f68e3425e74bccac7cad98ec4e9b0f5508d8a53"
 [[package]]
 name = "linux"
 version = "7.1.8"
-release = 6
+release = 7
 arch = "x86_64"
 system = true
 license = "GPL-2.0-only"
 depends = ["idua-base", "kmod"]
-file = "linux-7.1.8-6-x86_64.pkg.tar.zst"
-size = 28972552
-sha256 = "ea98682f709901a0cef40fac056c019ecbb982bea08d9ea1ceccfb73f27520bb"
+file = "linux-7.1.8-7-x86_64.pkg.tar.zst"
+size = 28972796
+sha256 = "685a71a6f462582f8da198dcbafd80396e6c98301a3ed168a37b190d5f21211b"
 
 [[package]]
 name = "linux-api-headers"
@@ -758,6 +758,18 @@ depends = []
 file = "linux-firmware-20261124-2-x86_64.pkg.tar.zst"
 size = 970017744
 sha256 = "c2b89ef3cd8dd6d040efd85aa6e6b3186a96d78663b69b3bec345282617611ab"
+
+[[package]]
+name = "linux-headers"
+version = "7.1.8"
+release = 7
+arch = "x86_64"
+system = true
+license = "GPL-2.0-only"
+depends = ["linux"]
+file = "linux-headers-7.1.8-7-x86_64.pkg.tar.zst"
+size = 12980943
+sha256 = "600d5cd47695986ff618b19dfd03cfb58b28aea1f6c096e3556bb492beeccf01"
 
 [[package]]
 name = "lz4"
