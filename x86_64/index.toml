@@ -1,6 +1,6 @@
-# pwpm-signature ed25519 a2d3a255fb4aaa17 9b2de3a776106acfeb1c5b9414b3bb7938bf47f12d1c9bd9d3ea8698259c0a7760b097ef3e870e6d3ad0ace9344e1a8d08904c1150582ec260ac292c795a8f02
+# pwpm-signature ed25519 a2d3a255fb4aaa17 0c49578864031fa020a67baa9806aad742fc7960af9aa2e21ccb0d17cc272f13191f23f36bed7473b31cf6060d37df97cb9c07794762b486f9a236b4e28cb701
 format = 1
-generated = 1796418277
+generated = 1796420632
 files = "https://github.com/d0kt0rEu/ppr/releases/download/x86_64"
 
 [[package]]
@@ -474,14 +474,14 @@ sha256 = "0565e07b8fc3657f7571f242620369003f2886bb399b65936a22b182f5f466a4"
 [[package]]
 name = "idua-base"
 version = "4"
-release = 5
+release = 6
 arch = "x86_64"
 system = true
 license = "GPL-3.0-or-later"
 depends = []
-file = "idua-base-4-5-x86_64.pkg.tar.zst"
-size = 6340
-sha256 = "e71a239a513d0240359a0f2119fbcbfd5d3d080fe97205650096b452f6668be6"
+file = "idua-base-4-6-x86_64.pkg.tar.zst"
+size = 6411
+sha256 = "470fca99dab36c8916f733155f13fa83a4deba5bc24452dd063b7c8fc21746b7"
 
 [[package]]
 name = "idua-system"
@@ -726,14 +726,14 @@ sha256 = "045c6d40a1005b1363fa87803f68e3425e74bccac7cad98ec4e9b0f5508d8a53"
 [[package]]
 name = "linux"
 version = "7.1.8"
-release = 7
+release = 8
 arch = "x86_64"
 system = true
 license = "GPL-2.0-only"
 depends = ["idua-base", "kmod"]
-file = "linux-7.1.8-7-x86_64.pkg.tar.zst"
-size = 28972796
-sha256 = "685a71a6f462582f8da198dcbafd80396e6c98301a3ed168a37b190d5f21211b"
+file = "linux-7.1.8-8-x86_64.pkg.tar.zst"
+size = 28966520
+sha256 = "95ef858fdfe0556a6d4f88cb8d87a814501180509ff1c4f8b247513c531f1d64"
 
 [[package]]
 name = "linux-api-headers"
@@ -762,14 +762,14 @@ sha256 = "c2b89ef3cd8dd6d040efd85aa6e6b3186a96d78663b69b3bec345282617611ab"
 [[package]]
 name = "linux-headers"
 version = "7.1.8"
-release = 7
+release = 8
 arch = "x86_64"
 system = true
 license = "GPL-2.0-only"
 depends = ["linux"]
-file = "linux-headers-7.1.8-7-x86_64.pkg.tar.zst"
-size = 12980943
-sha256 = "600d5cd47695986ff618b19dfd03cfb58b28aea1f6c096e3556bb492beeccf01"
+file = "linux-headers-7.1.8-8-x86_64.pkg.tar.zst"
+size = 12982570
+sha256 = "cb37aa80deff76de8000a24e0b249d1dac0d583354e7603ecfdf8fdc9e7370d0"
 
 [[package]]
 name = "lz4"
