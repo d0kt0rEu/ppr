@@ -1,6 +1,6 @@
-# pwpm-signature ed25519 a2d3a255fb4aaa17 a6463a03832b8ade29e503f8385eb06e7a46ccd055af8898498f7af720e89a9772daeb5091fd1198e66ae1e4efd12ff70ea939619a1cea9d437e1a9eb87e3b08
+# pwpm-signature ed25519 a2d3a255fb4aaa17 8183e5e2625b15f0985445db1c666301f9d4a15513a1c9988783603ad5f70d3a3a6e8dce0df2314a91bb739b137dd04e4048a0ba2f59a7ddf4bb820e06dfeb05
 format = 1
-generated = 1796416785
+generated = 1796417127
 files = "https://github.com/d0kt0rEu/ppr/releases/download/x86_64"
 
 [[package]]
@@ -650,6 +650,18 @@ depends = []
 file = "libpsl-0.23.3-2-x86_64.pkg.tar.zst"
 size = 73583
 sha256 = "6c2164afd9986052229f9fe6ed746efe0fc6353cd7187fcbffa6aa30cbdf0c74"
+
+[[package]]
+name = "libssh2"
+version = "1.11.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "BSD-3-Clause"
+depends = []
+file = "libssh2-1.11.1-1-x86_64.pkg.tar.zst"
+size = 179707
+sha256 = "43589dea94169a1924fa970b3dc637ae85a7f3136d7e63959b27d5089bd3286c"
 
 [[package]]
 name = "libtasn1"
