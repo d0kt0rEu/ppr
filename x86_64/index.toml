@@ -1,6 +1,6 @@
-# pwpm-signature ed25519 a2d3a255fb4aaa17 1638db075fbfda9aa545a2895a72c7ed6f57f922ae74e9d2bf0a8e4207574e64c68af0f4561265c1947bd9a72bfc969ea35e9870e6889100302d979c76eabd0e
+# pwpm-signature ed25519 a2d3a255fb4aaa17 82fd827cce97a54f43ed0ddea8a3c816f47e636a16ce9468b3a0fac94996bb5ea254f7f71c725ce6d9d90ad626120a68ef75e1415117533ab78b81bb83de1d0d
 format = 1
-generated = 1796397749
+generated = 1796415196
 files = "https://github.com/d0kt0rEu/ppr/releases/download/x86_64"
 
 [[package]]
@@ -54,14 +54,14 @@ sha256 = "552d361cdcf6cf986c04eaa1946c9b5adb5278da256f612e1eda630b4c6b2fec"
 [[package]]
 name = "base-devel"
 version = "1"
-release = 1
+release = 2
 arch = "x86_64"
 system = true
 license = "GPL-3.0-or-later"
-depends = ["man-pages", "iana-etc", "glibc", "zlib", "bzip2", "xz", "lz4", "zstd", "file", "readline", "pcre2", "m4", "bc", "flex", "tcl", "expect", "dejagnu", "pkgconf", "binutils", "gmp", "mpfr", "mpc", "attr", "acl", "libcap", "libxcrypt", "shadow", "gcc", "ncurses", "sed", "psmisc", "gettext", "bison", "grep", "bash", "libtool", "gdbm", "gperf", "expat", "inetutils", "less", "perl", "autoconf", "automake", "openssl", "libelf", "libffi", "sqlite", "python", "flit-core", "packaging", "wheel", "setuptools", "ninja", "meson", "kmod", "coreutils", "diffutils", "gawk", "findutils", "groff", "gzip", "iproute2", "kbd", "libpipeline", "make", "patch", "tar", "texinfo", "vim", "markupsafe", "jinja2", "systemd", "dbus", "man-db", "procps-ng", "util-linux", "e2fsprogs", "mpdecimal", "tzdata", "idua-base", "pwpm", "make-ca", "curl"]
-file = "base-devel-1-1-x86_64.pkg.tar.zst"
-size = 898
-sha256 = "0187666e9b1ff6cb51886beedcbc05c19777775741f4af1c11d0ed27ba07e046"
+depends = ["man-pages", "iana-etc", "linux-api-headers", "glibc", "zlib", "bzip2", "xz", "lz4", "zstd", "file", "readline", "pcre2", "m4", "bc", "flex", "tcl", "expect", "dejagnu", "pkgconf", "binutils", "gmp", "mpfr", "mpc", "attr", "acl", "libcap", "libxcrypt", "shadow", "gcc", "ncurses", "sed", "psmisc", "gettext", "bison", "grep", "bash", "libtool", "gdbm", "gperf", "expat", "inetutils", "less", "perl", "autoconf", "automake", "openssl", "libelf", "libffi", "sqlite", "python", "flit-core", "packaging", "wheel", "setuptools", "ninja", "meson", "kmod", "coreutils", "diffutils", "gawk", "findutils", "groff", "gzip", "iproute2", "kbd", "libpipeline", "make", "patch", "tar", "texinfo", "vim", "markupsafe", "jinja2", "systemd", "dbus", "man-db", "procps-ng", "util-linux", "e2fsprogs", "mpdecimal", "tzdata", "idua-base", "pwpm", "make-ca", "curl"]
+file = "base-devel-1-2-x86_64.pkg.tar.zst"
+size = 908
+sha256 = "d724b8753b1e7275bae227c3ebf21c396bcc16a1d6ceb6aec21819d50aa7f5c7"
 
 [[package]]
 name = "bash"
@@ -318,14 +318,14 @@ sha256 = "8d5f01ff08d90c55e17ad3adf5ad047b8d63ccb171679071c6e63cddf8ce42b6"
 [[package]]
 name = "gcc"
 version = "16.2.0"
-release = 2
+release = 3
 arch = "x86_64"
 system = true
 license = "unknown"
 depends = []
-file = "gcc-16.2.0-2-x86_64.pkg.tar.zst"
-size = 81992455
-sha256 = "083b0de10352cd3badaad90b8e7432fe211f6c13816dde77d52650f91e0fd5c6"
+file = "gcc-16.2.0-3-x86_64.pkg.tar.zst"
+size = 81988677
+sha256 = "3d542cab2503e8dd958d922db9837c6c8333005c1f135249df4a954a83321c25"
 
 [[package]]
 name = "gdbm"
@@ -674,6 +674,18 @@ depends = ["idua-base", "kmod"]
 file = "linux-7.1.8-5-x86_64.pkg.tar.zst"
 size = 28237294
 sha256 = "2435c1eead3d4f390372e3a4030ce3c4fc7ec28d192f03cd171ef78f8333a2b1"
+
+[[package]]
+name = "linux-api-headers"
+version = "7.1.8"
+release = 1
+arch = "x86_64"
+system = true
+license = "GPL-2.0-only WITH Linux-syscall-note"
+depends = []
+file = "linux-api-headers-7.1.8-1-x86_64.pkg.tar.zst"
+size = 1564808
+sha256 = "72846e3b293838c37aef53195338bd65fca0ac3a76102959e9aef42ca1c835c7"
 
 [[package]]
 name = "linux-firmware"
