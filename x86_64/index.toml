@@ -1,6 +1,6 @@
-# pwpm-signature ed25519 a2d3a255fb4aaa17 6da7cff2384d9d4a6bda356e25eaff1200e0d1f1547845bcf92fd17c0848b8e741770f4acce52eb22170a71ba7333a668a7a3932982d1c2579b45593905a5103
+# pwpm-signature ed25519 a2d3a255fb4aaa17 3ff84d6b9a666113f0c5e89c1a74fea385a3c1f27153365cd377491dc14cad379bdfc8396ec4f95185013ed604beff4f036507dc62a3df366839038fc5e32906
 format = 1
-generated = 1796430688
+generated = 1796486165
 files = "https://github.com/d0kt0rEu/ppr/releases/download/x86_64"
 
 [[package]]
@@ -2945,15 +2945,15 @@ sha256 = "1ee44219954a809e55aeb39c1841f442b6441caf0b06bfdf8e7f59c28ba770a6"
 
 [[package]]
 name = "pwpm"
-version = "0.2.3"
+version = "0.2.5"
 release = 1
 arch = "x86_64"
 system = true
 license = "GPL-3.0-or-later"
 depends = []
-file = "pwpm-0.2.3-1-x86_64.pkg.tar.zst"
-size = 1834974
-sha256 = "f6b55ef085535a73a0180391fab28d57f70f66b13223f59eff4102ddfd98dfdf"
+file = "pwpm-0.2.5-1-x86_64.pkg.tar.zst"
+size = 1835196
+sha256 = "ccdea5529ff1ffda48bc1628e93bedc2288a1561041cf2b0b20176c622efe53c"
 
 [[package]]
 name = "pygobject3"
