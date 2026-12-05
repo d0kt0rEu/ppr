@@ -1,6 +1,6 @@
-# pwpm-signature ed25519 a2d3a255fb4aaa17 67ca2abe229925ee8d9164bb70f34ee6ad1e90aad0c61108490abc97da37abc1fc12b903a440f52a3c94af207da274dae1acab76345f00356115982cc354530b
+# pwpm-signature ed25519 a2d3a255fb4aaa17 6da7cff2384d9d4a6bda356e25eaff1200e0d1f1547845bcf92fd17c0848b8e741770f4acce52eb22170a71ba7333a668a7a3932982d1c2579b45593905a5103
 format = 1
-generated = 1796423746
+generated = 1796430688
 files = "https://github.com/d0kt0rEu/ppr/releases/download/x86_64"
 
 [[package]]
@@ -26,6 +26,42 @@ depends = []
 file = "acl-2.4.0-2-x86_64.pkg.tar.zst"
 size = 97070
 sha256 = "c6afa443496ad7807e8c5d2b9f4cb7c550efb1186f71e53425169fefd69abfa4"
+
+[[package]]
+name = "alsa-lib"
+version = "1.2.16.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = []
+file = "alsa-lib-1.2.16.1-1-x86_64.pkg.tar.zst"
+size = 714543
+sha256 = "a0e9ac08fbd2c6eaff220298554cdd836e741c431d85b90986cfd8392afd7b98"
+
+[[package]]
+name = "alsa-utils"
+version = "1.2.16"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later"
+depends = ["alsa-lib"]
+file = "alsa-utils-1.2.16-1-x86_64.pkg.tar.zst"
+size = 1217560
+sha256 = "9cff266bcb25d553246db83e59e7624e1507fdb3930b7e2b8dbfbc1b13b07565"
+
+[[package]]
+name = "at-spi2-core"
+version = "2.60.6"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = ["glib2", "xtrans", "libx11", "libxext", "libfs", "libice", "libsm", "libxscrnsaver", "libxt", "libxmu", "libxpm", "libxaw", "libxfixes", "libxcomposite", "libxrender", "libxcursor", "libxdamage", "libfontenc", "libxfont2", "libxft", "libxi", "libxinerama", "libxrandr", "libxres", "libxtst", "libxv", "libxvmc", "libxxf86dga", "libxxf86vm", "libpciaccess", "libxkbfile", "libxshmfence", "libxpresent"]
+file = "at-spi2-core-2.60.6-1-x86_64.pkg.tar.zst"
+size = 632739
+sha256 = "078931a2668eaf526c0ba14e42f0d07b731f882c0bd6a8ad97178be889e5e783"
 
 [[package]]
 name = "attr"
@@ -88,6 +124,18 @@ size = 1916692
 sha256 = "5ae8025e01aa5cd5153bc26a1622438fb26671b768c31044d574921c3ec88772"
 
 [[package]]
+name = "bash-completion"
+version = "2.18.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later"
+depends = []
+file = "bash-completion-2.18.0-1-x86_64.pkg.tar.zst"
+size = 222168
+sha256 = "0af7bfb1f4c9589a592e628e7419c6e5e11049eb9333cf9136b5bafab3170840"
+
+[[package]]
 name = "bc"
 version = "7.0.3"
 release = 1
@@ -98,6 +146,18 @@ depends = []
 file = "bc-7.0.3-1-x86_64.pkg.tar.zst"
 size = 112909
 sha256 = "8fdfa6841440c2c3e7c637ebe9aedb9304d589a3c399b2b281e31d4e2f93e41a"
+
+[[package]]
+name = "bind-utils"
+version = "9.20.27"
+release = 1
+arch = "x86_64"
+system = false
+license = "MPL-2.0"
+depends = ["liburcu", "libuv", "json-c"]
+file = "bind-utils-9.20.27-1-x86_64.pkg.tar.zst"
+size = 1788782
+sha256 = "d2f20310427fb6f6f3c9c92424f1ca363ec7b8ffac93e47677209caeb3645ef3"
 
 [[package]]
 name = "binutils"
@@ -124,6 +184,42 @@ size = 747759
 sha256 = "faaae3cb0902282c11c63801eddfb0f7c8e0acc5d6d81a568718c0eb0a9cbc24"
 
 [[package]]
+name = "btop"
+version = "1.4.8"
+release = 1
+arch = "x86_64"
+system = false
+license = "Apache-2.0"
+depends = []
+file = "btop-1.4.8-1-x86_64.pkg.tar.zst"
+size = 716789
+sha256 = "aae7da4cac0581c8accbb772a03ffc1b0d575965d9c9d191a7a508d8525a0b07"
+
+[[package]]
+name = "btrfs-progs"
+version = "7.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-only AND LGPL-2.1-or-later"
+depends = ["lzo"]
+file = "btrfs-progs-7.1-1-x86_64.pkg.tar.zst"
+size = 965638
+sha256 = "4c8c3340b167423d8e8518d9072bcd7209a97fcbd801c4010cd0133c4340203b"
+
+[[package]]
+name = "bubblewrap"
+version = "0.11.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.0-or-later"
+depends = []
+file = "bubblewrap-0.11.2-1-x86_64.pkg.tar.zst"
+size = 31564
+sha256 = "2c571c00421519779961b9c40d24f0605fb6c8be4d0b33ce8ab8243ea5a92782"
+
+[[package]]
 name = "bzip2"
 version = "1.0.8"
 release = 2
@@ -134,6 +230,30 @@ depends = []
 file = "bzip2-1.0.8-2-x86_64.pkg.tar.zst"
 size = 443417
 sha256 = "ecbaf5a065da1b5da7d6708995e59f307f3ac8b19533a7deb210233bc89fa871"
+
+[[package]]
+name = "c-ares"
+version = "1.34.8"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["cmake"]
+file = "c-ares-1.34.8-1-x86_64.pkg.tar.zst"
+size = 177665
+sha256 = "bb02e4203cf6b00d3a69bb333e62e722dfc079a8344ae8d3a8faab9262138fa0"
+
+[[package]]
+name = "cairo"
+version = "1.18.4"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-only OR MPL-1.1"
+depends = ["libpng", "pixman", "fontconfig", "glib2", "xtrans", "libx11", "libxext", "libfs", "libice", "libsm", "libxscrnsaver", "libxt", "libxmu", "libxpm", "libxaw", "libxfixes", "libxcomposite", "libxrender", "libxcursor", "libxdamage", "libfontenc", "libxfont2", "libxft", "libxi", "libxinerama", "libxrandr", "libxres", "libxtst", "libxv", "libxvmc", "libxxf86dga", "libxxf86vm", "libpciaccess", "libxkbfile", "libxshmfence", "libxpresent"]
+file = "cairo-1.18.4-1-x86_64.pkg.tar.zst"
+size = 836122
+sha256 = "f9f0c83636b5f37a81baa5c2a56bd2db38f5ef02b2165ec17c9d8660bbeec36f"
 
 [[package]]
 name = "cmake"
@@ -184,6 +304,30 @@ size = 2849648
 sha256 = "e041ec85a49e4fb1d507c00c145691b6d91592f5e49151ef48dc2259716bb78a"
 
 [[package]]
+name = "cosmic-wallpapers"
+version = "1.12.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-or-later AND CC-BY-SA-4.0"
+depends = []
+file = "cosmic-wallpapers-1.12.0-1-x86_64.pkg.tar.zst"
+size = 17050847
+sha256 = "452cd72493d4023c7f26637cc1d0232d3345f761b7693681d43f12d00c456f1e"
+
+[[package]]
+name = "cpio"
+version = "2.15"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-or-later"
+depends = []
+file = "cpio-2.15-1-x86_64.pkg.tar.zst"
+size = 259450
+sha256 = "18ad3db448f0b1742c4840c65bf420f25a522efcfc89a5b92afb5c5b84583332"
+
+[[package]]
 name = "crun"
 version = "1.31"
 release = 1
@@ -232,6 +376,18 @@ size = 211822
 sha256 = "3b5f780d1dab4ab74272f72b9eaf9a647c05e91de79a9b6c02517fa9cb17d3ff"
 
 [[package]]
+name = "desktop-file-utils"
+version = "0.28"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later"
+depends = ["glib2"]
+file = "desktop-file-utils-0.28-1-x86_64.pkg.tar.zst"
+size = 46452
+sha256 = "ff0a23cf086b71ffad4eb66960e2a06954a856c27db8abb46496a4f1892882cc"
+
+[[package]]
 name = "diffutils"
 version = "3.12"
 release = 2
@@ -254,6 +410,42 @@ depends = []
 file = "docutils-0.23-1-x86_64.pkg.tar.zst"
 size = 1013169
 sha256 = "a991cf8ba09aba301e817459870e1e2ddaf97efbf080c54b39a63460d9cdd0da"
+
+[[package]]
+name = "dosfstools"
+version = "4.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-or-later"
+depends = []
+file = "dosfstools-4.2-1-x86_64.pkg.tar.zst"
+size = 132238
+sha256 = "44299629e88fd6d53dd3c591a4c0a9e7ee856ad431cb8ef038b237d03fa96473"
+
+[[package]]
+name = "dtc"
+version = "1.8.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later AND (GPL-2.0-or-later OR BSD-2-Clause)"
+depends = []
+file = "dtc-1.8.1-1-x86_64.pkg.tar.zst"
+size = 143645
+sha256 = "2f7dafc9b1a35712feeab5145b2b88a624de701f80fc228eea33d347de9e96bb"
+
+[[package]]
+name = "duktape"
+version = "2.7.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "duktape-2.7.0-1-x86_64.pkg.tar.zst"
+size = 229790
+sha256 = "32de9df50616a34b9d0cbe1ac0f391487b18ec937c3982cd4bb77dd17b4b6749"
 
 [[package]]
 name = "e2fsprogs"
@@ -316,6 +508,18 @@ size = 170799
 sha256 = "ff9558d39e089737dc67516a2cae033fb32b560d5543d3ed02382dc969045ce7"
 
 [[package]]
+name = "fastfetch"
+version = "2.72.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "fastfetch-2.72.0-1-x86_64.pkg.tar.zst"
+size = 966778
+sha256 = "512ad2f30665f359aa15804c13f8bc3d1f65d87599583bf9abf607b9898ea500"
+
+[[package]]
 name = "file"
 version = "5.48"
 release = 2
@@ -364,6 +568,66 @@ size = 97971
 sha256 = "b02ac87fcdc5ab40dc1bceeeb198b47b9d368febf6bb58fc70ad900736769560"
 
 [[package]]
+name = "fontconfig"
+version = "2.18.3"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["freetype2"]
+file = "fontconfig-2.18.3-1-x86_64.pkg.tar.zst"
+size = 657383
+sha256 = "ab797e11cec6ec1c2aa61002ca3eaeaa90a7b7579bb8937ae1c72c279e66da8a"
+
+[[package]]
+name = "freetype2"
+version = "2.14.3"
+release = 1
+arch = "x86_64"
+system = false
+license = "FTL OR GPL-2.0-or-later"
+depends = []
+file = "freetype2-2.14.3-1-x86_64.pkg.tar.zst"
+size = 553272
+sha256 = "e7160963df475ae222d823509f709e217ba7341e0bafc489197ef0e0b151cfc8"
+
+[[package]]
+name = "fribidi"
+version = "1.0.16"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = []
+file = "fribidi-1.0.16-1-x86_64.pkg.tar.zst"
+size = 50320
+sha256 = "239281b8e2a36314f2ecc658c45c607351b8efc87f71eb310e99f1131eb8ac56"
+
+[[package]]
+name = "fuse-overlayfs"
+version = "1.18"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later"
+depends = ["fuse3"]
+file = "fuse-overlayfs-1.18-1-x86_64.pkg.tar.zst"
+size = 46682
+sha256 = "8034d05081a70ead037fac51e80c6b2fc387cc988c6134fbe74af9bfc660c092"
+
+[[package]]
+name = "fuse3"
+version = "3.18.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-only AND GPL-2.0-only"
+depends = []
+file = "fuse3-3.18.2-1-x86_64.pkg.tar.zst"
+size = 1321056
+sha256 = "734cb3709b216b4319b66293abbe019ebc55c2ae926c7a560d12e39516759328"
+
+[[package]]
 name = "gawk"
 version = "5.4.1"
 release = 2
@@ -388,6 +652,18 @@ size = 81988677
 sha256 = "3d542cab2503e8dd958d922db9837c6c8333005c1f135249df4a954a83321c25"
 
 [[package]]
+name = "gdb"
+version = "17.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-or-later"
+depends = ["six"]
+file = "gdb-17.2-1-x86_64.pkg.tar.zst"
+size = 5123561
+sha256 = "68c45e3a0e145fde2117f9c61a6c745edc81baa0fa82f263117c310a12bfb510"
+
+[[package]]
 name = "gdbm"
 version = "1.26"
 release = 2
@@ -398,6 +674,18 @@ depends = []
 file = "gdbm-1.26-2-x86_64.pkg.tar.zst"
 size = 238515
 sha256 = "eddc6572dbe81bfe3d50c7006b4c1cc18dd562a98d660042d1d5891a48b24a23"
+
+[[package]]
+name = "gdk-pixbuf"
+version = "2.44.7"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = ["glib2", "shared-mime-info", "docutils"]
+file = "gdk-pixbuf-2.44.7-1-x86_64.pkg.tar.zst"
+size = 5851850
+sha256 = "80c60754d500d5d5a95a8519084c904db28a8cc3cd517ab22a8a13e298015765"
 
 [[package]]
 name = "gettext"
@@ -422,6 +710,18 @@ depends = ["curl", "openssl", "zlib", "expat", "pcre2", "perl", "python"]
 file = "git-2.55.0-2-x86_64.pkg.tar.zst"
 size = 6803005
 sha256 = "b8cac3856c5c7e6eafb1873c01e535731988785f202f942ea96c851216cbfa8e"
+
+[[package]]
+name = "glad"
+version = "2.0.8"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "glad-2.0.8-1-x86_64.pkg.tar.zst"
+size = 480973
+sha256 = "cf50015bc50356cfcbf0bd54f1d188454f33ed92c6318118f376bcc17464eded"
 
 [[package]]
 name = "glib2"
@@ -458,6 +758,18 @@ depends = ["cmake", "spirv-tools"]
 file = "glslang-16.5.0-1-x86_64.pkg.tar.zst"
 size = 1431100
 sha256 = "baf534dcd2b6c5775caa40f24c19625fb570e20ae81b682684c88f7757703730"
+
+[[package]]
+name = "glslc"
+version = "2026.3"
+release = 1
+arch = "x86_64"
+system = false
+license = "Apache-2.0"
+depends = ["cmake", "glslang", "spirv-tools"]
+file = "glslc-2026.3-1-x86_64.pkg.tar.zst"
+size = 78117
+sha256 = "f5e8ef817dade18208fd3f80dda9783a6354c7a503ce9d7d3bf99ecd6437f68c"
 
 [[package]]
 name = "gmp"
@@ -532,6 +844,30 @@ size = 325038
 sha256 = "ccfad79529627311e10b531a2324581e1ff04924dcaec70191b95b08ad5fe3f5"
 
 [[package]]
+name = "graphene"
+version = "1.10.8"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["glib2"]
+file = "graphene-1.10.8-1-x86_64.pkg.tar.zst"
+size = 225787
+sha256 = "16216b73d0f32ccbab5e385b3e91225758dd3f41ea4b2a5b70624c7cea829b24"
+
+[[package]]
+name = "graphite2"
+version = "1.3.14"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later OR MPL-2.0 OR GPL-2.0-or-later"
+depends = ["cmake"]
+file = "graphite2-1.3.14-1-x86_64.pkg.tar.zst"
+size = 100960
+sha256 = "0753610dc6f38e5b945d45cd6973e4da16589d124f6bcd0d98cbc3b80abe3b75"
+
+[[package]]
 name = "grep"
 version = "3.12"
 release = 2
@@ -556,6 +892,54 @@ size = 5049499
 sha256 = "24227cc88e0258ede6f4fa76ef6e8b9cd85212a62e165da9b3f774ffb355c8c9"
 
 [[package]]
+name = "gsettings-desktop-schemas"
+version = "50.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = ["glib2"]
+file = "gsettings-desktop-schemas-50.1-1-x86_64.pkg.tar.zst"
+size = 831516
+sha256 = "edec53ff1792ffa70512383bd0ee57ac768f4783bbfaf82dbfffe84e74388864"
+
+[[package]]
+name = "gst10-plugins-bad"
+version = "1.28.6"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = ["gst10-plugins-base"]
+file = "gst10-plugins-bad-1.28.6-1-x86_64.pkg.tar.zst"
+size = 3045236
+sha256 = "a61f33b4584098cd7b6f4fda9f2cac8518179135dd5622835ce45356f91dbf2a"
+
+[[package]]
+name = "gst10-plugins-base"
+version = "1.28.6"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = ["gstreamer10"]
+file = "gst10-plugins-base-1.28.6-1-x86_64.pkg.tar.zst"
+size = 1989527
+sha256 = "ff95b4f437bf0b44fcda4e91a7db233ee75ff560e83b6c163fa30b35ab32cd6b"
+
+[[package]]
+name = "gstreamer10"
+version = "1.28.6"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = ["glib2"]
+file = "gstreamer10-1.28.6-1-x86_64.pkg.tar.zst"
+size = 1798027
+sha256 = "bcb09d60b735fb9a6d92eb32aaec0fb75c27bd53d16431ffa4af223ab97efad4"
+
+[[package]]
 name = "gzip"
 version = "1.14"
 release = 2
@@ -566,6 +950,66 @@ depends = []
 file = "gzip-1.14-2-x86_64.pkg.tar.zst"
 size = 82545
 sha256 = "dcccbf639b1f5e359509fcfc58beaa1af2f8c09c2e5ea2898c687ecf5081654b"
+
+[[package]]
+name = "harfbuzz"
+version = "14.3.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["freetype2", "glib2", "graphite2", "icu"]
+file = "harfbuzz-14.3.1-1-x86_64.pkg.tar.zst"
+size = 1930677
+sha256 = "f60519c2844176823f2cc287052f2d422cdae9fcd9e0c1f9c95cacf17bbb46fe"
+
+[[package]]
+name = "hdparm"
+version = "9.65"
+release = 1
+arch = "x86_64"
+system = false
+license = "LicenseRef-hdparm"
+depends = []
+file = "hdparm-9.65-1-x86_64.pkg.tar.zst"
+size = 71237
+sha256 = "52a58842bd576732aafed321567933caad3c2f64a0bcf3e62f2baa416049bf6c"
+
+[[package]]
+name = "hicolor-icon-theme"
+version = "0.18"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-only"
+depends = []
+file = "hicolor-icon-theme-0.18-1-x86_64.pkg.tar.zst"
+size = 10707
+sha256 = "f4d83dd01e42f0df1c0905ed09f212383cf5953a94643c30366f6a218fdef6d1"
+
+[[package]]
+name = "htop"
+version = "3.5.3"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later"
+depends = []
+file = "htop-3.5.3-1-x86_64.pkg.tar.zst"
+size = 165715
+sha256 = "ae2ce6a2de732c9bfe97c194f9e51967ed7cba7bf0dec009802a1901f093c246"
+
+[[package]]
+name = "hwdata"
+version = "0.410"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later OR XFree86-1.1"
+depends = []
+file = "hwdata-0.410-1-x86_64.pkg.tar.zst"
+size = 1774897
+sha256 = "876c4c8cb4fcb26ae61d936e190b5c4ed9a1e3630394f8bc189805a8d95f79ed"
 
 [[package]]
 name = "iana-etc"
@@ -628,6 +1072,18 @@ size = 256627
 sha256 = "4cebbc433ce21f56d7370e3c7b7b616fcb376d24248471874e15f0cd9fe351f7"
 
 [[package]]
+name = "inih"
+version = "62"
+release = 1
+arch = "x86_64"
+system = false
+license = "BSD-3-Clause"
+depends = []
+file = "inih-62-1-x86_64.pkg.tar.zst"
+size = 21116
+sha256 = "c436427bd69b9fa0a505612b33a5d2b14da96da0a00694ca6958a79f990f1f78"
+
+[[package]]
 name = "iproute2"
 version = "7.1.0"
 release = 1
@@ -638,6 +1094,18 @@ depends = []
 file = "iproute2-7.1.0-1-x86_64.pkg.tar.zst"
 size = 905272
 sha256 = "2c764b7afe862fbb19c74bdf535120caca5f8c8b7eaaf38eb57e0f4058a517a8"
+
+[[package]]
+name = "iso-codes"
+version = "4.20.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = []
+file = "iso-codes-4.20.1-1-x86_64.pkg.tar.zst"
+size = 3876215
+sha256 = "4ba96ce215a4d255b229f65796874aa348eb19061c8565d69de5dc32297af41b"
 
 [[package]]
 name = "iwd"
@@ -676,6 +1144,18 @@ size = 319551
 sha256 = "408717ccd0e058eaf616af14db3d7f0505b37faa05c7df36dde1ef5f44730f6b"
 
 [[package]]
+name = "jq"
+version = "1.8.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "jq-1.8.2-1-x86_64.pkg.tar.zst"
+size = 404025
+sha256 = "3f145a7e5e5c9091ab6ae3eccb69b1e6f6804a568eee70b9d4963bcf3b533aa0"
+
+[[package]]
 name = "json-c"
 version = "0.19"
 release = 1
@@ -686,6 +1166,18 @@ depends = ["cmake"]
 file = "json-c-0.19-1-x86_64.pkg.tar.zst"
 size = 60401
 sha256 = "c4c8c64114411fb58a94e9d78a976946278a692b202d5e865d0249c55f8f869f"
+
+[[package]]
+name = "json-glib"
+version = "1.10.8"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = ["glib2"]
+file = "json-glib-1.10.8-1-x86_64.pkg.tar.zst"
+size = 235768
+sha256 = "fa0a351d095c0ec993f0a005fcf8f2a0781f30b5ddc7d429673c932f246c0dc3"
 
 [[package]]
 name = "kbd"
@@ -712,6 +1204,30 @@ size = 109012
 sha256 = "2b34728b7d79e2138166fe48d1cc9d17dbcca89dc93d0874a7805e3fe3fd4115"
 
 [[package]]
+name = "lame"
+version = "3.100"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.0-or-later"
+depends = []
+file = "lame-3.100-1-x86_64.pkg.tar.zst"
+size = 243327
+sha256 = "df5b3afb93dde3790ef6957abc97cda44738351f7d91c8f46c50d2b58c35e800"
+
+[[package]]
+name = "lazygit"
+version = "0.67.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["git"]
+file = "lazygit-0.67.0-1-x86_64.pkg.tar.zst"
+size = 6565503
+sha256 = "8036076e740ab29f28a4838f7c6b3208910734dfb9fe637f90f887bc2caababd"
+
+[[package]]
 name = "less"
 version = "704"
 release = 1
@@ -722,6 +1238,30 @@ depends = []
 file = "less-704-1-x86_64.pkg.tar.zst"
 size = 156520
 sha256 = "b3a9372508c34bc5783d657972af51363630e86bcbecfa56e873182a51a12c10"
+
+[[package]]
+name = "libaio"
+version = "0.3.113"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = []
+file = "libaio-0.3.113-1-x86_64.pkg.tar.zst"
+size = 5457
+sha256 = "9ce5a5a6e1d1a2c4be28e26a32c2abcf8c1a3a40edd945b411fef9b199639149"
+
+[[package]]
+name = "libarchive"
+version = "3.8.9"
+release = 1
+arch = "x86_64"
+system = false
+license = "BSD-2-Clause"
+depends = []
+file = "libarchive-3.8.9-1-x86_64.pkg.tar.zst"
+size = 507226
+sha256 = "44388ade1bbd1cb590c508ebe41670220fb26f51c2f3611fd4b5bb4122c6075d"
 
 [[package]]
 name = "libassuan"
@@ -748,6 +1288,18 @@ size = 74456
 sha256 = "a5cd58fb8135ab8484fa8b675dbf69242023822b21992e1ccb23f732e3196b7f"
 
 [[package]]
+name = "libdisplay-info"
+version = "0.4.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["hwdata"]
+file = "libdisplay-info-0.4.0-1-x86_64.pkg.tar.zst"
+size = 127925
+sha256 = "faead482fbf67a159316f5bbc073888696e1f0348311e404cccfc901d1732c6d"
+
+[[package]]
 name = "libdrm"
 version = "2.4.134"
 release = 1
@@ -772,6 +1324,30 @@ size = 58845
 sha256 = "711ac7c32f7d9ecaa0ee21e3bdccb8da344d7e4185e4acd52192c982dea7f7a0"
 
 [[package]]
+name = "libevdev"
+version = "1.13.6"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "libevdev-1.13.6-1-x86_64.pkg.tar.zst"
+size = 64047
+sha256 = "46ceb0ccfaed438c2fd6047ac52c82bfc9b86f0037498cda60cd8a562beea3d1"
+
+[[package]]
+name = "libevent"
+version = "2.1.13"
+release = 1
+arch = "x86_64"
+system = false
+license = "BSD-3-Clause"
+depends = []
+file = "libevent-2.1.13-1-x86_64.pkg.tar.zst"
+size = 278617
+sha256 = "11172da0bc788ddadac7543d123bc7b952f9551ff4b021740aaec2da4111e1a3"
+
+[[package]]
 name = "libffi"
 version = "3.8.0"
 release = 3
@@ -782,6 +1358,42 @@ depends = []
 file = "libffi-3.8.0-3-x86_64.pkg.tar.zst"
 size = 52084
 sha256 = "7c8b8d4659ff396addcc42e25231e781a8026a303b497740b5d772980136b35f"
+
+[[package]]
+name = "libfontenc"
+version = "1.1.9"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxdamage"]
+file = "libfontenc-1.1.9-1-x86_64.pkg.tar.zst"
+size = 14606
+sha256 = "9f2521f6fbd93cfdab22531fda8c6430984860acac380a2a10dedd030441cbc0"
+
+[[package]]
+name = "libfs"
+version = "1.0.10"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxext"]
+file = "libfs-1.0.10-1-x86_64.pkg.tar.zst"
+size = 26919
+sha256 = "2028f3a5d970dc2c896f525844439e1417106c9423a7987bcab2d493d9334860"
+
+[[package]]
+name = "libfyaml"
+version = "0.9.6"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "libfyaml-0.9.6-1-x86_64.pkg.tar.zst"
+size = 473492
+sha256 = "2e18a6186be61eae42c41868d5158f4b40bf2dd59ff4b0bfd23b4394d8b8509f"
 
 [[package]]
 name = "libgcrypt"
@@ -796,6 +1408,18 @@ size = 865849
 sha256 = "eb56ed18218b672577445148ccb16a1fbb0b219bd623f3c22766c50a896c57ca"
 
 [[package]]
+name = "libglvnd"
+version = "1.7.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libx11", "libxext"]
+file = "libglvnd-1.7.0-1-x86_64.pkg.tar.zst"
+size = 375604
+sha256 = "c6ca5a262a088e1f0c65a13838880e7fbad9d250279374de94f6dd0c3ccb6084"
+
+[[package]]
 name = "libgpg-error"
 version = "1.61"
 release = 1
@@ -808,6 +1432,54 @@ size = 270907
 sha256 = "140986e6a4622e07be0939644d047a406c7b137455b749a735340405091231e4"
 
 [[package]]
+name = "libgudev"
+version = "238"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = ["glib2"]
+file = "libgudev-238-1-x86_64.pkg.tar.zst"
+size = 25778
+sha256 = "b03ee3ef11acdb3f71ec40b17356e33bc5117053af8030f9e0a0f1c20acd5974"
+
+[[package]]
+name = "libice"
+version = "1.1.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libfs"]
+file = "libice-1.1.2-1-x86_64.pkg.tar.zst"
+size = 82039
+sha256 = "b6206f848e8de6e12569c4d392aa10cbad0053a4e352702ac984a38d33a0cf8b"
+
+[[package]]
+name = "libinput"
+version = "1.31.3"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libevdev", "mtdev"]
+file = "libinput-1.31.3-1-x86_64.pkg.tar.zst"
+size = 370402
+sha256 = "1e15f026ff3e40fc6a8820e3d9b245a9f573512b52a5da719e6fabda78329808"
+
+[[package]]
+name = "libjpeg"
+version = "3.2.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "IJG AND BSD-3-Clause AND Zlib"
+depends = ["cmake"]
+file = "libjpeg-3.2.0-1-x86_64.pkg.tar.zst"
+size = 598021
+sha256 = "86014646747e692cb0471b72bdce5664a9f00a29ea8936dac02bcd206f6a7c09"
+
+[[package]]
 name = "libksba"
 version = "1.8.0"
 release = 1
@@ -818,6 +1490,18 @@ depends = ["libgpg-error"]
 file = "libksba-1.8.0-1-x86_64.pkg.tar.zst"
 size = 151933
 sha256 = "09838d23067215b5c16170cc7d18989c0107926bcb8cba08ec470ed2d413b009"
+
+[[package]]
+name = "liblinear"
+version = "250"
+release = 1
+arch = "x86_64"
+system = false
+license = "BSD-3-Clause"
+depends = []
+file = "liblinear-250-1-x86_64.pkg.tar.zst"
+size = 42680
+sha256 = "84c2f9a9a0cbf94dbc6191d0856276cdb0f229763ce78f95fcff22fc09ab2948"
 
 [[package]]
 name = "libmnl"
@@ -844,6 +1528,42 @@ size = 77699
 sha256 = "69f27c3a6d6460f6dbd446dfaa7ffb46c0c113e5e4aa918f7434a8d588493a69"
 
 [[package]]
+name = "libogg"
+version = "1.3.6"
+release = 1
+arch = "x86_64"
+system = false
+license = "BSD-3-Clause"
+depends = []
+file = "libogg-1.3.6-1-x86_64.pkg.tar.zst"
+size = 195928
+sha256 = "ee8f0d8b759428da6538df51935d2bdcf6262265badef7fad090ca20a289902e"
+
+[[package]]
+name = "libpcap"
+version = "1.10.6"
+release = 1
+arch = "x86_64"
+system = false
+license = "BSD-3-Clause"
+depends = []
+file = "libpcap-1.10.6-1-x86_64.pkg.tar.zst"
+size = 250450
+sha256 = "a8be52b76c53e7181eb18ec41e84fd8d6e681c9a4a73b740d95901b20fc0045d"
+
+[[package]]
+name = "libpciaccess"
+version = "0.19"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxxf86vm"]
+file = "libpciaccess-0.19-1-x86_64.pkg.tar.zst"
+size = 21917
+sha256 = "1269ca7b7a21b872270bb8f084d37d849323bdad3d844e0ab71174988d7bc313"
+
+[[package]]
 name = "libpipeline"
 version = "1.5.8"
 release = 2
@@ -854,6 +1574,18 @@ depends = []
 file = "libpipeline-1.5.8-2-x86_64.pkg.tar.zst"
 size = 40605
 sha256 = "8ccb96bbc784c8cb206019461afe67d8d57bf65c8f5f23bc902d52a1be8fb6b6"
+
+[[package]]
+name = "libpng"
+version = "1.6.58"
+release = 1
+arch = "x86_64"
+system = false
+license = "libpng-2.0"
+depends = []
+file = "libpng-1.6.58-1-x86_64.pkg.tar.zst"
+size = 233448
+sha256 = "1af2c450f8becc4a57cb6bc308b3df7787ebcfa6aa650ec9f41e5fd8cae5fa00"
 
 [[package]]
 name = "libpsl"
@@ -880,6 +1612,42 @@ size = 76480
 sha256 = "ea15b22b3610d1f5df82e8f25501b0c874d9feb40e2a803f0988f4497c21faba"
 
 [[package]]
+name = "libslirp"
+version = "4.9.3"
+release = 1
+arch = "x86_64"
+system = false
+license = "BSD-3-Clause"
+depends = ["glib2"]
+file = "libslirp-4.9.3-1-x86_64.pkg.tar.zst"
+size = 73710
+sha256 = "cdf6810dd84136d0d013c6aea90a4799bda2cfd267b7a66f57c278a7def37a84"
+
+[[package]]
+name = "libsm"
+version = "1.2.6"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libice"]
+file = "libsm-1.2.6-1-x86_64.pkg.tar.zst"
+size = 45561
+sha256 = "3565e885ef0d7b2b9db0ae858a7e05ee7bc35013b5fd8ae9141922879ffbd82e"
+
+[[package]]
+name = "libsndfile"
+version = "1.2.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = []
+file = "libsndfile-1.2.2-1-x86_64.pkg.tar.zst"
+size = 298618
+sha256 = "6f00b6eef4a61a17daf88d84dbb87d569ff4361ab54e28d05ac9375140292268"
+
+[[package]]
 name = "libssh2"
 version = "1.11.1"
 release = 1
@@ -904,6 +1672,18 @@ size = 81354
 sha256 = "d72ce59729c45debb957c02fd9dd72bc8e1e41db1d502a58fbce22ebe9268c28"
 
 [[package]]
+name = "libtirpc"
+version = "1.3.7"
+release = 1
+arch = "x86_64"
+system = false
+license = "BSD-3-Clause"
+depends = []
+file = "libtirpc-1.3.7-1-x86_64.pkg.tar.zst"
+size = 127986
+sha256 = "e2c02a94fdfe6f223623aa0d6301f015cf40ca9f9abdbb134c6043cf833b9fdd"
+
+[[package]]
 name = "libtool"
 version = "2.6.2"
 release = 2
@@ -914,6 +1694,42 @@ depends = []
 file = "libtool-2.6.2-2-x86_64.pkg.tar.zst"
 size = 409475
 sha256 = "e16893b157e21d7539aa8c7ed5262a3f31dcb90effc241606f6b4c0f5a518e75"
+
+[[package]]
+name = "liburcu"
+version = "0.15.6"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later AND MIT"
+depends = []
+file = "liburcu-0.15.6-1-x86_64.pkg.tar.zst"
+size = 137374
+sha256 = "b7a0a85cdc200069b8c910f3c8d5c4723f8a0bf022ba54be4729cf3156afc6f6"
+
+[[package]]
+name = "libusb"
+version = "1.0.30"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = []
+file = "libusb-1.0.30-1-x86_64.pkg.tar.zst"
+size = 75078
+sha256 = "a2af2a6ae6d985052ebb5323f0806d1c8500d6226b56245529ddb651839342cf"
+
+[[package]]
+name = "libuv"
+version = "1.52.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "libuv-1.52.1-1-x86_64.pkg.tar.zst"
+size = 111493
+sha256 = "ca68f0de6a9dcaeff1cf24ef0c23652b7958be55b3b0884a47ac0c509d3b251b"
 
 [[package]]
 name = "libva"
@@ -928,6 +1744,90 @@ size = 185763
 sha256 = "01ee30317fbe69388dd77502338808205d12fb5124596c9198af1b3c31f84eb1"
 
 [[package]]
+name = "libvorbis"
+version = "1.3.7"
+release = 1
+arch = "x86_64"
+system = false
+license = "BSD-3-Clause"
+depends = ["libogg"]
+file = "libvorbis-1.3.7-1-x86_64.pkg.tar.zst"
+size = 850768
+sha256 = "e00eaedb8a61e23bc921e103a0dc8d8f651062c072ebf6020809fed44e41da8f"
+
+[[package]]
+name = "libwebp"
+version = "1.6.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "BSD-3-Clause"
+depends = []
+file = "libwebp-1.6.0-1-x86_64.pkg.tar.zst"
+size = 364745
+sha256 = "2aea6eb0193372af99fb7eeaa2b67d500920b222f1339709510b55f57af587f3"
+
+[[package]]
+name = "libx11"
+version = "1.8.13"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "xtrans"]
+file = "libx11-1.8.13-1-x86_64.pkg.tar.zst"
+size = 1455156
+sha256 = "445e2e19d4abea378e2480f47b20e1826bcca4cddd3af68bc750179ed09998e0"
+
+[[package]]
+name = "libxau"
+version = "1.0.12"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["xorgproto"]
+file = "libxau-1.0.12-1-x86_64.pkg.tar.zst"
+size = 9306
+sha256 = "ec0fdf052baaa0c60a6967d7566664affba70cb234cec68d2186e16742f35ef5"
+
+[[package]]
+name = "libxaw"
+version = "1.0.16"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxpm"]
+file = "libxaw-1.0.16-1-x86_64.pkg.tar.zst"
+size = 370281
+sha256 = "95a6ae4ad59b926c35c3d41813b03ef0e9448e2611ea258b485be456cdf62edc"
+
+[[package]]
+name = "libxcb"
+version = "1.17.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libxau", "xcb-proto"]
+file = "libxcb-1.17.0-1-x86_64.pkg.tar.zst"
+size = 519200
+sha256 = "d2b52dce5c7c677b342e1e487963824daaf78250cbe0776691544951d76af7ee"
+
+[[package]]
+name = "libxcomposite"
+version = "0.4.7"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxfixes"]
+file = "libxcomposite-0.4.7-1-x86_64.pkg.tar.zst"
+size = 9560
+sha256 = "ec2a919b200fb1365f25273f47f04df6983e1a35fd6aeea80f297905f74b4120"
+
+[[package]]
 name = "libxcrypt"
 version = "4.5.2"
 release = 2
@@ -938,6 +1838,150 @@ depends = []
 file = "libxcrypt-4.5.2-2-x86_64.pkg.tar.zst"
 size = 95389
 sha256 = "2f2309bd11bc1454ab74d0aa193b27c5954017f3c59afebcb10575bd98051538"
+
+[[package]]
+name = "libxcursor"
+version = "1.2.3"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxrender"]
+file = "libxcursor-1.2.3-1-x86_64.pkg.tar.zst"
+size = 32131
+sha256 = "211b2315abb60cf2e140ee4e6657184d502d21227c919d50ce41f36246eef3dd"
+
+[[package]]
+name = "libxcvt"
+version = "0.1.3"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "libxcvt-0.1.3-1-x86_64.pkg.tar.zst"
+size = 8809
+sha256 = "ca82050579ab054c472e98b00fe21bb7551a5f0fba0565d9d7c493dc3a3061e5"
+
+[[package]]
+name = "libxdamage"
+version = "1.1.7"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxcursor"]
+file = "libxdamage-1.1.7-1-x86_64.pkg.tar.zst"
+size = 5512
+sha256 = "3af642d621b047b3c1cb9c5b37f7ad64d7eb650ecca2fe76f85fc482a9447b2f"
+
+[[package]]
+name = "libxext"
+version = "1.3.7"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libx11"]
+file = "libxext-1.3.7-1-x86_64.pkg.tar.zst"
+size = 73176
+sha256 = "6f8cfc3e7bb310d4911ec983eaa74e8304667e902d01868694ec3b707696c954"
+
+[[package]]
+name = "libxfce4util"
+version = "4.20.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.0-or-later"
+depends = ["glib2"]
+file = "libxfce4util-4.20.1-1-x86_64.pkg.tar.zst"
+size = 143510
+sha256 = "fc06a209408b012941a918dbed64cb605dc618878c048da7b97a1a0db963ab76"
+
+[[package]]
+name = "libxfixes"
+version = "6.0.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxaw"]
+file = "libxfixes-6.0.2-1-x86_64.pkg.tar.zst"
+size = 12131
+sha256 = "ae56be6ac0e4d290cac6e8e2f9b5329e02cdcd6bc6a3ecb911b7f0cffa9fffc3"
+
+[[package]]
+name = "libxfont2"
+version = "2.0.9"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libfontenc"]
+file = "libxfont2-2.0.9-1-x86_64.pkg.tar.zst"
+size = 98352
+sha256 = "2d3e683237746b4d4a79600cafa85d0ebb31eadad68c6ab8997e13a013543dd4"
+
+[[package]]
+name = "libxft"
+version = "2.3.9"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxfont2"]
+file = "libxft-2.3.9-1-x86_64.pkg.tar.zst"
+size = 62403
+sha256 = "2dfc88de41f82b91fe0c19afe88dd5dae99b8b2d7c48393b24ac932ad15029c8"
+
+[[package]]
+name = "libxi"
+version = "1.8.3"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxft"]
+file = "libxi-1.8.3-1-x86_64.pkg.tar.zst"
+size = 102536
+sha256 = "bb3614a9ed643b9046120900db3611b1e9f9616a66a7cc0629c509bc5e5808b1"
+
+[[package]]
+name = "libxinerama"
+version = "1.1.6"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxi"]
+file = "libxinerama-1.1.6-1-x86_64.pkg.tar.zst"
+size = 7544
+sha256 = "4638baeaa34a3dc2eae3a95a417d291901e5603c9dd8d74e117888bc5c12f1a6"
+
+[[package]]
+name = "libxkbcommon"
+version = "1.13.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libxcb", "wayland", "wayland-protocols"]
+file = "libxkbcommon-1.13.2-1-x86_64.pkg.tar.zst"
+size = 329895
+sha256 = "273b2b5e48cdc34b1ead453d3753d5e239ba4f5885c31a3b6b9bc06ea904ac8b"
+
+[[package]]
+name = "libxkbfile"
+version = "1.2.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libpciaccess"]
+file = "libxkbfile-1.2.0-1-x86_64.pkg.tar.zst"
+size = 85543
+sha256 = "154a8c55c17fe241704b8396207c1ab2e2f61fb33852c28b1cbee8211fc6e942"
 
 [[package]]
 name = "libxml2"
@@ -952,6 +1996,114 @@ size = 714156
 sha256 = "95e801ff26d2336dd9cad27a80a124cfb6ca88835ba28a9321f57273f6eed7f7"
 
 [[package]]
+name = "libxmlb"
+version = "0.3.29"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = ["glib2"]
+file = "libxmlb-0.3.29-1-x86_64.pkg.tar.zst"
+size = 201681
+sha256 = "05b700db93b4827b2dc7ed0b6c37ac4d3344b5d145757749a6899c89f6c3c804"
+
+[[package]]
+name = "libxmu"
+version = "1.3.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxt"]
+file = "libxmu-1.3.1-1-x86_64.pkg.tar.zst"
+size = 79229
+sha256 = "a1c6fc200eae5171f0b6750315ab69c75f4666dd3b4e5d74d444184c6a5b22e8"
+
+[[package]]
+name = "libxpm"
+version = "3.5.19"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxmu"]
+file = "libxpm-3.5.19-1-x86_64.pkg.tar.zst"
+size = 61709
+sha256 = "41b0712ed192c3ecce540510acfe04c301735f028f2fde7d1d0f7dd7d197cac1"
+
+[[package]]
+name = "libxpresent"
+version = "1.0.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxshmfence"]
+file = "libxpresent-1.0.2-1-x86_64.pkg.tar.zst"
+size = 11203
+sha256 = "23ba5daa8c35cfd7e69887b55f85080b9f3a616dd00dec1d6e94788f59599cdf"
+
+[[package]]
+name = "libxrandr"
+version = "1.5.5"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxinerama"]
+file = "libxrandr-1.5.5-1-x86_64.pkg.tar.zst"
+size = 26037
+sha256 = "589b95a8cac5c0354e9e8176d0bdc014320287ffddd5de3ae5da7d918b3ec442"
+
+[[package]]
+name = "libxrender"
+version = "0.9.12"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxcomposite"]
+file = "libxrender-0.9.12-1-x86_64.pkg.tar.zst"
+size = 29183
+sha256 = "b37722e5f8c91153370736c9478d36448b5c48fc5f9c2f0685e27c8e0bc71351"
+
+[[package]]
+name = "libxres"
+version = "1.2.3"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxrandr"]
+file = "libxres-1.2.3-1-x86_64.pkg.tar.zst"
+size = 8066
+sha256 = "b53dcddc4cd6bf30d38a0ce3f22654819c8b2780c7203838ae738df130036516"
+
+[[package]]
+name = "libxscrnsaver"
+version = "1.2.5"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libsm"]
+file = "libxscrnsaver-1.2.5-1-x86_64.pkg.tar.zst"
+size = 11407
+sha256 = "6efc3893d7bd83d9156f16ab9e29438cd75892daab6743c7d7ffa60b8b0fa96a"
+
+[[package]]
+name = "libxshmfence"
+version = "1.3.3"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxkbfile"]
+file = "libxshmfence-1.3.3-1-x86_64.pkg.tar.zst"
+size = 4129
+sha256 = "ec4374dbcbc3e5e0b0fbc3ad8118151b1b13d9993eabea737c52b3bc320fc7e7"
+
+[[package]]
 name = "libxslt"
 version = "1.1.45"
 release = 1
@@ -962,6 +2114,90 @@ depends = ["libxml2"]
 file = "libxslt-1.1.45-1-x86_64.pkg.tar.zst"
 size = 237585
 sha256 = "5fce051bccda710f006839d007d2fcca96812a50a41dc74391bf491db2e31e7a"
+
+[[package]]
+name = "libxt"
+version = "1.3.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxscrnsaver"]
+file = "libxt-1.3.1-1-x86_64.pkg.tar.zst"
+size = 407251
+sha256 = "c73bcb91177cb95ac99f153b971b9f78fffe834ba4dc8eca45751629bab295b8"
+
+[[package]]
+name = "libxtst"
+version = "1.2.5"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxres"]
+file = "libxtst-1.2.5-1-x86_64.pkg.tar.zst"
+size = 26821
+sha256 = "88e92d9eee2e3aaf5b5b462869972750f97aeea157425f64c76a4a03fb3aa8d0"
+
+[[package]]
+name = "libxv"
+version = "1.0.13"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxtst"]
+file = "libxv-1.0.13-1-x86_64.pkg.tar.zst"
+size = 21398
+sha256 = "f0288eff30fae67f6fb6653479aafdc9bc9fb36ceedbc579426a2a5901b61e65"
+
+[[package]]
+name = "libxvmc"
+version = "1.0.15"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxv"]
+file = "libxvmc-1.0.15-1-x86_64.pkg.tar.zst"
+size = 23505
+sha256 = "8306ac352e2cca88058c80921ab5550d0909ade62d78e259804b93fd2cd7892d"
+
+[[package]]
+name = "libxxf86dga"
+version = "1.1.7"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxvmc"]
+file = "libxxf86dga-1.1.7-1-x86_64.pkg.tar.zst"
+size = 16360
+sha256 = "43e48971d82e029b3e170f58ab8ef08011a494471e72facc38ebb5ca0efa1b06"
+
+[[package]]
+name = "libxxf86vm"
+version = "1.1.7"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb", "libxxf86dga"]
+file = "libxxf86vm-1.1.7-1-x86_64.pkg.tar.zst"
+size = 14190
+sha256 = "017bddbb4e7b3bbdb70d1b0eeb4229d17ba9d00535f1fc1d8befbd4f370e14c2"
+
+[[package]]
+name = "libyaml"
+version = "0.2.5"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "libyaml-0.2.5-1-x86_64.pkg.tar.zst"
+size = 60897
+sha256 = "5dc35e3012220334f7dc1b08f246f6fdfb90870b314f8137b71b479ff08e3da0"
 
 [[package]]
 name = "limine"
@@ -1024,6 +2260,18 @@ size = 12982570
 sha256 = "cb37aa80deff76de8000a24e0b249d1dac0d583354e7603ecfdf8fdc9e7370d0"
 
 [[package]]
+name = "linux-pam"
+version = "1.7.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "BSD-3-Clause OR GPL-2.0-or-later"
+depends = []
+file = "linux-pam-1.7.2-1-x86_64.pkg.tar.zst"
+size = 347507
+sha256 = "c353e93218444810fa7fb82544ab5735c55d772f2feeddcd03e615394ed9125a"
+
+[[package]]
 name = "llvm"
 version = "22.1.8"
 release = 1
@@ -1036,6 +2284,54 @@ size = 179862957
 sha256 = "50364d4a2e0e8351742abf4a54223e9c362ddb4fbb614172f33da4197284d874"
 
 [[package]]
+name = "lm_sensors"
+version = "3-6-2"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later AND LGPL-2.1-or-later"
+depends = []
+file = "lm_sensors-3-6-2-1-x86_64.pkg.tar.zst"
+size = 128546
+sha256 = "d188535f17b6697158aafbd6d0cf54b965deb27a3b82a56ec89f2dcf59030079"
+
+[[package]]
+name = "lua"
+version = "5.4.8"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "lua-5.4.8-1-x86_64.pkg.tar.zst"
+size = 107914
+sha256 = "f796ba93ba81032b5a867e85f0d1657528c9a973dd509e538daa1e85a0956299"
+
+[[package]]
+name = "luajit"
+version = "20260213"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "luajit-20260213-1-x86_64.pkg.tar.zst"
+size = 390603
+sha256 = "7f4f6b1d8715e7b45c30dace6e499a7902a15672d8f971e7dbb22e7587006770"
+
+[[package]]
+name = "lxml"
+version = "6.1.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "BSD-3-Clause"
+depends = ["libxslt"]
+file = "lxml-6.1.1-1-x86_64.pkg.tar.zst"
+size = 1705178
+sha256 = "60e17d5340008454e834f9f8702799952277e886e076a9d9c5ba5ec83ca70937"
+
+[[package]]
 name = "lz4"
 version = "1.10.0"
 release = 2
@@ -1046,6 +2342,18 @@ depends = []
 file = "lz4-1.10.0-2-x86_64.pkg.tar.zst"
 size = 205849
 sha256 = "bb9756b884ff68a13d7e018ab497c2a0006899f94f9de39646b0e39d2a96fb5d"
+
+[[package]]
+name = "lzo"
+version = "2.10"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later"
+depends = []
+file = "lzo-2.10-1-x86_64.pkg.tar.zst"
+size = 90518
+sha256 = "b0b9424b6e50fd24cd2b2983e2eb051cf01cf0dcfbd19a396b2f6c0a8c6ee2c7"
 
 [[package]]
 name = "m4"
@@ -1180,6 +2488,30 @@ size = 485234
 sha256 = "fd171ddbd2828996213dbb651f3bb6254db23a905874010368ab607f57bd81e9"
 
 [[package]]
+name = "mtdev"
+version = "1.1.7"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "mtdev-1.1.7-1-x86_64.pkg.tar.zst"
+size = 16338
+sha256 = "1e7b693e67351d48a0cbb2888137763fa1d5ce9bfe51ba6ed543ba16b4bb0df8"
+
+[[package]]
+name = "nano"
+version = "9.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-or-later"
+depends = []
+file = "nano-9.2-1-x86_64.pkg.tar.zst"
+size = 612476
+sha256 = "d02080f61ec009e1600b54a44ea56603ddf6fbce999137f29a6dfd414e1bec80"
+
+[[package]]
 name = "nasm"
 version = "3.02"
 release = 1
@@ -1264,6 +2596,42 @@ size = 153832
 sha256 = "2bbe1bd256892b1f02062cbfe9173635b2cbca5daac987a3042e9f66b293889b"
 
 [[package]]
+name = "nmap"
+version = "7.991"
+release = 1
+arch = "x86_64"
+system = false
+license = "LicenseRef-NPSL"
+depends = ["pypa-build", "liblinear", "libpcap", "libssh2", "lua", "pygobject3"]
+file = "nmap-7.991-1-x86_64.pkg.tar.zst"
+size = 6873376
+sha256 = "1d0aa96c7a98a96578b3585f1f30f40dcaece52a6e4bb8330b84615208fc54ad"
+
+[[package]]
+name = "noto-fonts"
+version = "2.015"
+release = 1
+arch = "x86_64"
+system = false
+license = "OFL-1.1"
+depends = []
+file = "noto-fonts-2.015-1-x86_64.pkg.tar.zst"
+size = 1958899
+sha256 = "4ccf56a54c3eb03eb7097efeff11eff248d7647ff8ad06bf154f9c1b9d1783d7"
+
+[[package]]
+name = "noto-fonts-cjk"
+version = "2.004"
+release = 1
+arch = "x86_64"
+system = false
+license = "OFL-1.1"
+depends = []
+file = "noto-fonts-cjk-2.004-1-x86_64.pkg.tar.zst"
+size = 84372411
+sha256 = "dd6940bf08518f0ad70bdaf51a8d3863b3ae8c1e86a5ea4824bfbab6487806f9"
+
+[[package]]
 name = "npth"
 version = "1.8"
 release = 1
@@ -1274,6 +2642,78 @@ depends = []
 file = "npth-1.8-1-x86_64.pkg.tar.zst"
 size = 13022
 sha256 = "33221ef8b19c590ad63ce6d4a01f3078e13ef6561c3d44a25dc2736ecf6067a5"
+
+[[package]]
+name = "nspr"
+version = "4.40"
+release = 1
+arch = "x86_64"
+system = false
+license = "MPL-2.0"
+depends = []
+file = "nspr-4.40-1-x86_64.pkg.tar.zst"
+size = 202964
+sha256 = "9a33a37192a9a2e25ea704fdb32932db3989ab628f17d0a37e1228c918472e2a"
+
+[[package]]
+name = "nvidia-580xx"
+version = "580.196.11"
+release = 1
+arch = "x86_64"
+system = false
+license = "LicenseRef-NVIDIA"
+depends = ["nvidia-580xx-utils", "linux"]
+file = "nvidia-580xx-580.196.11-1-x86_64.pkg.tar.zst"
+size = 86079434
+sha256 = "8bb7e2bc6cdc512c460a17c7397ee31483adcec62a04a1c6ce0e3769569e8a17"
+
+[[package]]
+name = "nvidia-580xx-utils"
+version = "580.196.11"
+release = 1
+arch = "x86_64"
+system = false
+license = "LicenseRef-NVIDIA AND MIT AND GPL-2.0-only"
+depends = ["libglvnd"]
+file = "nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst"
+size = 316872011
+sha256 = "0da514ebc0167aa10b2127fe332f7dc7c9108c4c212c0240a40096153e49bcde"
+
+[[package]]
+name = "nvidia-open"
+version = "620.85.02"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-only OR MIT"
+depends = ["nvidia-utils", "linux"]
+file = "nvidia-open-620.85.02-1-x86_64.pkg.tar.zst"
+size = 9559395
+sha256 = "284399bcc802b2a78c051e1e395e08a594ab0cb89b13878364100a7fecb53d1a"
+
+[[package]]
+name = "nvidia-utils"
+version = "620.85.02"
+release = 1
+arch = "x86_64"
+system = false
+license = "LicenseRef-NVIDIA AND MIT AND GPL-2.0-only"
+depends = ["libglvnd"]
+file = "nvidia-utils-620.85.02-1-x86_64.pkg.tar.zst"
+size = 365916052
+sha256 = "12373dcf35a51337800f04bab379f899aa97b5ee17cd8e45f496cf47a922e098"
+
+[[package]]
+name = "openjpeg2"
+version = "2.5.4"
+release = 1
+arch = "x86_64"
+system = false
+license = "BSD-2-Clause"
+depends = ["cmake"]
+file = "openjpeg2-2.5.4-1-x86_64.pkg.tar.zst"
+size = 309005
+sha256 = "1bd468127cb5029a4b5565ee8dad56b8071544fc14e3420d05376cdb2a878c81"
 
 [[package]]
 name = "openssh"
@@ -1300,6 +2740,30 @@ size = 7780883
 sha256 = "88a9707e5d175220c3a60edb53cc6cea3320e7d2502e7a8737f7c19b5d8f07ec"
 
 [[package]]
+name = "opus"
+version = "1.6.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "BSD-3-Clause"
+depends = []
+file = "opus-1.6.1-1-x86_64.pkg.tar.zst"
+size = 333753
+sha256 = "8fdaabbeab7966bb8303077da2626c47ef98cd169cc226e463d37d6915502ccb"
+
+[[package]]
+name = "ostree"
+version = "2026.7"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.0-or-later"
+depends = ["glib2", "libarchive", "gpgme", "fuse3"]
+file = "ostree-2026.7-1-x86_64.pkg.tar.zst"
+size = 742684
+sha256 = "419adbcca3a9c66147da09e18fe733b824666064292143d80acecd8931899e51"
+
+[[package]]
 name = "p11-kit"
 version = "0.26.5"
 release = 2
@@ -1324,6 +2788,18 @@ size = 257174
 sha256 = "0bc9da7167e414012f75512d5864b2d7e5959aad16b14321320bd13dbb674b07"
 
 [[package]]
+name = "pango"
+version = "1.58.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.0-or-later"
+depends = ["fontconfig", "freetype2", "harfbuzz", "fribidi", "glib2", "cairo", "xtrans", "libx11", "libxext", "libfs", "libice", "libsm", "libxscrnsaver", "libxt", "libxmu", "libxpm", "libxaw", "libxfixes", "libxcomposite", "libxrender", "libxcursor", "libxdamage", "libfontenc", "libxfont2", "libxft", "libxi", "libxinerama", "libxrandr", "libxres", "libxtst", "libxv", "libxvmc", "libxxf86dga", "libxxf86vm", "libpciaccess", "libxkbfile", "libxshmfence", "libxpresent"]
+file = "pango-1.58.2-1-x86_64.pkg.tar.zst"
+size = 477737
+sha256 = "104d091106f62c588187486c13f0aba183e68f6f909a6049d6e3e452a7d95a40"
+
+[[package]]
 name = "passt"
 version = "2026.10.02"
 release = 1
@@ -1346,6 +2822,18 @@ depends = []
 file = "patch-2.8-1-x86_64.pkg.tar.zst"
 size = 89296
 sha256 = "d6e63014542572f68aefa4fe18992e62d19746ce0f0cf30f0f03b5a8d5e43d14"
+
+[[package]]
+name = "pciutils"
+version = "3.15.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later"
+depends = []
+file = "pciutils-3.15.0-1-x86_64.pkg.tar.zst"
+size = 150136
+sha256 = "eee73ef3cc74ea8a8399910a935a67df3ad2602387721e91d8a0cefa3b22ff0a"
 
 [[package]]
 name = "pcre2"
@@ -1382,6 +2870,18 @@ depends = ["libassuan", "libgpg-error"]
 file = "pinentry-1.3.3-1-x86_64.pkg.tar.zst"
 size = 59964
 sha256 = "0dd6ce9766820069e96ebc26970f8ed9faa941307bf054e47ab3101a187ac468"
+
+[[package]]
+name = "pixman"
+version = "0.46.4"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "pixman-0.46.4-1-x86_64.pkg.tar.zst"
+size = 444086
+sha256 = "99baebcbabd9d2cc55f82497a77bd24c8c4cb295d8472e6c955a2970cdea43da"
 
 [[package]]
 name = "pkgconf"
@@ -1456,6 +2956,42 @@ size = 1834974
 sha256 = "f6b55ef085535a73a0180391fab28d57f70f66b13223f59eff4102ddfd98dfdf"
 
 [[package]]
+name = "pygobject3"
+version = "3.56.3"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = ["glib2"]
+file = "pygobject3-3.56.3-1-x86_64.pkg.tar.zst"
+size = 327958
+sha256 = "5bb89851cd9c85092fb010c0ecb8209cf3f343bf0aa8297414f1eecb02a809fd"
+
+[[package]]
+name = "pypa-build"
+version = "1.5.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["pyproject-hooks"]
+file = "pypa-build-1.5.1-1-x86_64.pkg.tar.zst"
+size = 70192
+sha256 = "162f4dfc6db4c7123b3578346bb28ee84035da9452fb78aae85a669e481cce44"
+
+[[package]]
+name = "pyproject-hooks"
+version = "1.2.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "pyproject-hooks-1.2.0-1-x86_64.pkg.tar.zst"
+size = 21537
+sha256 = "3316410be3dc12dbd93e3e52030892c120c62eda5b459d13f3ac807c68ba9ad8"
+
+[[package]]
 name = "python"
 version = "3.14.7"
 release = 2
@@ -1492,6 +3028,66 @@ size = 1630721
 sha256 = "87e35210477a19629a31f84ccc480a498742069e5317b4bffaf7d707fcebc6e3"
 
 [[package]]
+name = "rsync"
+version = "3.5.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-or-later"
+depends = ["popt"]
+file = "rsync-3.5.0-1-x86_64.pkg.tar.zst"
+size = 366466
+sha256 = "7baf6f1cace0dab53e3090152ebce13d6924921cfba46a923a03166afe02f01f"
+
+[[package]]
+name = "ruby"
+version = "4.0.6"
+release = 1
+arch = "x86_64"
+system = false
+license = "Ruby OR BSD-2-Clause"
+depends = ["libyaml"]
+file = "ruby-4.0.6-1-x86_64.pkg.tar.zst"
+size = 16694122
+sha256 = "b646d96c375796171c4c16f2a7d4326219662064c4c8819f8a975202692675ec"
+
+[[package]]
+name = "sbc"
+version = "2.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later AND LGPL-2.1-or-later"
+depends = []
+file = "sbc-2.2-1-x86_64.pkg.tar.zst"
+size = 47992
+sha256 = "cac4bec1af649efb604f0c26ccaa86be5e0ee9c25cae29802d3d75cbc4f79d0d"
+
+[[package]]
+name = "screen"
+version = "5.0.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-or-later"
+depends = []
+file = "screen-5.0.2-1-x86_64.pkg.tar.zst"
+size = 554120
+sha256 = "7e0560df17fba8438a36541c6eb6da0122eb9ff6d7c53a78f7a38308a9458e49"
+
+[[package]]
+name = "seatd"
+version = "0.9.3"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "seatd-0.9.3-1-x86_64.pkg.tar.zst"
+size = 40758
+sha256 = "bd0e2ce048b0f285ca55a478de37f2a9c7f1f5ba15931e1257187b75164203a6"
+
+[[package]]
 name = "sed"
 version = "4.10"
 release = 2
@@ -1516,6 +3112,18 @@ size = 1326262
 sha256 = "0a03ae461a215765ab4118d29782023aca959e8b91ac4924fe739c48f3cb8136"
 
 [[package]]
+name = "seven-zip"
+version = "26.02"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later AND BSD-3-Clause AND LicenseRef-unRAR"
+depends = []
+file = "seven-zip-26.02-1-x86_64.pkg.tar.zst"
+size = 1880271
+sha256 = "14980cb9201cec091b3ab8d9be2c9a27e2756781f5e4613330b8e39da6498747"
+
+[[package]]
 name = "shadow"
 version = "4.20.2"
 release = 2
@@ -1528,6 +3136,54 @@ size = 667914
 sha256 = "7db242d748af3c58d43637cfc3f3b29bf12fc4aa1611650e37e48f25deb9d6e3"
 
 [[package]]
+name = "shared-mime-info"
+version = "2.5.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later"
+depends = ["glib2", "libxml2"]
+file = "shared-mime-info-2.5.1-1-x86_64.pkg.tar.zst"
+size = 1102095
+sha256 = "ab5e7d3cbb558663f449d3d08ebe79ea9374d8e6c5f0a069dde7ae94f5cf1c2a"
+
+[[package]]
+name = "simdutf"
+version = "9.0.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "Apache-2.0 OR MIT"
+depends = ["cmake"]
+file = "simdutf-9.0.0-1-x86_64.pkg.tar.zst"
+size = 352456
+sha256 = "35a98ebca529fc60ab9f4f003aceeed735bb1bb367e42491dc30b4eed6e76b99"
+
+[[package]]
+name = "six"
+version = "1.17.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "six-1.17.0-1-x86_64.pkg.tar.zst"
+size = 26723
+sha256 = "54fb3d39d1bffe9dfd7828f0f2ac9e3ad7f8e712d01ddd9d710cfdc5aac4222e"
+
+[[package]]
+name = "smartmontools"
+version = "7.5"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later"
+depends = []
+file = "smartmontools-7.5-1-x86_64.pkg.tar.zst"
+size = 656876
+sha256 = "5e0699d936f8af52f79cd53da00f2f9e78453a95af1a87957b89d932423f3fa3"
+
+[[package]]
 name = "spirv-headers"
 version = "1.4.357.0"
 release = 1
@@ -1538,6 +3194,18 @@ depends = ["cmake"]
 file = "spirv-headers-1.4.357.0-1-x86_64.pkg.tar.zst"
 size = 181837
 sha256 = "17627a09fdf9aa7e19557390a08a16366633978d7e3be7507a97b531d6704677"
+
+[[package]]
+name = "spirv-llvm-translator"
+version = "22.1.5"
+release = 1
+arch = "x86_64"
+system = false
+license = "NCSA"
+depends = ["libxml2", "llvm", "spirv-tools"]
+file = "spirv-llvm-translator-22.1.5-1-x86_64.pkg.tar.zst"
+size = 1179208
+sha256 = "6808f8a700c5965fee6e57ccc08412c34e1302ef8aab368a931d6ab70a9033b6"
 
 [[package]]
 name = "spirv-tools"
@@ -1564,6 +3232,30 @@ size = 7788784
 sha256 = "4fb6491ce6c200b34d849e9da30add1a9ca9494d9d42b79cc98ff9e4f2613468"
 
 [[package]]
+name = "startup-notification"
+version = "0.12"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.0-or-later"
+depends = ["xtrans", "libx11", "libxext", "libfs", "libice", "libsm", "libxscrnsaver", "libxt", "libxmu", "libxpm", "libxaw", "libxfixes", "libxcomposite", "libxrender", "libxcursor", "libxdamage", "libfontenc", "libxfont2", "libxft", "libxi", "libxinerama", "libxrandr", "libxres", "libxtst", "libxv", "libxvmc", "libxxf86dga", "libxxf86vm", "libpciaccess", "libxkbfile", "libxshmfence", "libxpresent", "xcb-util"]
+file = "startup-notification-0.12-1-x86_64.pkg.tar.zst"
+size = 24244
+sha256 = "4465e63302be65931c3d2e3d89c410f60fe9f374882d4ae9827b51d6afde5423"
+
+[[package]]
+name = "strace"
+version = "7.3"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = []
+file = "strace-7.3-1-x86_64.pkg.tar.zst"
+size = 505828
+sha256 = "68726f4581abe82026936833a051201ff54d87d35a4af1af620bfa23c7c0b075"
+
+[[package]]
 name = "sudo"
 version = "1.9.17p2"
 release = 2
@@ -1574,6 +3266,18 @@ depends = []
 file = "sudo-1.9.17p2-2-x86_64.pkg.tar.zst"
 size = 1874333
 sha256 = "a6d11a438589e146d7302a6cd8aef5be735426dab13967b48546e8aa1a76ddd2"
+
+[[package]]
+name = "svt-av1"
+version = "4.2.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "BSD-3-Clause-Clear"
+depends = ["cmake", "nasm"]
+file = "svt-av1-4.2.0-1-x86_64.pkg.tar.zst"
+size = 2733129
+sha256 = "f535fe9d5b6ceee804d9925551b4a7ef266023bf6c1cdbfb8e1eebe444250698"
 
 [[package]]
 name = "systemd"
@@ -1624,6 +3328,18 @@ size = 2230715
 sha256 = "000d80c0aea4b150575f930a9a54e1299d8b17e48eff3dec1fed8ada6dbc67e1"
 
 [[package]]
+name = "tmux"
+version = "3.8"
+release = 1
+arch = "x86_64"
+system = false
+license = "ISC"
+depends = ["libevent"]
+file = "tmux-3.8-1-x86_64.pkg.tar.zst"
+size = 605028
+sha256 = "e5e189769fe0f815746f744c12020d8e74ec2a1c7dcb8f05551f13ad86934c26"
+
+[[package]]
 name = "tzdata"
 version = "2026c"
 release = 1
@@ -1634,6 +3350,30 @@ depends = []
 file = "tzdata-2026c-1-x86_64.pkg.tar.zst"
 size = 120960
 sha256 = "45a8860c200ff5a33d03a4090fa64fae4e2dcc0c39cfd4a788c90e7869d9c627"
+
+[[package]]
+name = "uchardet"
+version = "0.0.8"
+release = 1
+arch = "x86_64"
+system = false
+license = "MPL-1.1 OR GPL-2.0-or-later OR LGPL-2.1-or-later"
+depends = ["cmake"]
+file = "uchardet-0.0.8-1-x86_64.pkg.tar.zst"
+size = 81382
+sha256 = "bd522a611600ccb32aea28ccb95ce3d66af45ac48427dd4cd6ff13c5a877c44d"
+
+[[package]]
+name = "usbutils"
+version = "019"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later"
+depends = ["libusb"]
+file = "usbutils-019-1-x86_64.pkg.tar.zst"
+size = 84940
+sha256 = "2e6b5415c068619ccc048a0de478ff6ee78bee241927f14ed8a2edbdfea9fe79"
 
 [[package]]
 name = "util-linux"
@@ -1660,6 +3400,18 @@ size = 21807
 sha256 = "db5f63f997084ad2d0920277278f4d40beacc387057b2991cbd346491d5bdc79"
 
 [[package]]
+name = "valgrind"
+version = "3.27.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later"
+depends = []
+file = "valgrind-3.27.1-1-x86_64.pkg.tar.zst"
+size = 8591485
+sha256 = "669e1dd48d48101d89f4ac8f3ef5e289d07d0b0dda0f3ecc2365218fc75618fe"
+
+[[package]]
 name = "vim"
 version = "9.2.1025"
 release = 1
@@ -1670,6 +3422,66 @@ depends = []
 file = "vim-9.2.1025-1-x86_64.pkg.tar.zst"
 size = 10173708
 sha256 = "79dc2e90acb2a9a7b9ad1c20dc394fe9d7c3a174b1c28c426568114d4f086b2e"
+
+[[package]]
+name = "vulkan-headers"
+version = "1.4.357.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "Apache-2.0 OR MIT"
+depends = ["cmake"]
+file = "vulkan-headers-1.4.357.0-1-x86_64.pkg.tar.zst"
+size = 1802173
+sha256 = "84a1444ca81743dfe1e475b4abe258b4cc090eef06c4df2f11c52343707c2a57"
+
+[[package]]
+name = "vulkan-loader"
+version = "1.4.357.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "Apache-2.0"
+depends = ["cmake", "vulkan-headers", "xtrans", "libx11", "libxext", "libfs", "libice", "libsm", "libxscrnsaver", "libxt", "libxmu", "libxpm", "libxaw", "libxfixes", "libxcomposite", "libxrender", "libxcursor", "libxdamage", "libfontenc", "libxfont2", "libxft", "libxi", "libxinerama", "libxrandr", "libxres", "libxtst", "libxv", "libxvmc", "libxxf86dga", "libxxf86vm", "libpciaccess", "libxkbfile", "libxshmfence", "libxpresent", "wayland"]
+file = "vulkan-loader-1.4.357.0-1-x86_64.pkg.tar.zst"
+size = 161626
+sha256 = "737f24f838b78007eda264501ee125ee3d95a12eca238b7f7a4b8e9ddcb52961"
+
+[[package]]
+name = "wayland"
+version = "1.26.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libxml2"]
+file = "wayland-1.26.0-1-x86_64.pkg.tar.zst"
+size = 155994
+sha256 = "24c08fa9767b56f138eb7dae4ce9746cce708448bc4ff9375800d1965027d744"
+
+[[package]]
+name = "wayland-protocols"
+version = "1.49"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["wayland"]
+file = "wayland-protocols-1.49-1-x86_64.pkg.tar.zst"
+size = 138238
+sha256 = "734c28d7e9fd25ff6ed32733ec348772a0e611e5e71ffe4d4c47e53d109526c4"
+
+[[package]]
+name = "wget"
+version = "1.25.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-or-later"
+depends = []
+file = "wget-1.25.0-1-x86_64.pkg.tar.zst"
+size = 715825
+sha256 = "a62398954c2b1d7ba906fc9d779f646eb112823b05975ffd4a9911997d052f99"
 
 [[package]]
 name = "wheel"
@@ -1684,6 +3496,54 @@ size = 73798
 sha256 = "ac92128d4a94b38f07a09bbc8ecc8a5ed254a0ec83dac05d99f49f4b034b2150"
 
 [[package]]
+name = "which"
+version = "2.25"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-or-later"
+depends = []
+file = "which-2.25-1-x86_64.pkg.tar.zst"
+size = 3850
+sha256 = "92003f2b548c94c184452aebd2d64a52f69c791099fc3c5b7c8b55e83aca3a2f"
+
+[[package]]
+name = "x264"
+version = "20250815"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later"
+depends = ["nasm"]
+file = "x264-20250815-1-x86_64.pkg.tar.zst"
+size = 702966
+sha256 = "948a26500ccae11a38467b5d9d6b070b520c25274b027a720106b199ab440690"
+
+[[package]]
+name = "x265"
+version = "4.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later"
+depends = ["cmake", "nasm"]
+file = "x265-4.2-1-x86_64.pkg.tar.zst"
+size = 1195616
+sha256 = "ddd5187f6f4a8685d33c2c80dab4a13db1d8888073770106e143df74c9bcbbb7"
+
+[[package]]
+name = "xbitmaps"
+version = "1.1.4"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["util-macros"]
+file = "xbitmaps-1.1.4-1-x86_64.pkg.tar.zst"
+size = 21676
+sha256 = "1ff504b681ed443801d6163734a35975e6f7fa2ce09d13d2bbfb44ca64aed947"
+
+[[package]]
 name = "xcb-proto"
 version = "1.17.0"
 release = 1
@@ -1694,6 +3554,90 @@ depends = []
 file = "xcb-proto-1.17.0-1-x86_64.pkg.tar.zst"
 size = 130694
 sha256 = "263e3593e4f00a47abb09931e97d6cf58dfd8c24ccf2c3dbacae7bdfc0536478"
+
+[[package]]
+name = "xcb-util"
+version = "0.4.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libxcb"]
+file = "xcb-util-0.4.1-1-x86_64.pkg.tar.zst"
+size = 10513
+sha256 = "3e054fad6ff5edf41e2b1c8c41dd6daa7e0ee73d95d9f542a2efd8eedfd54b53"
+
+[[package]]
+name = "xdg-dbus-proxy"
+version = "0.1.9"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = ["glib2"]
+file = "xdg-dbus-proxy-0.1.9-1-x86_64.pkg.tar.zst"
+size = 23692
+sha256 = "94df2070344727c3bf8c47f52c9f2e5fac7c05bc12e074f5639cb700d5404235"
+
+[[package]]
+name = "xfconf"
+version = "4.20.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later AND LGPL-2.0-or-later"
+depends = ["libxfce4util"]
+file = "xfconf-4.20.0-1-x86_64.pkg.tar.zst"
+size = 304178
+sha256 = "d4d0104f487041b282d255f48eb58bab0a5bb09b632cdbf407b64a04cc5e4c5b"
+
+[[package]]
+name = "xfsprogs"
+version = "7.1.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-only"
+depends = ["inih", "liburcu"]
+file = "xfsprogs-7.1.1-1-x86_64.pkg.tar.zst"
+size = 1450993
+sha256 = "a3cb2b39c595b7099b7920453f77ab16f776b10ba2a265a7a4544f62f1f36537"
+
+[[package]]
+name = "xkeyboard-config"
+version = "2.48"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["xtrans", "libx11", "libxext", "libfs", "libice", "libsm", "libxscrnsaver", "libxt", "libxmu", "libxpm", "libxaw", "libxfixes", "libxcomposite", "libxrender", "libxcursor", "libxdamage", "libfontenc", "libxfont2", "libxft", "libxi", "libxinerama", "libxrandr", "libxres", "libxtst", "libxv", "libxvmc", "libxxf86dga", "libxxf86vm", "libpciaccess", "libxkbfile", "libxshmfence", "libxpresent"]
+file = "xkeyboard-config-2.48-1-x86_64.pkg.tar.zst"
+size = 893266
+sha256 = "4c8c38fff1f291028c7e0f79d9c1577271e80114e369ed1fb538034817c8daeb"
+
+[[package]]
+name = "xorgproto"
+version = "2025.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["util-macros"]
+file = "xorgproto-2025.1-1-x86_64.pkg.tar.zst"
+size = 242559
+sha256 = "dc3ff783d620a358304b286af0f97b4c19bb0bb6012f69321e9994c22e469644"
+
+[[package]]
+name = "xtrans"
+version = "1.6.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["fontconfig", "libxcb"]
+file = "xtrans-1.6.0-1-x86_64.pkg.tar.zst"
+size = 40912
+sha256 = "64d70bd753af25c3edf7472f930991b517d812dc5cdebc7e982934d6571c2673"
 
 [[package]]
 name = "xz"
@@ -1718,6 +3662,18 @@ depends = []
 file = "zlib-1.3.2-2-x86_64.pkg.tar.zst"
 size = 91505
 sha256 = "5906d7a2d2d4abc563332038a5e74e1da0fadbd1295be10a6b6045f20bafd8aa"
+
+[[package]]
+name = "zsh"
+version = "5.9.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT-Modern-Variant"
+depends = []
+file = "zsh-5.9.2-1-x86_64.pkg.tar.zst"
+size = 3038094
+sha256 = "065739d4545312701a02126961dc95100e50bd0d1e0256e865c7f23316da180a"
 
 [[package]]
 name = "zstd"
