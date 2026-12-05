@@ -1,6 +1,6 @@
-# pwpm-signature ed25519 a2d3a255fb4aaa17 5d104cf7afea4395f5523201311e35219e47fb1c1aad943de92ce25313f23f2aa044706a96ebd13c60ad1915f0c9cc086ff710e54bffc18afa395020984e290a
+# pwpm-signature ed25519 a2d3a255fb4aaa17 cad4b03a2662377fe363f56fd7613848474f56d4b497f8a5aad7da353486d4323c3cf147c127f98395822f19d5873e469fe74c5280fa1142adb958168bd6f90e
 format = 1
-generated = 1796492130
+generated = 1796493549
 files = "https://github.com/d0kt0rEu/ppr/releases/download/x86_64"
 
 [[package]]
@@ -184,6 +184,18 @@ size = 747759
 sha256 = "faaae3cb0902282c11c63801eddfb0f7c8e0acc5d6d81a568718c0eb0a9cbc24"
 
 [[package]]
+name = "bluez"
+version = "5.87"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later AND LGPL-2.1-or-later"
+depends = ["glib2", "libical", "docutils"]
+file = "bluez-5.87-1-x86_64.pkg.tar.zst"
+size = 1728799
+sha256 = "920e74e238861d199af2150ade88078cdaae72764ced8225e6ff4e601d2ca910"
+
+[[package]]
 name = "btop"
 version = "1.4.8"
 release = 1
@@ -256,6 +268,18 @@ size = 836122
 sha256 = "f9f0c83636b5f37a81baa5c2a56bd2db38f5ef02b2165ec17c9d8660bbeec36f"
 
 [[package]]
+name = "cbindgen"
+version = "0.29.4"
+release = 1
+arch = "x86_64"
+system = false
+license = "MPL-2.0"
+depends = ["rust"]
+file = "cbindgen-0.29.4-1-x86_64.pkg.tar.zst"
+size = 1559753
+sha256 = "e7a033bf7c2839a7c8d5651b3d025cad8c982e6c8547eb6b6507559cc75dded1"
+
+[[package]]
 name = "cmake"
 version = "4.4.2"
 release = 1
@@ -304,6 +328,210 @@ size = 2849648
 sha256 = "e041ec85a49e4fb1d507c00c145691b6d91592f5e49151ef48dc2259716bb78a"
 
 [[package]]
+name = "cosmic-app-library"
+version = "1.12.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-only"
+depends = ["cosmic-icons", "libxkbcommon"]
+file = "cosmic-app-library-1.12.0-1-x86_64.pkg.tar.zst"
+size = 10329427
+sha256 = "daa3a0f7cabd12648d46134d75ad5351baa01e277a50446b875f9e3c30b2ccd0"
+
+[[package]]
+name = "cosmic-applets"
+version = "1.12.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-only"
+depends = ["cosmic-icons", "libinput", "libxkbcommon", "pipewire", "pulseaudio"]
+file = "cosmic-applets-1.12.0-1-x86_64.pkg.tar.zst"
+size = 15336120
+sha256 = "d1f4fc86f188aa9b29e1db4c40ea21236af31fb0e64be8a82541ec6e6062f1d1"
+
+[[package]]
+name = "cosmic-bg"
+version = "1.12.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MPL-2.0"
+depends = ["cosmic-icons", "dav1d", "libxkbcommon"]
+file = "cosmic-bg-1.12.0-1-x86_64.pkg.tar.zst"
+size = 2737965
+sha256 = "ffc7fcca32a1271fbdc6d8e754eb3edf49e67dda476cbcbeed2da7bb71f723f5"
+
+[[package]]
+name = "cosmic-comp"
+version = "1.12.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-only"
+depends = ["fontconfig", "libdisplay-info", "libinput", "seatd", "libxcb", "libxkbcommon", "mesa", "pixman", "wayland"]
+file = "cosmic-comp-1.12.0-1-x86_64.pkg.tar.zst"
+size = 9712996
+sha256 = "c8deb8fb496305a0dc942cce78b27b3f328b76d4bd01253b518fc67556eacba9"
+
+[[package]]
+name = "cosmic-files"
+version = "1.12.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-only"
+depends = ["cosmic-icons", "xdg-utils", "glib2", "libxkbcommon", "wayland"]
+file = "cosmic-files-1.12.0-1-x86_64.pkg.tar.zst"
+size = 26385669
+sha256 = "e0989a94b1b7a300d302a9fc14a1b369e0392c47e059d9221613dbbd720d6d98"
+
+[[package]]
+name = "cosmic-icons"
+version = "1.12.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-or-later AND CC-BY-SA-4.0"
+depends = []
+file = "cosmic-icons-1.12.0-1-x86_64.pkg.tar.zst"
+size = 243177
+sha256 = "853d1d49d1e573456496cf37d43d13f0c7ce51c05e8d7a90b1b3fb6bc3ec756a"
+
+[[package]]
+name = "cosmic-idle"
+version = "1.12.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-only"
+depends = ["cosmic-icons", "libxkbcommon", "wayland"]
+file = "cosmic-idle-1.12.0-1-x86_64.pkg.tar.zst"
+size = 1585015
+sha256 = "d69d64161207aed1bbf0c2408a6f860933e90ef70aee3fe6fe8e9d14fd6453e2"
+
+[[package]]
+name = "cosmic-launcher"
+version = "1.12.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-or-later"
+depends = ["pop-launcher", "libxkbcommon", "wayland"]
+file = "cosmic-launcher-1.12.0-1-x86_64.pkg.tar.zst"
+size = 9958092
+sha256 = "8b6ad7671e566aae2364fd98d6ecc3f21e0025f31d55b0ac8c04b7bd8a883a17"
+
+[[package]]
+name = "cosmic-notifications"
+version = "1.12.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-only"
+depends = ["cosmic-icons", "libxkbcommon", "wayland"]
+file = "cosmic-notifications-1.12.0-1-x86_64.pkg.tar.zst"
+size = 6634038
+sha256 = "97d1cb541bbb5b4d79047650e2f79a0724f9bb3b1f2a78297962b103422e5f68"
+
+[[package]]
+name = "cosmic-osd"
+version = "1.12.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-only"
+depends = ["libinput", "libxkbcommon", "pipewire", "pulseaudio", "wayland"]
+file = "cosmic-osd-1.12.0-1-x86_64.pkg.tar.zst"
+size = 6774611
+sha256 = "d77bd753af622e8d075eea4fc0cd9837c3b5ade14d17c0b12c8efafd1d6afecf"
+
+[[package]]
+name = "cosmic-panel"
+version = "1.12.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-or-later"
+depends = ["libxkbcommon", "wayland"]
+file = "cosmic-panel-1.12.0-1-x86_64.pkg.tar.zst"
+size = 5638428
+sha256 = "3036b27bb636cd3d67675aa18ad612e7208a7e8c576f492dacb7e23628322626"
+
+[[package]]
+name = "cosmic-randr"
+version = "1.12.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MPL-2.0"
+depends = ["wayland"]
+file = "cosmic-randr-1.12.0-1-x86_64.pkg.tar.zst"
+size = 636720
+sha256 = "99ad83d6e63c289bb94414f9ff988b378357a590390f48c8737f5a83b5001c9a"
+
+[[package]]
+name = "cosmic-screenshot"
+version = "1.12.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-only"
+depends = ["cosmic-icons", "xdg-desktop-portal-cosmic"]
+file = "cosmic-screenshot-1.12.0-1-x86_64.pkg.tar.zst"
+size = 1123762
+sha256 = "ebab8fd569e34084156e23d93e8ff21fc5ed5be8cf1d48b44b54ae2e4482959b"
+
+[[package]]
+name = "cosmic-session"
+version = "1.12.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-or-later"
+depends = ["noto-fonts", "wireplumber", "xdg-desktop-portal-cosmic", "cosmic-term", "cosmic-wallpapers", "cosmic-app-library", "cosmic-applets", "cosmic-bg", "cosmic-comp", "cosmic-files", "cosmic-icons", "cosmic-idle", "cosmic-launcher", "cosmic-notifications", "cosmic-osd", "cosmic-panel", "cosmic-randr", "cosmic-screenshot", "cosmic-settings", "cosmic-settings-daemon", "cosmic-workspaces", "xwayland", "glib2"]
+file = "cosmic-session-1.12.0-1-x86_64.pkg.tar.zst"
+size = 1592824
+sha256 = "5873258cbfa61c117c1fd68a2966ff1001b568fb9f62bae9687ec34a7cd51955"
+
+[[package]]
+name = "cosmic-settings"
+version = "1.12.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-only"
+depends = ["cosmic-icons", "dav1d", "fontconfig", "iso-codes", "libinput", "libxkbcommon", "pulseaudio", "pipewire", "wayland"]
+file = "cosmic-settings-1.12.0-1-x86_64.pkg.tar.zst"
+size = 16806668
+sha256 = "318cd6b1857a7a01db39218107fbfa684dd8f8e95bf1ff5589b2c87419cbb4ba"
+
+[[package]]
+name = "cosmic-settings-daemon"
+version = "1.12.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-only"
+depends = ["alsa-utils", "libinput", "libxkbcommon", "pipewire", "pulseaudio"]
+file = "cosmic-settings-daemon-1.12.0-1-x86_64.pkg.tar.zst"
+size = 2652740
+sha256 = "e660e7c783db832e1e91f04e507e8704e27b561d03f3342d6cde480fd88d2b61"
+
+[[package]]
+name = "cosmic-term"
+version = "1.12.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-only"
+depends = ["cosmic-icons", "libxkbcommon", "wayland"]
+file = "cosmic-term-1.12.0-1-x86_64.pkg.tar.zst"
+size = 12171061
+sha256 = "ceccc11921103b06ae32a9ced3884be0bc711c28bf58b4e9485d27adbfab51ab"
+
+[[package]]
 name = "cosmic-wallpapers"
 version = "1.12.0"
 release = 1
@@ -314,6 +542,18 @@ depends = []
 file = "cosmic-wallpapers-1.12.0-1-x86_64.pkg.tar.zst"
 size = 17050847
 sha256 = "452cd72493d4023c7f26637cc1d0232d3345f761b7693681d43f12d00c456f1e"
+
+[[package]]
+name = "cosmic-workspaces"
+version = "1.12.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-or-later"
+depends = ["cosmic-icons", "libinput", "libxkbcommon", "mesa", "wayland"]
+file = "cosmic-workspaces-1.12.0-1-x86_64.pkg.tar.zst"
+size = 8798396
+sha256 = "6cfefdd730e9740cc4a890a106d736e81df5cd81822635bcc07a4200044c6dad"
 
 [[package]]
 name = "cpio"
@@ -350,6 +590,18 @@ depends = ["openssl", "zlib", "zstd", "libpsl", "nghttp2", "make-ca"]
 file = "curl-8.21.0-2-x86_64.pkg.tar.zst"
 size = 1421535
 sha256 = "0b3d9f1001a4a8e708167851a4b4b278b377fd52ac38cde6099d0f21d7ca2f28"
+
+[[package]]
+name = "dav1d"
+version = "1.5.4"
+release = 1
+arch = "x86_64"
+system = false
+license = "BSD-2-Clause"
+depends = []
+file = "dav1d-1.5.4-1-x86_64.pkg.tar.zst"
+size = 775170
+sha256 = "881b780c9a44d24aa77124c872c6ef723aa7ad607270db0dfcef623fd91cee6e"
 
 [[package]]
 name = "dbus"
@@ -398,6 +650,30 @@ depends = []
 file = "diffutils-3.12-2-x86_64.pkg.tar.zst"
 size = 342683
 sha256 = "7a22a6c4685429792311a444f64a69c8f28b170452b7eb23a6403939a40eb63e"
+
+[[package]]
+name = "docbook"
+version = "4.5"
+release = 2
+arch = "x86_64"
+system = false
+license = "LicenseRef-DocBook-XML"
+depends = ["libxml2"]
+file = "docbook-4.5-2-x86_64.pkg.tar.zst"
+size = 64462
+sha256 = "af6f7b07c03f01e9888e66c7def7852067f9f1f8c930ec3ab2102f42929d9f9e"
+
+[[package]]
+name = "docbook-xsl"
+version = "1.79.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "LicenseRef-DocBook-XSL"
+depends = ["libxml2"]
+file = "docbook-xsl-1.79.2-1-x86_64.pkg.tar.zst"
+size = 20977506
+sha256 = "ea4e395320becdbfc7fd03aabd87e216ac4cceee16837fead3b5d1c98c80ab3f"
 
 [[package]]
 name = "docutils"
@@ -484,6 +760,18 @@ size = 136414
 sha256 = "947a322e84f0fd7101fbc40a57acf189d48532c34e146ca230df5529a31bfd84"
 
 [[package]]
+name = "encodings"
+version = "1.1.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["mkfontscale", "font-util"]
+file = "encodings-1.1.0-1-x86_64.pkg.tar.zst"
+size = 580316
+sha256 = "10d8402359e095d7dc0833987b5e7451fde0a8460d8f12d49d289999f2094c20"
+
+[[package]]
 name = "expat"
 version = "2.8.3"
 release = 2
@@ -518,6 +806,18 @@ depends = []
 file = "fastfetch-2.72.0-1-x86_64.pkg.tar.zst"
 size = 966778
 sha256 = "512ad2f30665f359aa15804c13f8bc3d1f65d87599583bf9abf607b9898ea500"
+
+[[package]]
+name = "fd"
+version = "10.5.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT OR Apache-2.0"
+depends = []
+file = "fd-10.5.2-1-x86_64.pkg.tar.zst"
+size = 1397147
+sha256 = "8c393648dc4cc513ba3ba65b6b7b18b0500f1a4658f4d1ad2c41cb569fabbe42"
 
 [[package]]
 name = "file"
@@ -566,6 +866,102 @@ depends = []
 file = "flit-core-4.0.2-1-x86_64.pkg.tar.zst"
 size = 97971
 sha256 = "b02ac87fcdc5ab40dc1bceeeb198b47b9d368febf6bb58fc70ad900736769560"
+
+[[package]]
+name = "font-adobe-utopia-type1"
+version = "1.0.5"
+release = 2
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["mkfontscale", "font-util"]
+file = "font-adobe-utopia-type1-1.0.5-2-x86_64.pkg.tar.zst"
+size = 167842
+sha256 = "fae75042d89b16b62fbbe414dbe6a1a3d9f9d8e9be1af165aa8a5abf285ba14e"
+
+[[package]]
+name = "font-alias"
+version = "1.0.6"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["mkfontscale", "font-util"]
+file = "font-alias-1.0.6-1-x86_64.pkg.tar.zst"
+size = 2529
+sha256 = "a0903788ff4734f3ff6035e7f08f05aa88bc4903c1a153a0a9374fa0747d0eae"
+
+[[package]]
+name = "font-bh-ttf"
+version = "1.0.4"
+release = 2
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["mkfontscale", "font-util"]
+file = "font-bh-ttf-1.0.4-2-x86_64.pkg.tar.zst"
+size = 298483
+sha256 = "c0f2add4561df4daee6803f742e52cfce5c0dbbac7b67b7879eb96acc3a81d42"
+
+[[package]]
+name = "font-bh-type1"
+version = "1.0.4"
+release = 2
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["mkfontscale", "font-util"]
+file = "font-bh-type1-1.0.4-2-x86_64.pkg.tar.zst"
+size = 535378
+sha256 = "6a0ec45b4d8d4dd4685114b0df48e89f83bd08f74427b244dca10478b9703d54"
+
+[[package]]
+name = "font-ibm-type1"
+version = "1.0.4"
+release = 2
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["mkfontscale", "font-util"]
+file = "font-ibm-type1-1.0.4-2-x86_64.pkg.tar.zst"
+size = 272793
+sha256 = "ba795df056e96f80ba19883968f0cbcf35985856c1ad33c3f71df39f94bd2ac9"
+
+[[package]]
+name = "font-misc-ethiopic"
+version = "1.0.5"
+release = 2
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["mkfontscale", "font-util"]
+file = "font-misc-ethiopic-1.0.5-2-x86_64.pkg.tar.zst"
+size = 135974
+sha256 = "4fc7244488f790cb2a8119d7376c58f0a0087b69f69343116f14677f14ff3d2f"
+
+[[package]]
+name = "font-util"
+version = "1.4.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["mkfontscale"]
+file = "font-util-1.4.2-1-x86_64.pkg.tar.zst"
+size = 28393
+sha256 = "94886da83d6a5e19f753144a84fd48f067ce21453756f5553b2a19a48bad9ee7"
+
+[[package]]
+name = "font-xfree86-type1"
+version = "1.0.5"
+release = 2
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["mkfontscale", "font-util"]
+file = "font-xfree86-type1-1.0.5-2-x86_64.pkg.tar.zst"
+size = 27843
+sha256 = "dc067330e9ae4846f75a16a7e4cc543ac54472e372b20c6b2167e1faf438d7e9"
 
 [[package]]
 name = "fontconfig"
@@ -1024,6 +1420,18 @@ size = 118915
 sha256 = "0565e07b8fc3657f7571f242620369003f2886bb399b65936a22b182f5f466a4"
 
 [[package]]
+name = "iceauth"
+version = "1.0.11"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "iceauth-1.0.11-1-x86_64.pkg.tar.zst"
+size = 15553
+sha256 = "79151c5e5b381e66c4bc382abb9d257ec4588c404e3a65992310596c1430cd46"
+
+[[package]]
 name = "icu"
 version = "78.3"
 release = 1
@@ -1180,6 +1588,18 @@ size = 235768
 sha256 = "fa0a351d095c0ec993f0a005fcf8f2a0781f30b5ddc7d429673c932f246c0dc3"
 
 [[package]]
+name = "just"
+version = "1.59.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "CC0-1.0"
+depends = []
+file = "just-1.59.0-1-x86_64.pkg.tar.zst"
+size = 1842387
+sha256 = "1870cfe3854d43aec77ae57dabacc509e4b44160beac8dc317f83cd8beca5c79"
+
+[[package]]
 name = "kbd"
 version = "2.10.0"
 release = 1
@@ -1302,14 +1722,14 @@ sha256 = "faead482fbf67a159316f5bbc073888696e1f0348311e404cccfc901d1732c6d"
 [[package]]
 name = "libdrm"
 version = "2.4.134"
-release = 1
+release = 2
 arch = "x86_64"
 system = false
 license = "MIT"
-depends = []
-file = "libdrm-2.4.134-1-x86_64.pkg.tar.zst"
-size = 244665
-sha256 = "ca7bd4a7fe6736a97cff2873635e16821a21e742fa07aac32387c2bfa3fb0ed5"
+depends = ["libpciaccess"]
+file = "libdrm-2.4.134-2-x86_64.pkg.tar.zst"
+size = 314064
+sha256 = "e0c4ae1f09309c656be309d16088a96462d554cd186d5fbce3be81f9b36f8050"
 
 [[package]]
 name = "libelf"
@@ -1322,6 +1742,18 @@ depends = []
 file = "libelf-0.195-2-x86_64.pkg.tar.zst"
 size = 58845
 sha256 = "711ac7c32f7d9ecaa0ee21e3bdccb8da344d7e4185e4acd52192c982dea7f7a0"
+
+[[package]]
+name = "libepoxy"
+version = "1.5.10"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["mesa"]
+file = "libepoxy-1.5.10-1-x86_64.pkg.tar.zst"
+size = 332209
+sha256 = "92c56eb913b919e71a1e897d9f7d4e98401768dc2c39cf4b51bcc1624cfd16d5"
 
 [[package]]
 name = "libevdev"
@@ -1442,6 +1874,18 @@ depends = ["glib2"]
 file = "libgudev-238-1-x86_64.pkg.tar.zst"
 size = 25778
 sha256 = "b03ee3ef11acdb3f71ec40b17356e33bc5117053af8030f9e0a0f1c20acd5974"
+
+[[package]]
+name = "libical"
+version = "4.0.5"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-only OR MPL-2.0"
+depends = ["cmake", "glib2"]
+file = "libical-4.0.5-1-x86_64.pkg.tar.zst"
+size = 763634
+sha256 = "06ab7a9c9beec3a347dcf715c7cc1e2df3e69d1e0d3cc2ab20a8482441d6ef21"
 
 [[package]]
 name = "libice"
@@ -2298,14 +2742,14 @@ sha256 = "d188535f17b6697158aafbd6d0cf54b965deb27a3b82a56ec89f2dcf59030079"
 [[package]]
 name = "lua"
 version = "5.4.8"
-release = 1
+release = 2
 arch = "x86_64"
 system = false
 license = "MIT"
 depends = []
-file = "lua-5.4.8-1-x86_64.pkg.tar.zst"
-size = 107914
-sha256 = "f796ba93ba81032b5a867e85f0d1657528c9a973dd509e538daa1e85a0956299"
+file = "lua-5.4.8-2-x86_64.pkg.tar.zst"
+size = 272908
+sha256 = "2fc18b980d6662063add24e9f03301efe3f17a3dbbde0e9e34e422a0c63d339b"
 
 [[package]]
 name = "luajit"
@@ -2330,6 +2774,18 @@ depends = ["libxslt"]
 file = "lxml-6.1.1-1-x86_64.pkg.tar.zst"
 size = 1705178
 sha256 = "60e17d5340008454e834f9f8702799952277e886e076a9d9c5ba5ec83ca70937"
+
+[[package]]
+name = "lynx"
+version = "2.9.3"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-only"
+depends = []
+file = "lynx-2.9.3-1-x86_64.pkg.tar.zst"
+size = 1833099
+sha256 = "0d7d366cb2debe43f37810ffd6227dbe1056e69920574d1462c69a999dfa1ae5"
 
 [[package]]
 name = "lz4"
@@ -2440,6 +2896,18 @@ size = 19505
 sha256 = "64c51c3437b34bcd31ed00166aa67326dc51fdadbbcce3c1996a5dd54329b2fa"
 
 [[package]]
+name = "mesa"
+version = "26.1.7"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["xtrans", "libx11", "libxext", "libfs", "libice", "libsm", "libxscrnsaver", "libxt", "libxmu", "libxpm", "libxaw", "libxfixes", "libxcomposite", "libxrender", "libxcursor", "libxdamage", "libfontenc", "libxfont2", "libxft", "libxi", "libxinerama", "libxrandr", "libxres", "libxtst", "libxv", "libxvmc", "libxxf86dga", "libxxf86vm", "libpciaccess", "libxkbfile", "libxshmfence", "libxpresent", "libdrm", "mako", "pyyaml", "glslang", "libva", "llvm", "wayland-protocols", "spirv-llvm-translator", "vulkan-loader", "cbindgen", "rust-bindgen", "libglvnd", "libdisplay-info"]
+file = "mesa-26.1.7-1-x86_64.pkg.tar.zst"
+size = 31091566
+sha256 = "959c3935aae5ca91256de568f1e6965bfcbf6d9d08d6d31d5b17b5890944faa7"
+
+[[package]]
 name = "meson"
 version = "1.12.0"
 release = 1
@@ -2450,6 +2918,18 @@ depends = []
 file = "meson-1.12.0-1-x86_64.pkg.tar.zst"
 size = 2402043
 sha256 = "e66f3e10e4472004d0249ccb0c38d24eef3d740e51b3f663e55d5d3775c954b1"
+
+[[package]]
+name = "mkfontscale"
+version = "1.2.4"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util", "iceauth"]
+file = "mkfontscale-1.2.4-1-x86_64.pkg.tar.zst"
+size = 20958
+sha256 = "f65275ba65bc41b48df25b414408a468b31b9ef44691f38b0520abaf892652c4"
 
 [[package]]
 name = "mpc"
@@ -2872,6 +3352,18 @@ size = 59964
 sha256 = "0dd6ce9766820069e96ebc26970f8ed9faa941307bf054e47ab3101a187ac468"
 
 [[package]]
+name = "pipewire"
+version = "1.6.8"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT AND LGPL-2.1-or-later"
+depends = ["bluez", "gstreamer10", "gst10-plugins-base", "pulseaudio", "sbc", "v4l-utils"]
+file = "pipewire-1.6.8-1-x86_64.pkg.tar.zst"
+size = 3397675
+sha256 = "aea13750dd3ff7e13c886181ad26070885fd05f7f1156c729659fb2b157ca654"
+
+[[package]]
 name = "pixman"
 version = "0.46.4"
 release = 1
@@ -2894,6 +3386,18 @@ depends = []
 file = "pkgconf-3.0.5-2-x86_64.pkg.tar.zst"
 size = 125335
 sha256 = "ee9f4491cf6816e9d88d572a483554ca8b49c880d75f4dbacc81d9b5caa29e22"
+
+[[package]]
+name = "pop-launcher"
+version = "1.12.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MPL-2.0 AND GPL-3.0-only"
+depends = ["fd", "xdg-utils", "libxkbcommon", "mesa"]
+file = "pop-launcher-1.12.0-1-x86_64.pkg.tar.zst"
+size = 3319889
+sha256 = "f821fa24fd5f445c852a7e908761c7b9d9c58d0e2faa3de6d501af9228e01d46"
 
 [[package]]
 name = "popt"
@@ -2942,6 +3446,18 @@ depends = []
 file = "psmisc-23.7-1-x86_64.pkg.tar.zst"
 size = 203278
 sha256 = "1ee44219954a809e55aeb39c1841f442b6441caf0b06bfdf8e7f59c28ba770a6"
+
+[[package]]
+name = "pulseaudio"
+version = "17.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = ["libsndfile"]
+file = "pulseaudio-17.0-1-x86_64.pkg.tar.zst"
+size = 1521512
+sha256 = "7d4e6a77117a6b9682f75750f4680289ac7bbba4819f268e8f8584b798dabacd"
 
 [[package]]
 name = "pwpm"
@@ -3052,6 +3568,30 @@ size = 16694122
 sha256 = "b646d96c375796171c4c16f2a7d4326219662064c4c8819f8a975202692675ec"
 
 [[package]]
+name = "rust"
+version = "1.97.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT OR Apache-2.0"
+depends = ["cmake", "libssh2", "llvm"]
+file = "rust-1.97.1-1-x86_64.pkg.tar.zst"
+size = 78202142
+sha256 = "bdc90a0c799278f335de03a66a10f86c0ac529ee47224cedc1a0ec8238a5f4ec"
+
+[[package]]
+name = "rust-bindgen"
+version = "0.72.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "BSD-3-Clause"
+depends = ["rust"]
+file = "rust-bindgen-0.72.1-1-x86_64.pkg.tar.zst"
+size = 2050624
+sha256 = "4357a8884c7c89971aa013b8501f24c6e39cb73a0c5be45cd4cd00d7b0ae4011"
+
+[[package]]
 name = "sbc"
 version = "2.2"
 release = 1
@@ -3100,6 +3640,18 @@ size = 256025
 sha256 = "9d756e5446c51f3f963537311a5ddda54600dcb90cd1972712c4afcc77a84dfd"
 
 [[package]]
+name = "sessreg"
+version = "1.1.4"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util", "mkfontscale"]
+file = "sessreg-1.1.4-1-x86_64.pkg.tar.zst"
+size = 6386
+sha256 = "de96f9d468acab6c45a67051a40bed743bfbac3174a0bcda9432a76e5344b333"
+
+[[package]]
 name = "setuptools"
 version = "84.0.0"
 release = 1
@@ -3110,6 +3662,18 @@ depends = []
 file = "setuptools-84.0.0-1-x86_64.pkg.tar.zst"
 size = 1326262
 sha256 = "0a03ae461a215765ab4118d29782023aca959e8b91ac4924fe739c48f3cb8136"
+
+[[package]]
+name = "setxkbmap"
+version = "1.3.5"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util", "sessreg"]
+file = "setxkbmap-1.3.5-1-x86_64.pkg.tar.zst"
+size = 11486
+sha256 = "d68b60dd67befd4e6237d1c35c80284dd3b90256e4015c614dd66880528ae497"
 
 [[package]]
 name = "seven-zip"
@@ -3182,6 +3746,18 @@ depends = []
 file = "smartmontools-7.5-1-x86_64.pkg.tar.zst"
 size = 656876
 sha256 = "5e0699d936f8af52f79cd53da00f2f9e78453a95af1a87957b89d932423f3fa3"
+
+[[package]]
+name = "smproxy"
+version = "1.0.8"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util", "setxkbmap"]
+file = "smproxy-1.0.8-1-x86_64.pkg.tar.zst"
+size = 11372
+sha256 = "28d668f2b022b064fe98d3ec57ffe56fed6b3a0d26998f7f22ae239f6b04f618"
 
 [[package]]
 name = "spirv-headers"
@@ -3400,6 +3976,18 @@ size = 21807
 sha256 = "db5f63f997084ad2d0920277278f4d40beacc387057b2991cbd346491d5bdc79"
 
 [[package]]
+name = "v4l-utils"
+version = "1.32.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later AND LGPL-2.1-or-later"
+depends = []
+file = "v4l-utils-1.32.0-1-x86_64.pkg.tar.zst"
+size = 1529324
+sha256 = "480cb550eb35220d01773d7bb334d10f41a9e6f037d506f5b547fcf901c669ee"
+
+[[package]]
 name = "valgrind"
 version = "3.27.1"
 release = 1
@@ -3508,6 +4096,18 @@ size = 3850
 sha256 = "92003f2b548c94c184452aebd2d64a52f69c791099fc3c5b7c8b55e83aca3a2f"
 
 [[package]]
+name = "wireplumber"
+version = "0.5.15"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["glib2", "pipewire", "lua"]
+file = "wireplumber-0.5.15-1-x86_64.pkg.tar.zst"
+size = 496715
+sha256 = "92066596b93ea84af402693e2f1fca88a22dce5e9ddca2ef95a12365c8f59136"
+
+[[package]]
 name = "x264"
 version = "20250815"
 release = 1
@@ -3530,6 +4130,18 @@ depends = ["cmake", "nasm"]
 file = "x265-4.2-1-x86_64.pkg.tar.zst"
 size = 1195616
 sha256 = "ddd5187f6f4a8685d33c2c80dab4a13db1d8888073770106e143df74c9bcbbb7"
+
+[[package]]
+name = "xauth"
+version = "1.1.5"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util", "smproxy"]
+file = "xauth-1.1.5-1-x86_64.pkg.tar.zst"
+size = 24435
+sha256 = "d6326813094e4be69b428705222d8922ccea0cad53161165314da582ca1293d0"
 
 [[package]]
 name = "xbitmaps"
@@ -3580,6 +4192,42 @@ size = 23692
 sha256 = "94df2070344727c3bf8c47f52c9f2e5fac7c05bc12e074f5639cb700d5404235"
 
 [[package]]
+name = "xdg-desktop-portal"
+version = "1.22.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = ["fuse3", "gdk-pixbuf", "json-glib", "pipewire", "bubblewrap", "docutils"]
+file = "xdg-desktop-portal-1.22.1-1-x86_64.pkg.tar.zst"
+size = 549702
+sha256 = "6d2e95967775065352c5b8e802b5cc27f12ad95cd5c076b863f410c80170a569"
+
+[[package]]
+name = "xdg-desktop-portal-cosmic"
+version = "1.12.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-only"
+depends = ["cosmic-icons", "xdg-desktop-portal", "glib2", "gstreamer10", "libxkbcommon", "mesa", "pipewire", "wayland"]
+file = "xdg-desktop-portal-cosmic-1.12.0-1-x86_64.pkg.tar.zst"
+size = 13113874
+sha256 = "a52887843e27f993303cc9d4999e28e301758f6224b5e83a6236e35f8eea6d86"
+
+[[package]]
+name = "xdg-utils"
+version = "1.2.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["xmlto", "lynx"]
+file = "xdg-utils-1.2.1-1-x86_64.pkg.tar.zst"
+size = 43678
+sha256 = "9c02fe59b0053f3bbae98e6c001350a3da23cd9f6e525ebde26122de27492078"
+
+[[package]]
 name = "xfconf"
 version = "4.20.0"
 release = 1
@@ -3604,6 +4252,18 @@ size = 1450993
 sha256 = "a3cb2b39c595b7099b7920453f77ab16f776b10ba2a265a7a4544f62f1f36537"
 
 [[package]]
+name = "xkbcomp"
+version = "1.5.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xkbcomp-1.5.0-1-x86_64.pkg.tar.zst"
+size = 93046
+sha256 = "0114723cb63e1af8c41d1958a35fdc8e1e344c09a8506cfb4f660386da920ef6"
+
+[[package]]
 name = "xkeyboard-config"
 version = "2.48"
 release = 1
@@ -3614,6 +4274,18 @@ depends = ["xtrans", "libx11", "libxext", "libfs", "libice", "libsm", "libxscrns
 file = "xkeyboard-config-2.48-1-x86_64.pkg.tar.zst"
 size = 893266
 sha256 = "4c8c38fff1f291028c7e0f79d9c1577271e80114e369ed1fb538034817c8daeb"
+
+[[package]]
+name = "xmlto"
+version = "0.0.29"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later"
+depends = ["docbook", "docbook-xsl", "libxslt"]
+file = "xmlto-0.0.29-1-x86_64.pkg.tar.zst"
+size = 23944
+sha256 = "d4b1c37a02d3877605b559c0123cdb62b85a7cf13d7e5b0185b666525b9b0cf7"
 
 [[package]]
 name = "xorgproto"
@@ -3638,6 +4310,18 @@ depends = ["fontconfig", "libxcb"]
 file = "xtrans-1.6.0-1-x86_64.pkg.tar.zst"
 size = 40912
 sha256 = "64d70bd753af25c3edf7472f930991b517d812dc5cdebc7e982934d6571c2673"
+
+[[package]]
+name = "xwayland"
+version = "24.1.13"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libxcvt", "pixman", "wayland-protocols", "font-util", "encodings", "font-alias", "font-adobe-utopia-type1", "font-bh-ttf", "font-bh-type1", "font-ibm-type1", "font-misc-ethiopic", "font-xfree86-type1", "libepoxy", "libtirpc", "mesa", "xkbcomp", "xkeyboard-config"]
+file = "xwayland-24.1.13-1-x86_64.pkg.tar.zst"
+size = 1160636
+sha256 = "a14621596f4e8c2a79f32eb943d64f8c70f848a6be073eecae7e78a0a3dc4f5b"
 
 [[package]]
 name = "xz"
