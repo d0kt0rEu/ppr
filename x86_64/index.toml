@@ -1,6 +1,6 @@
-# pwpm-signature ed25519 a2d3a255fb4aaa17 7066cb018071347878c48f6bbaf23b2ec6731149df774a2fff653a711a7e43587bb3ea24e3db2684f2afbd7757bd572f49e4e218705663b7b9b3eb47e36b3407
+# pwpm-signature ed25519 a2d3a255fb4aaa17 55ea2fbea580038544ceea80c69604026e2f25ec44df7584ec97c70d9f390dbe2c2465ad3ba341388eab42a5c1ba76a52c67d201a81c088d06f51e208383310f
 format = 1
-generated = 1796497441
+generated = 1796499747
 files = "https://github.com/d0kt0rEu/ppr/releases/download/x86_64"
 
 [[package]]
@@ -832,6 +832,18 @@ size = 580316
 sha256 = "10d8402359e095d7dc0833987b5e7451fde0a8460d8f12d49d289999f2094c20"
 
 [[package]]
+name = "exo"
+version = "4.20.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later AND LGPL-2.0-or-later"
+depends = ["gtk3", "libxfce4ui", "libxfce4util"]
+file = "exo-4.20.0-1-x86_64.pkg.tar.zst"
+size = 338113
+sha256 = "32c62692b221c6b2bc8193992bd1145ed33e95a97419a6601a6b9eb789738f88"
+
+[[package]]
 name = "expat"
 version = "2.8.3"
 release = 2
@@ -1418,6 +1430,18 @@ depends = ["glib2"]
 file = "gstreamer10-1.28.6-1-x86_64.pkg.tar.zst"
 size = 1798027
 sha256 = "bcb09d60b735fb9a6d92eb32aaec0fb75c27bd53d16431ffa4af223ab97efad4"
+
+[[package]]
+name = "gtk3"
+version = "3.24.52"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = ["at-spi2-core", "gdk-pixbuf", "libepoxy", "pango", "docbook-xsl", "iso-codes", "libxkbcommon", "libxslt", "wayland", "wayland-protocols", "glib2"]
+file = "gtk3-3.24.52-1-x86_64.pkg.tar.zst"
+size = 10582088
+sha256 = "b48c7ec1e29acc348995e6de7074dbbb91e7d882f092bf323a128cf63293b3bf"
 
 [[package]]
 name = "gzip"
@@ -2450,6 +2474,18 @@ depends = ["fontconfig", "libxcb", "libx11"]
 file = "libxext-1.3.7-1-x86_64.pkg.tar.zst"
 size = 73176
 sha256 = "6f8cfc3e7bb310d4911ec983eaa74e8304667e902d01868694ec3b707696c954"
+
+[[package]]
+name = "libxfce4ui"
+version = "4.20.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.0-or-later"
+depends = ["gtk3", "xfconf"]
+file = "libxfce4ui-4.20.2-1-x86_64.pkg.tar.zst"
+size = 394768
+sha256 = "42d231c4f8b354610d1a0f7cae64cb24f1a46e2ee119afbb38cf1879f8894a87"
 
 [[package]]
 name = "libxfce4util"
@@ -4144,6 +4180,18 @@ size = 2230715
 sha256 = "000d80c0aea4b150575f930a9a54e1299d8b17e48eff3dec1fed8ada6dbc67e1"
 
 [[package]]
+name = "thunar"
+version = "4.20.9"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later AND LGPL-2.0-or-later"
+depends = ["exo", "libgudev", "libnotify"]
+file = "thunar-4.20.9-1-x86_64.pkg.tar.zst"
+size = 1670526
+sha256 = "90cec24a71f02f6f1fe40abded494dcbd2830f946aa70ef5b5b327c6daec1906"
+
+[[package]]
 name = "tmux"
 version = "3.8"
 release = 1
@@ -4456,6 +4504,42 @@ size = 10513
 sha256 = "3e054fad6ff5edf41e2b1c8c41dd6daa7e0ee73d95d9f542a2efd8eedfd54b53"
 
 [[package]]
+name = "xcmsdb"
+version = "1.0.7"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xcmsdb-1.0.7-1-x86_64.pkg.tar.zst"
+size = 15143
+sha256 = "adf525c68e5d4827494969a3eae3b67429271bcc22ceeaf8fbbcb54373ff794a"
+
+[[package]]
+name = "xcursor-themes"
+version = "1.0.7"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["xcursorgen"]
+file = "xcursor-themes-1.0.7-1-x86_64.pkg.tar.zst"
+size = 371083
+sha256 = "41bc7616184d19ef3000a484cd5bb4dd0810932eb77ca8eee7b0736d7bddacfd"
+
+[[package]]
+name = "xcursorgen"
+version = "1.0.9"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xcursorgen-1.0.9-1-x86_64.pkg.tar.zst"
+size = 7144
+sha256 = "22210c6f288d516d881c0e66879ec17d22087ef9f253ebb7bd4fb69be490338c"
+
+[[package]]
 name = "xdg-dbus-proxy"
 version = "0.1.9"
 release = 1
@@ -4504,6 +4588,42 @@ size = 43678
 sha256 = "9c02fe59b0053f3bbae98e6c001350a3da23cd9f6e525ebde26122de27492078"
 
 [[package]]
+name = "xdpyinfo"
+version = "1.4.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xdpyinfo-1.4.0-1-x86_64.pkg.tar.zst"
+size = 15599
+sha256 = "01a134f155ee225c3c947c0a91e75b52a47e9ff1e318d488996dbf1c22f356f8"
+
+[[package]]
+name = "xdriinfo"
+version = "1.0.8"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xdriinfo-1.0.8-1-x86_64.pkg.tar.zst"
+size = 4160
+sha256 = "1a0f403b906a05a73586276fd8bd10ff86cc12f581e7a8666098728b577acad2"
+
+[[package]]
+name = "xev"
+version = "1.2.7"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xev-1.2.7-1-x86_64.pkg.tar.zst"
+size = 13714
+sha256 = "879b07e5aea7ff5fad49fc44151520af6ce530024a7ff4fd8b4b8be7192d3eb2"
+
+[[package]]
 name = "xfconf"
 version = "4.20.0"
 release = 1
@@ -4528,6 +4648,42 @@ size = 1450993
 sha256 = "a3cb2b39c595b7099b7920453f77ab16f776b10ba2a265a7a4544f62f1f36537"
 
 [[package]]
+name = "xgamma"
+version = "1.0.8"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xgamma-1.0.8-1-x86_64.pkg.tar.zst"
+size = 5713
+sha256 = "c9d55721d2c1919a6f3c86aaa7e1bb7eff158e11734d8b2a78f62cc522b4f4c7"
+
+[[package]]
+name = "xhost"
+version = "1.0.10"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xhost-1.0.10-1-x86_64.pkg.tar.zst"
+size = 9208
+sha256 = "078650a94686c9eb85208ddf95ee98d41c9edc05f5b5dd8c9eb397846ae9105e"
+
+[[package]]
+name = "xinput"
+version = "1.6.4"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xinput-1.6.4-1-x86_64.pkg.tar.zst"
+size = 27208
+sha256 = "ea037e1d9c8a39916eb64ea9c0602f7eb43063fb4e3068d22cc5d19144d9f741"
+
+[[package]]
 name = "xkbcomp"
 version = "1.5.0"
 release = 1
@@ -4538,6 +4694,30 @@ depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
 file = "xkbcomp-1.5.0-1-x86_64.pkg.tar.zst"
 size = 93046
 sha256 = "0114723cb63e1af8c41d1958a35fdc8e1e344c09a8506cfb4f660386da920ef6"
+
+[[package]]
+name = "xkbevd"
+version = "1.1.6"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xkbevd-1.1.6-1-x86_64.pkg.tar.zst"
+size = 16274
+sha256 = "5922ad27a9f3bbe00466aba1f9c5e1fbd9c22321ff40e03b75f7b69e2d2c0948"
+
+[[package]]
+name = "xkbutils"
+version = "1.0.7"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xkbutils-1.0.7-1-x86_64.pkg.tar.zst"
+size = 14770
+sha256 = "fce7b30311d21eb42bb64dbba0229f98d3ee5f5b40b0954708cccb0ea21ccf08"
 
 [[package]]
 name = "xkeyboard-config"
@@ -4552,6 +4732,54 @@ size = 893266
 sha256 = "4c8c38fff1f291028c7e0f79d9c1577271e80114e369ed1fb538034817c8daeb"
 
 [[package]]
+name = "xkill"
+version = "1.0.7"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xkill-1.0.7-1-x86_64.pkg.tar.zst"
+size = 6930
+sha256 = "4839bd73d959ead31bbe0e643608565ac0173d15068071c7c4ed6fe44fcf5b90"
+
+[[package]]
+name = "xlsatoms"
+version = "1.1.5"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xlsatoms-1.1.5-1-x86_64.pkg.tar.zst"
+size = 5915
+sha256 = "ee49b49e12c5aa964ee12f51ed4994ee00b8675489cd5c19074fde02310d2e2f"
+
+[[package]]
+name = "xlsclients"
+version = "1.1.6"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xlsclients-1.1.6-1-x86_64.pkg.tar.zst"
+size = 8346
+sha256 = "63fe30695b999cab7655d8344e124cc114c03d4bc6fa8bd4683a6c5180fcaf7e"
+
+[[package]]
+name = "xmessage"
+version = "1.0.7"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xmessage-1.0.7-1-x86_64.pkg.tar.zst"
+size = 11350
+sha256 = "b06845d1a3f726c0078d1865aa7be22ee19b71ba67955a53c3cf2e1c39a889d3"
+
+[[package]]
 name = "xmlto"
 version = "0.0.29"
 release = 1
@@ -4562,6 +4790,18 @@ depends = ["docbook", "docbook-xsl", "libxslt"]
 file = "xmlto-0.0.29-1-x86_64.pkg.tar.zst"
 size = 23944
 sha256 = "d4b1c37a02d3877605b559c0123cdb62b85a7cf13d7e5b0185b666525b9b0cf7"
+
+[[package]]
+name = "xmodmap"
+version = "1.0.12"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xmodmap-1.0.12-1-x86_64.pkg.tar.zst"
+size = 21528
+sha256 = "dfedbfb730a39ea6a04088a9956242f61b27666cdb76eb566cdaa5fab350fc00"
 
 [[package]]
 name = "xorgproto"
@@ -4576,6 +4816,90 @@ size = 242559
 sha256 = "dc3ff783d620a358304b286af0f97b4c19bb0bb6012f69321e9994c22e469644"
 
 [[package]]
+name = "xpr"
+version = "1.2.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xpr-1.2.0-1-x86_64.pkg.tar.zst"
+size = 30225
+sha256 = "cfe973ca6bd388c819d2dc67b2e2069dea11f147caf478bcba9b9037c4296d78"
+
+[[package]]
+name = "xprop"
+version = "1.2.8"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xprop-1.2.8-1-x86_64.pkg.tar.zst"
+size = 24205
+sha256 = "e848dcbd384dfa889dc53ba61fda02975562e2c1866758334fc9b48eb1c501db"
+
+[[package]]
+name = "xrandr"
+version = "1.5.4"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xrandr-1.5.4-1-x86_64.pkg.tar.zst"
+size = 40269
+sha256 = "3207c04139dd243df5ad0e9a4a8dbc417194f341afc79a012710abba4a033e67"
+
+[[package]]
+name = "xrdb"
+version = "1.2.3"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xrdb-1.2.3-1-x86_64.pkg.tar.zst"
+size = 17394
+sha256 = "b4d30dc6f28f8e8571fe778d4467580d12edd6a638d1301a72d1febf8eea622b"
+
+[[package]]
+name = "xrefresh"
+version = "1.1.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xrefresh-1.1.1-1-x86_64.pkg.tar.zst"
+size = 6437
+sha256 = "f4e6d453a92956c8fe4907e794b0697bddfd0d5ff4b2dbabff57b7f117a61011"
+
+[[package]]
+name = "xset"
+version = "1.2.6"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xset-1.2.6-1-x86_64.pkg.tar.zst"
+size = 16597
+sha256 = "0f3c7db44733e2c69abdf8a589f63057b0e8cedbd1e24e97758ceead01a22f3b"
+
+[[package]]
+name = "xsetroot"
+version = "1.1.4"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xsetroot-1.1.4-1-x86_64.pkg.tar.zst"
+size = 8865
+sha256 = "cf8bfae24660ba196e9042f8b99516c4a6e320b8a2d415b2ec0d904b6ec11151"
+
+[[package]]
 name = "xtrans"
 version = "1.6.0"
 release = 1
@@ -4588,6 +4912,18 @@ size = 40912
 sha256 = "64d70bd753af25c3edf7472f930991b517d812dc5cdebc7e982934d6571c2673"
 
 [[package]]
+name = "xvinfo"
+version = "1.1.6"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xvinfo-1.1.6-1-x86_64.pkg.tar.zst"
+size = 5975
+sha256 = "355748e886ed0ba1fb1d4baf17a5a052fa7af37f39c21d0d325000bd5494739b"
+
+[[package]]
 name = "xwayland"
 version = "24.1.13"
 release = 1
@@ -4598,6 +4934,42 @@ depends = ["libxcvt", "pixman", "wayland-protocols", "font-util", "encodings", "
 file = "xwayland-24.1.13-1-x86_64.pkg.tar.zst"
 size = 1160636
 sha256 = "a14621596f4e8c2a79f32eb943d64f8c70f848a6be073eecae7e78a0a3dc4f5b"
+
+[[package]]
+name = "xwd"
+version = "1.0.10"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xwd-1.0.10-1-x86_64.pkg.tar.zst"
+size = 16832
+sha256 = "53d50573d8fa4267edb2ee692bb7d183d15afa2e96c0f32745c06cdd8bf875f0"
+
+[[package]]
+name = "xwininfo"
+version = "1.1.7"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xwininfo-1.1.7-1-x86_64.pkg.tar.zst"
+size = 21089
+sha256 = "2f149524d2b76443ee58a3e7958b589df5ab5e92b9cc26e8e990c39bff0b66c8"
+
+[[package]]
+name = "xwud"
+version = "1.0.8"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["libpng", "mesa", "xbitmaps", "xcb-util"]
+file = "xwud-1.0.8-1-x86_64.pkg.tar.zst"
+size = 14101
+sha256 = "91285ef1d6ef625fd3b4daf533bfaffe72d17b69a528d73fead4e6e1354ebe45"
 
 [[package]]
 name = "xz"
