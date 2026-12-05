@@ -1,7 +1,19 @@
-# pwpm-signature ed25519 a2d3a255fb4aaa17 cad4b03a2662377fe363f56fd7613848474f56d4b497f8a5aad7da353486d4323c3cf147c127f98395822f19d5873e469fe74c5280fa1142adb958168bd6f90e
+# pwpm-signature ed25519 a2d3a255fb4aaa17 7066cb018071347878c48f6bbaf23b2ec6731149df774a2fff653a711a7e43587bb3ea24e3db2684f2afbd7757bd572f49e4e218705663b7b9b3eb47e36b3407
 format = 1
-generated = 1796493549
+generated = 1796497441
 files = "https://github.com/d0kt0rEu/ppr/releases/download/x86_64"
+
+[[package]]
+name = "aardvark-dns"
+version = "2.1.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "Apache-2.0"
+depends = []
+file = "aardvark-dns-2.1.0-1-x86_64.pkg.tar.zst"
+size = 824534
+sha256 = "b4bd3b355bcb43ec67a1699d5c58223c5ca1be27c726839db9bb0e7ccc7265ea"
 
 [[package]]
 name = "abseil-cpp"
@@ -136,6 +148,18 @@ size = 222168
 sha256 = "0af7bfb1f4c9589a592e628e7419c6e5e11049eb9333cf9136b5bafab3170840"
 
 [[package]]
+name = "bat"
+version = "0.27.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT OR Apache-2.0"
+depends = []
+file = "bat-0.27.0-1-x86_64.pkg.tar.zst"
+size = 3300954
+sha256 = "c2ee265b444df13469559220b5265dc0f39094da9bcd0d46d288a6cef2b097a8"
+
+[[package]]
 name = "bc"
 version = "7.0.3"
 release = 1
@@ -194,6 +218,18 @@ depends = ["glib2", "libical", "docutils"]
 file = "bluez-5.87-1-x86_64.pkg.tar.zst"
 size = 1728799
 sha256 = "920e74e238861d199af2150ade88078cdaae72764ced8225e6ff4e601d2ca910"
+
+[[package]]
+name = "brotli"
+version = "1.2.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["cmake"]
+file = "brotli-1.2.0-1-x86_64.pkg.tar.zst"
+size = 400699
+sha256 = "f12cd789c14f3dd1988c9425bf1254fd5f56266e5a9aa2d097771e17ac84ba3a"
 
 [[package]]
 name = "btop"
@@ -266,6 +302,18 @@ depends = ["libpng", "pixman", "fontconfig", "glib2", "xtrans", "libx11", "libxe
 file = "cairo-1.18.4-1-x86_64.pkg.tar.zst"
 size = 836122
 sha256 = "f9f0c83636b5f37a81baa5c2a56bd2db38f5ef02b2165ec17c9d8660bbeec36f"
+
+[[package]]
+name = "cargo-c"
+version = "0.10.24"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["rust"]
+file = "cargo-c-0.10.24-1-x86_64.pkg.tar.zst"
+size = 29773667
+sha256 = "21c2e9bd3bba468a542cb23486198814d9e88ea3f150e043e0f146ae2788d884"
 
 [[package]]
 name = "cbindgen"
@@ -676,6 +724,18 @@ size = 20977506
 sha256 = "ea4e395320becdbfc7fd03aabd87e216ac4cceee16837fead3b5d1c98c80ab3f"
 
 [[package]]
+name = "docbook-xsl-ns"
+version = "1.79.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "LicenseRef-DocBook-XSL"
+depends = ["libxml2"]
+file = "docbook-xsl-ns-1.79.2-1-x86_64.pkg.tar.zst"
+size = 20119646
+sha256 = "c7e8118b33dc4a6b0c48f453c86e16aad448ceada7a46370cc6ee0564db2ea13"
+
+[[package]]
 name = "docutils"
 version = "0.23"
 release = 1
@@ -794,6 +854,18 @@ depends = []
 file = "expect-5.45.4-1-x86_64.pkg.tar.zst"
 size = 170799
 sha256 = "ff9558d39e089737dc67516a2cae033fb32b560d5543d3ed02382dc969045ce7"
+
+[[package]]
+name = "eza"
+version = "0.23.5"
+release = 1
+arch = "x86_64"
+system = false
+license = "EUPL-1.2"
+depends = []
+file = "eza-0.23.5-1-x86_64.pkg.tar.zst"
+size = 1038589
+sha256 = "ed32505793f8d55526b4175c60eaea7740dabd933ac439bcadd1ec74441aeca3"
 
 [[package]]
 name = "fastfetch"
@@ -1022,6 +1094,18 @@ depends = []
 file = "fuse3-3.18.2-1-x86_64.pkg.tar.zst"
 size = 1321056
 sha256 = "734cb3709b216b4319b66293abbe019ebc55c2ae926c7a560d12e39516759328"
+
+[[package]]
+name = "fzf"
+version = "0.75.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "fzf-0.75.0-1-x86_64.pkg.tar.zst"
+size = 2018245
+sha256 = "bff1ca43ab3eb334d06375382918d48246e5b5b8282af6e9a2140f6851751608"
 
 [[package]]
 name = "gawk"
@@ -1672,6 +1756,18 @@ size = 5457
 sha256 = "9ce5a5a6e1d1a2c4be28e26a32c2abcf8c1a3a40edd945b411fef9b199639149"
 
 [[package]]
+name = "libaom"
+version = "3.14.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "BSD-2-Clause"
+depends = []
+file = "libaom-3.14.1-1-x86_64.pkg.tar.zst"
+size = 3115204
+sha256 = "82e5d4185ae4851eb125e91aed1cbce8bfa126341343630c0eaa353a77d9cc72"
+
+[[package]]
 name = "libarchive"
 version = "3.8.9"
 release = 1
@@ -1972,6 +2068,18 @@ size = 77699
 sha256 = "69f27c3a6d6460f6dbd446dfaa7ffb46c0c113e5e4aa918f7434a8d588493a69"
 
 [[package]]
+name = "libnotify"
+version = "0.8.8"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = ["gdk-pixbuf"]
+file = "libnotify-0.8.8-1-x86_64.pkg.tar.zst"
+size = 37782
+sha256 = "e1e9d885e1dc3acbc9f27262c45062205f62e2cd93cc6785be523f49b9aa44c4"
+
+[[package]]
 name = "libogg"
 version = "1.3.6"
 release = 1
@@ -2018,6 +2126,18 @@ depends = []
 file = "libpipeline-1.5.8-2-x86_64.pkg.tar.zst"
 size = 40605
 sha256 = "8ccb96bbc784c8cb206019461afe67d8d57bf65c8f5f23bc902d52a1be8fb6b6"
+
+[[package]]
+name = "libplacebo"
+version = "7.360.1"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.1-or-later"
+depends = ["glad", "vulkan-headers", "vulkan-loader", "glslang"]
+file = "libplacebo-7.360.1-1-x86_64.pkg.tar.zst"
+size = 578393
+sha256 = "b11431c9edbb6050525989fc1e10358db3821f60be3d70989f1c7e646e79d6c3"
 
 [[package]]
 name = "libpng"
@@ -2740,6 +2860,18 @@ size = 128546
 sha256 = "d188535f17b6697158aafbd6d0cf54b965deb27a3b82a56ec89f2dcf59030079"
 
 [[package]]
+name = "lsof"
+version = "4.99.7"
+release = 1
+arch = "x86_64"
+system = false
+license = "lsof"
+depends = ["libtirpc"]
+file = "lsof-4.99.7-1-x86_64.pkg.tar.zst"
+size = 154890
+sha256 = "6af75a331e5f13240d7d8a098c56898fdcb4a35389a1c7a71ebfe7cdfc0208c2"
+
+[[package]]
 name = "lua"
 version = "5.4.8"
 release = 2
@@ -2762,6 +2894,18 @@ depends = []
 file = "luajit-20260213-1-x86_64.pkg.tar.zst"
 size = 390603
 sha256 = "7f4f6b1d8715e7b45c30dace6e499a7902a15672d8f971e7dbb22e7587006770"
+
+[[package]]
+name = "lvm2"
+version = "2.03.42"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-only AND LGPL-2.1-only"
+depends = ["libaio"]
+file = "lvm2-2.03.42-1-x86_64.pkg.tar.zst"
+size = 1583227
+sha256 = "570c468eeb3338015dd4f112fb51fc9fb2ec4257b1fa4384d73abe1b6d187eb2"
 
 [[package]]
 name = "lxml"
@@ -3028,6 +3172,18 @@ size = 8331531
 sha256 = "8817bc608d539173d9f3ef93c1988b8a848b3fd8355c9a64bd14066689196974"
 
 [[package]]
+name = "netavark"
+version = "2.1.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "Apache-2.0"
+depends = ["nftables"]
+file = "netavark-2.1.0-1-x86_64.pkg.tar.zst"
+size = 3151398
+sha256 = "a625a4b99f42d1737fa3dc9364f293719f75afd9eeb00b39b7aac7776242f580"
+
+[[package]]
 name = "nettle"
 version = "4.0"
 release = 1
@@ -3088,6 +3244,18 @@ size = 6873376
 sha256 = "1d0aa96c7a98a96578b3585f1f30f40dcaece52a6e4bb8330b84615208fc54ad"
 
 [[package]]
+name = "nodejs"
+version = "24.19.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = ["which", "brotli", "c-ares", "icu", "libuv", "simdutf"]
+file = "nodejs-24.19.0-1-x86_64.pkg.tar.zst"
+size = 19874069
+sha256 = "a7204e6ee054bd31d10341f5ab61e5b7da1d0fe8e18cc8dd2b44f288d94ec117"
+
+[[package]]
 name = "noto-fonts"
 version = "2.015"
 release = 1
@@ -3134,6 +3302,18 @@ depends = []
 file = "nspr-4.40-1-x86_64.pkg.tar.zst"
 size = 202964
 sha256 = "9a33a37192a9a2e25ea704fdb32932db3989ab628f17d0a37e1228c918472e2a"
+
+[[package]]
+name = "nss"
+version = "3.126"
+release = 1
+arch = "x86_64"
+system = false
+license = "MPL-2.0"
+depends = ["nspr"]
+file = "nss-3.126-1-x86_64.pkg.tar.zst"
+size = 1824933
+sha256 = "2adaec1fc06ab3741153083e613e8db6e32ff1f4663e5c83f6f03992f759c051"
 
 [[package]]
 name = "nvidia-580xx"
@@ -3194,6 +3374,18 @@ depends = ["cmake"]
 file = "openjpeg2-2.5.4-1-x86_64.pkg.tar.zst"
 size = 309005
 sha256 = "1bd468127cb5029a4b5565ee8dad56b8071544fc14e3420d05376cdb2a878c81"
+
+[[package]]
+name = "openldap"
+version = "2.7.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "OLDAP-2.8"
+depends = []
+file = "openldap-2.7.0-1-x86_64.pkg.tar.zst"
+size = 2893135
+sha256 = "11c5e6f60a37ba21ecf20d06077949f791af693b64df18042eb59b2d9583fafd"
 
 [[package]]
 name = "openssh"
@@ -3278,6 +3470,18 @@ depends = ["fontconfig", "freetype2", "harfbuzz", "fribidi", "glib2", "cairo", "
 file = "pango-1.58.2-1-x86_64.pkg.tar.zst"
 size = 477737
 sha256 = "104d091106f62c588187486c13f0aba183e68f6f909a6049d6e3e452a7d95a40"
+
+[[package]]
+name = "parted"
+version = "3.7"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-3.0-or-later"
+depends = ["lvm2"]
+file = "parted-3.7-1-x86_64.pkg.tar.zst"
+size = 598735
+sha256 = "1e0347bc9b64a38e0e2ee530ef21cd1f4d7300522c44c22a4d5cfa67f0ea81c1"
 
 [[package]]
 name = "passt"
@@ -3386,6 +3590,18 @@ depends = []
 file = "pkgconf-3.0.5-2-x86_64.pkg.tar.zst"
 size = 125335
 sha256 = "ee9f4491cf6816e9d88d572a483554ca8b49c880d75f4dbacc81d9b5caa29e22"
+
+[[package]]
+name = "polkit"
+version = "127"
+release = 1
+arch = "x86_64"
+system = false
+license = "LGPL-2.0-or-later"
+depends = ["duktape", "glib2", "libxslt", "linux-pam"]
+file = "polkit-127-1-x86_64.pkg.tar.zst"
+size = 192424
+sha256 = "420515f7c76a19b698018efeb54bb78ba3a84fdc833ad013e9fc9a7cb185a5b0"
 
 [[package]]
 name = "pop-launcher"
@@ -3542,6 +3758,18 @@ depends = []
 file = "readline-8.3-2-x86_64.pkg.tar.zst"
 size = 1630721
 sha256 = "87e35210477a19629a31f84ccc480a498742069e5317b4bffaf7d707fcebc6e3"
+
+[[package]]
+name = "ripgrep"
+version = "16.0.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT OR Unlicense"
+depends = []
+file = "ripgrep-16.0.0-1-x86_64.pkg.tar.zst"
+size = 1511033
+sha256 = "79ece6cfae8abae6b3273f2469c32f38c0fe56e6804226d893f3f33a5f9abaca"
 
 [[package]]
 name = "rsync"
@@ -3808,6 +4036,18 @@ size = 7788784
 sha256 = "4fb6491ce6c200b34d849e9da30add1a9ca9494d9d42b79cc98ff9e4f2613468"
 
 [[package]]
+name = "starship"
+version = "1.27.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "ISC"
+depends = []
+file = "starship-1.27.0-1-x86_64.pkg.tar.zst"
+size = 3897416
+sha256 = "c4d06d07cfda51b7a7c86f8e463fa72e73ed0e2edf83dfe39d884b4c38efc9b5"
+
+[[package]]
 name = "startup-notification"
 version = "0.12"
 release = 1
@@ -3916,6 +4156,18 @@ size = 605028
 sha256 = "e5e189769fe0f815746f744c12020d8e74ec2a1c7dcb8f05551f13ad86934c26"
 
 [[package]]
+name = "tree"
+version = "2.3.2"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later"
+depends = []
+file = "tree-2.3.2-1-x86_64.pkg.tar.zst"
+size = 39080
+sha256 = "e8e61b969e31140f1bbc9cddafcb7e8ab9cd4e5a60910c6a0dbc0057c307c493"
+
+[[package]]
 name = "tzdata"
 version = "2026c"
 release = 1
@@ -3938,6 +4190,18 @@ depends = ["cmake"]
 file = "uchardet-0.0.8-1-x86_64.pkg.tar.zst"
 size = 81382
 sha256 = "bd522a611600ccb32aea28ccb95ce3d66af45ac48427dd4cd6ff13c5a877c44d"
+
+[[package]]
+name = "upower"
+version = "1.91.3"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later"
+depends = ["libgudev", "libusb", "polkit"]
+file = "upower-1.91.3-1-x86_64.pkg.tar.zst"
+size = 164281
+sha256 = "1af9a8a84c799a06e3f80460e9d7254ee03ebeea22ac408796624d07ed62a804"
 
 [[package]]
 name = "usbutils"
@@ -4094,6 +4358,18 @@ depends = []
 file = "which-2.25-1-x86_64.pkg.tar.zst"
 size = 3850
 sha256 = "92003f2b548c94c184452aebd2d64a52f69c791099fc3c5b7c8b55e83aca3a2f"
+
+[[package]]
+name = "whois"
+version = "5.6.6"
+release = 1
+arch = "x86_64"
+system = false
+license = "GPL-2.0-or-later"
+depends = []
+file = "whois-5.6.6-1-x86_64.pkg.tar.zst"
+size = 65016
+sha256 = "e72dcc69068b8a5f27f5da8f1fb88cfee6c01c6ea7f6475e9036ec4efe82a5ed"
 
 [[package]]
 name = "wireplumber"
@@ -4336,6 +4612,18 @@ size = 635342
 sha256 = "d0b3dbc4327b6261be03ddbfa72898807f05ea6f6cf65d21fb2e47db114b1c19"
 
 [[package]]
+name = "zip"
+version = "3.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "Info-ZIP"
+depends = []
+file = "zip-3.0-1-x86_64.pkg.tar.zst"
+size = 167239
+sha256 = "045b03a193ed16c4d4a4e6fe1ac84fc13cfe938add638964c747f2a7e79f538f"
+
+[[package]]
 name = "zlib"
 version = "1.3.2"
 release = 2
@@ -4346,6 +4634,18 @@ depends = []
 file = "zlib-1.3.2-2-x86_64.pkg.tar.zst"
 size = 91505
 sha256 = "5906d7a2d2d4abc563332038a5e74e1da0fadbd1295be10a6b6045f20bafd8aa"
+
+[[package]]
+name = "zoxide"
+version = "0.11.0"
+release = 1
+arch = "x86_64"
+system = false
+license = "MIT"
+depends = []
+file = "zoxide-0.11.0-1-x86_64.pkg.tar.zst"
+size = 468732
+sha256 = "520de44920d7c06b855bab3da39cecf701819276d19f7cf105c12dcf02adf234"
 
 [[package]]
 name = "zsh"
