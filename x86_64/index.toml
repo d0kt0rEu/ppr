@@ -1,6 +1,6 @@
-# pwpm-signature ed25519 a2d3a255fb4aaa17 40a472af3050d4d2de4c7dd7eba6e2cc8c0f8770c5a472b96dd5b4c243e1498918e056cf48ceadbd24df7638fd2eb25ad843c1579765ff0358b38d3f36e09004
+# pwpm-signature ed25519 a2d3a255fb4aaa17 5d104cf7afea4395f5523201311e35219e47fb1c1aad943de92ce25313f23f2aa044706a96ebd13c60ad1915f0c9cc086ff710e54bffc18afa395020984e290a
 format = 1
-generated = 1796490683
+generated = 1796492130
 files = "https://github.com/d0kt0rEu/ppr/releases/download/x86_64"
 
 [[package]]
